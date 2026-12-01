@@ -35,3 +35,8 @@ O pacote e seu SHA-256 permitem identificar esta versão. Guarde o arquivo origi
 ## Redes corrigidas
 
 As 286 ações conhecidas tiveram a equipe nominal pública conferida. O grafo permite alternar cadastro PPGCA e equipe completa. Pesquisa reúne listagens atuais e 16 equipes documentais com data de emissão própria. Há códigos distintos com títulos iguais, sinalizados para conferência institucional. O grafo é pessoa → projeto, sem pressupor colaboração direta entre todos os pares. Cadastros e vigências são filtros distintos. Consulte CHANGELOG.md e os arquivos auditoria-redes.json e arestas-projetos.csv em .
+
+
+## Consulta pública de 01/12/2026
+
+Método v1.1 preservado. 292 equipes de extensão conferidas, incluindo 6 ações antes ausentes da base. 98 códigos de pesquisa reconsultados em listagens; 16 equipes documentais mantidas com suas datas originais. Cobertura pública parcial. Artigos e matrículas não foram atualizados. Ver revisao-redes-2026-12-01.json e auditoria-redes.json.

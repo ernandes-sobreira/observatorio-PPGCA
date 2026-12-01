@@ -1,0 +1,599 @@
+{
+  "sameTitleDifferentCodes": [
+    [
+      "PVC724-2026",
+      "PVC655-2025"
+    ],
+    [
+      "PVT752-2026",
+      "PVT741-2025"
+    ],
+    [
+      "PVB643-2025",
+      "PVT667-2025"
+    ],
+    [
+      "PIC238-2024",
+      "PIC238-2023"
+    ],
+    [
+      "PVC350-2024",
+      "PVC357-2024",
+      "PVC364-2024"
+    ],
+    [
+      "PVC458-2024",
+      "PVC461-2024"
+    ],
+    [
+      "PIC138-2023",
+      "PIC136-2023"
+    ],
+    [
+      "PVC107-2023",
+      "PVC99-2023"
+    ],
+    [
+      "PVC153-2023",
+      "PVC235-2023"
+    ],
+    [
+      "PVC189-2023",
+      "PVC188-2023"
+    ]
+  ],
+  "date": "2026-12-01",
+  "model": "pessoa → projeto/ação; sem projeção automática de pares",
+  "extensionActions": 292,
+  "extensionDetailsAttempted": 292,
+  "extensionDetailsVerified": 292,
+  "researchAnnualPeriods": 28,
+  "researchDocumentTeams": 16,
+  "researchRecords": 101,
+  "changes": [
+    {
+      "type": "Extensão",
+      "id": "EV497-2026",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ475-2026",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ478-2026",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ237-2025",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ422-2025",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ427-2025",
+      "change": "Nova ação em listagem pública"
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ128-2024",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "FABIANA PEREIRA LEITE LANCELOTTI",
+          "COLABORADOR(A)"
+        ]
+      ],
+      "notReobserved": [
+        [
+          "FABIANA PEREIRA LEITE LANCELOTTI DE OLIVEIRA",
+          "COLABORADOR(A)"
+        ]
+      ]
+    },
+    {
+      "type": "Extensão",
+      "id": "EV497-2026",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "ACIR FONSECA MONTECCHI",
+          "COORDENADOR(A)"
+        ],
+        [
+          "CARLA GALBIATI",
+          "COLABORADOR(A)"
+        ],
+        [
+          "CLEIDIANE PRADO ALVES DA SILVA",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "FERNANDA MARTINS DA SILVA",
+          "MEMBRO"
+        ],
+        [
+          "FLAVIO DE CAMPOS OLIVEIRA",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "LUIDIMAR DIVINO COSTA SILVA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARCIO JOSE DA SILVA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARIA ANTONIA CARNIELLO",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARIA EDUARDA DE ALMEIDA SANTOS",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "MARLI AUXILIADORA DE ALMEIDA",
+          "MEMBRO"
+        ],
+        [
+          "MAURENIR DE OLIVEIRA LEITE",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MILENA FARIA RONDON SANTOS",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "MILLEIDE ALVES DE JESUS",
+          "MEMBRO"
+        ],
+        [
+          "ORLANDO DA CRUZ",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "OSVALDO MARIOTTO CEREZER",
+          "MEMBRO"
+        ],
+        [
+          "PEDRO HENRIQUE DOS SANTOS WOLTER",
+          "COLABORADOR(A)"
+        ],
+        [
+          "REGIANE CRISTINA CUSTODIO",
+          "MEMBRO"
+        ]
+      ],
+      "notReobserved": []
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ475-2026",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "CARLA GALBIATI",
+          "MEMBRO"
+        ],
+        [
+          "LOIANNE CURVO GOTTARDI BELOTE",
+          "COLABORADOR(A)"
+        ],
+        [
+          "LUIZ FERNANDO CALDEIRA RIBEIRO",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARCO ANTONIO APARECIDO BARELLI",
+          "COORDENADOR(A)"
+        ],
+        [
+          "PETTERSON BAPTISTA DA LUZ",
+          "MEMBRO"
+        ],
+        [
+          "SEVERINO DE PAIVA SOBRINHO",
+          "MEMBRO"
+        ]
+      ],
+      "notReobserved": []
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ478-2026",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "ANGELA ESTER MALLMANN CENTENARO",
+          "COORDENADOR(A)"
+        ],
+        [
+          "ARYANE JOENI ROCHA DA SILVA",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "DINEI KEKGRIMPO IKPENG",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "EDNEUZA ALVES TRUGILLO",
+          "MEMBRO"
+        ],
+        [
+          "ELIANE ALVES DA SILVA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ELISANGELA ELISA MAYER",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ERIQUESON POPE",
+          "MEMBRO"
+        ],
+        [
+          "HELDE ARAUJO DOMINGOS",
+          "COLABORADOR(A)"
+        ],
+        [
+          "JACKSON EDER GOETZ",
+          "COLABORADOR(A)"
+        ],
+        [
+          "LETICIA SANTOS LIMA DE OLIVEIRA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "LUCAS GABRIEL SOKOLOVSKI GERMIGNANI",
+          "PÓS-GRADUANDO"
+        ],
+        [
+          "MAIRA LUIZA SPANHOLI",
+          "MEMBRO"
+        ],
+        [
+          "MARA BEATRIZ PEITER",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARINES DA ROSA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "SIRLENE APARECIDA TAKEDA BRESCIANI",
+          "COLABORADOR(A)"
+        ]
+      ],
+      "notReobserved": []
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ237-2025",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "ANA CAROLINA DA SILVA BORGES",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ANTONIO ARMANDO ULIAN DO LAGO ALBUQUERQUE",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ANTONIO EXPEDITO CASTILHO PAIVA PAULINO",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "BENEDITO DE JESUS BENEVIDES",
+          "MEMBRO"
+        ],
+        [
+          "CARLOS ALBERTO BOSQUE JUNIOR",
+          "COLABORADOR(A)"
+        ],
+        [
+          "CAROLINA JOANA DA SILVA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "CLAUMIR CESAR MUNIZ",
+          "COLABORADOR(A)"
+        ],
+        [
+          "DIEGO TEIXEIRA MENDES",
+          "COLABORADOR(A)"
+        ],
+        [
+          "FERNANDO OZORIO DE ALMEIDA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "GLEBER NELSON MARQUES",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ISABELLE VITORIA DE MATOS SOUZA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "LOURENCO PEREIRA LEITE",
+          "COLABORADOR(A)"
+        ],
+        [
+          "LUANA CAMPOS",
+          "COLABORADOR(A)"
+        ],
+        [
+          "LUCIANO PEREIRA DA SILVA",
+          "COORDENADOR(A)"
+        ],
+        [
+          "LUIZA FRAGA LESCANO",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "MANUELA AREIAS COSTA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARIA ANTONIA CARNIELLO",
+          "MEMBRO"
+        ],
+        [
+          "MARIA APARECIDA DA SILVA PARDIM",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARIANO BONOMO",
+          "COLABORADOR(A)"
+        ],
+        [
+          "REGINALDO SIMONCELIO DA SILVA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "RICHELLY KASSIA DE SOUZA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "ROSILEI ALVES DE AGUIAR",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "SILVANO CARMO DE SOUZA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "SONIA MARIA DE CAMPOS",
+          "COLABORADOR(A)"
+        ],
+        [
+          "TANIA PAULA DA SILVA",
+          "MEMBRO"
+        ],
+        [
+          "WYLGNER ANTUNES MACIEL OLIVEIRA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ]
+      ],
+      "notReobserved": []
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ422-2025",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "EDSON SADAYUKI EGUCHI",
+          "MEMBRO"
+        ],
+        [
+          "JUNIO CESAR MARTINEZ",
+          "MEMBRO"
+        ],
+        [
+          "LUIZA MARIA PEREIRA PIERANGELI",
+          "COLABORADOR(A)"
+        ],
+        [
+          "MARIA APARECIDA PEREIRA PIERANGELLI",
+          "COORDENADOR(A)"
+        ],
+        [
+          "RAFAEL DINIZ DA COSTA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "VANDINELMA DE OLIVEIRA VIEIRA",
+          "MEMBRO"
+        ]
+      ],
+      "notReobserved": []
+    },
+    {
+      "type": "Extensão",
+      "id": "PJ427-2025",
+      "change": "Equipe ou função alterada",
+      "added": [
+        [
+          "ALESSANDRA LUIARA KAMUNIU IRANTXE",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "ANA CLAUDIA PEREIRA TERCAS",
+          "COLABORADOR(A)"
+        ],
+        [
+          "ANGELICA PEREIRA BORGES",
+          "COLABORADOR(A)"
+        ],
+        [
+          "GLAUBER GINELI DE JESUS",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "JAYNE SANTOS BORGES",
+          "MEMBRO"
+        ],
+        [
+          "JEFERSON BOLDRINI DA SILVA",
+          "COLABORADOR(A)"
+        ],
+        [
+          "JOSUE SOUZA GLERIANO",
+          "COLABORADOR(A)"
+        ],
+        [
+          "JULIANA BENEVENUTO REIS",
+          "COORDENADOR(A)"
+        ],
+        [
+          "JULIANA MELO DE LIMA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "LAURA CRISTINA SILVA DOBINSKI",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "MARIA ALICE DE LIMA GOMES DE AZEVEDO",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "MARIA RITA BARRETO DE LIMA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "MICKAELLY DE OLIVEIRA TRINDADE",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "SHAYENE NATACHA DE OLIVEIRA CALAZANS",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "SOLANGE DEL RIO SILVA",
+          "ALUNO(A) VOLUNTARIO(A)"
+        ],
+        [
+          "THALISE YURI HATTORI",
+          "COLABORADOR(A)"
+        ],
+        [
+          "VAGNER FERREIRA DO NASCIMENTO",
+          "MEMBRO"
+        ],
+        [
+          "VANESSA FERRAZ LEITE",
+          "MEMBRO"
+        ]
+      ],
+      "notReobserved": []
+    }
+  ],
+  "limits": "Cobertura pública parcial. Equipes documentais de pesquisa mantêm sua data de emissão. Falha de consulta não significa zero ou saída da equipe. Artigos e matrículas não foram atualizados nesta revisão.",
+  "previousReviewDate": "2026-11-12",
+  "publicCollectionComplete": false,
+  "publicProfileGaps": [
+    {
+      "name": "ANA PAULA DALBEM BARBOSA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "BEATRIZ SCHWANTES MARIMON",
+      "errors": [
+        "research: menu público não localizado",
+        "extension: menu público não localizado"
+      ]
+    },
+    {
+      "name": "CARLOS EDUARDO YOUNG",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "CELIA ALVES DE SOUZA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "DANIELLE TAVARES TEIXEIRA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "ELIANE IGNOTTI",
+      "errors": [
+        "research: menu público não localizado",
+        "extension: menu público não localizado"
+      ]
+    },
+    {
+      "name": "GUSTAVO RODRIGUES CANALE",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "IMMACULADA OLIVERAS MENOR",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "LILIANE ALCÂNTARA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "MAIRA LUIZA SPANHOLI",
+      "errors": [
+        "research: nenhum código de projeto extraído; não interpretar como ausência de projetos"
+      ]
+    },
+    {
+      "name": "MARA MARIA DUTRA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "PATRICK RODRIGUES FLEURY CABRAL",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "RICARDO KEICHI UMETSU",
+      "errors": [
+        "extension: nenhum código de projeto extraído; não interpretar como ausência de projetos"
+      ]
+    },
+    {
+      "name": "RODRIGO ARANDA",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    },
+    {
+      "name": "SANDRA DE SOUZA HACON",
+      "errors": [
+        "Equipe institucional não fornece link de página docente."
+      ]
+    }
+  ]
+}
