@@ -1,9 +1,10 @@
 import json,re,pathlib,concurrent.futures,urllib.parse,html
+from collections import defaultdict
 from coletar_sigaa_publico import Fetcher,parse,normalize,collect_doc
 import argparse
 ap=argparse.ArgumentParser();ap.add_argument('--baseline',required=True);ap.add_argument('--output',required=True);args=ap.parse_args()
 BASE=pathlib.Path(args.baseline).parent;OUT=pathlib.Path(args.output);OUT.mkdir(parents=True,exist_ok=True)
-c=json.load(open(args.baseline)); projects=c['extension_projects']; bycode={}
+c=json.load(open(args.baseline)); projects=c['extension_projects']; bycode=defaultdict(set)
 for file in BASE.glob('extension_*.html'):
  t=parse(file.read_text())
  for tr in t.find('tr'):
@@ -11,14 +12,20 @@ for file in BASE.glob('extension_*.html'):
   if not m or len(txt)>5000:continue
   for a in tr.find('a'):
    mm=re.search(r"'idAtividadeExtensaoSelecionada'\s*:\s*'(\d+)'",a.attrs.get('onclick',''))
-   if mm:bycode[m[1]]=mm[1]
+   if mm:bycode[m[1]].add(mm[1])
 def clean(s):return ' '.join(s.split())
 def audit(p):
+ candidates=set(bycode.get(p['id'], ()))
  for participation in p.get('participations',[]):
   for url in participation.get('details_urls',[]):
-   if '/visualizacaoAcaoExtensao/' in url:bycode[p['id']]=url.rsplit('/',1)[-1]
- r={'id':p['id'],'expected_title':p['title'],'team':[],'errors':[]};eid=bycode.get(p['id'])
- if not eid:r['errors']=['Identificador de ação não extraído da listagem'];return r
+   match=re.fullmatch(r'/sigaa/link/public/extensao/visualizacaoAcaoExtensao/(\d+)/?',urllib.parse.urlsplit(url).path)
+   if match:candidates.add(match[1])
+ r={'id':p['id'],'expected_title':p['title'],'team':[],'errors':[]}
+ if len(candidates)!=1:
+  r['errors']=['Identificadores de ação conflitantes na listagem' if candidates else 'Identificador de ação não extraído da listagem']
+  r['candidate_ids']=sorted(candidates)
+  return r
+ eid=next(iter(candidates))
  url='https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/'+eid
  try:
   body,ev=Fetcher(OUT).fetch(url,'ext_'+p['id']);t=parse(body);r['evidence']=ev
@@ -33,7 +40,7 @@ def audit(p):
   for tab in t.find('table'):
    if tab.attrs.get('id')!='tbEquipe':continue
    text=clean(tab.text());m=re.search(r'^(.*?)\s*Categoria:\s*(.*?)\s*Função\s*:\s*([^@]+)',text)
-   if not m:continue
+   if not m:raise ValueError('Ficha com registro de equipe incompleto; conferir equipe nominal')
    name=m[1].strip();cat=m[2].strip();role=m[3].strip();role=re.sub(r'\s+\S+$','',role) if re.search(r'\s+\S+@',text) else role
    # Função termina no próximo endereço eletrônico, que nunca é publicado no JSON.
    role=re.split(r'\s+[\w.+-]+@',text.split('Função',1)[1].lstrip(' :'))[0].strip()
