@@ -4,16 +4,25 @@ import json
 from io import StringIO
 from pathlib import Path
 from zipfile import ZipFile
+from incorporar_auditoria_bibliografica import acrescentar_csv, incorporar, linhas_extensao
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECTS = ROOT / "dados-projetos-corrigidos.json"
 EDGES = ROOT / "arestas-projetos.csv"
 REPORT = "Equipe no relatório institucional fornecido"
-with EDGES.open(newline="", encoding="utf-8") as stream:
+with EDGES.open(newline="", encoding="utf-8-sig") as stream:
     edges = {(r["project"], r["actor_id"]): r for r in csv.DictReader(stream)
              if r["type"] == "Pesquisa"}
 
+bibliography_file = ROOT / "revisao-bibliografica-2026-12-03.json"
+bibliography = json.loads(bibliography_file.read_text(encoding="utf-8"))
+
 projects = json.loads(PROJECTS.read_text(encoding="utf-8"))
+new_actions = bibliography["acoesVerificadas"]
+existing = {p["id"] for p in projects["extension"]}
+projects["extension"].extend(p for p in new_actions if p["id"] not in existing)
+EDGES.write_bytes(acrescentar_csv(EDGES.read_bytes(),
+                  linhas_extensao(new_actions, EDGES.name), ("type", "project", "actor_id")))
 for project in projects["research"]:
     audit = project.get("teamAudit") or {}
     if not audit.get("verified") or audit.get("sourceKind") != "document":
@@ -96,6 +105,7 @@ for name in ("index.html", "observatorio-portatil.html"):
     if not marker or not line.endswith(";"):
         raise ValueError(f"Dados incorporados ausentes em {name}")
     payload = json.loads(line[:-1])
+    incorporar(payload, bibliography)
     atualizar_autorias(payload)
     payload["revision"]["researchProjects"] = projects["research"]
     payload["revision"]["extensionProjects"] = projects["extension"]
@@ -122,11 +132,46 @@ for name in ("index.html", "observatorio-portatil.html"):
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page.write_text(before + marker + data + ";" + newline + after, encoding="utf-8")
 
+bibliographic_rows = ROOT / "auditoria-artigos.json"
+records = json.loads(bibliographic_rows.read_text(encoding="utf-8"))
+article_ids = {a["doi"]: a["id"] for a in payload["revision"]["bibliographyRun"]["incorporados"]}
+for article in bibliography["incorporados"]:
+    if any(row["doi"].lower() == article["doi"] for row in records):
+        continue
+    records.append({"article_id": article_ids[article["doi"]], "doi": article["doi"],
+                    "titulo": article["title"], "consulta": bibliography["data"],
+                    "fonte": "Editora e Crossref", "url": article["source"], "tipo": "article"})
+bibliographic_rows.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+article_csv = ROOT / "auditoria-artigos.csv"
+with article_csv.open("w", encoding="utf-8-sig", newline="") as file:
+    writer = csv.DictWriter(file, fieldnames=list(records[0]))
+    writer.writeheader()
+    writer.writerows(records)
+
+network_file = ROOT / "auditoria-redes.json"
+network_audit = json.loads(network_file.read_text(encoding="utf-8"))
+network_audit["revisaoPublica20261203"] = bibliography["redes"]
+network_file.write_text(json.dumps(network_audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 archive = ROOT / "dados-auditoria-ppgca.zip"
 temporary = archive.with_suffix(".tmp")
 with ZipFile(archive) as original, ZipFile(temporary, "w") as output:
     for entry in original.infolist():
         content = PROJECTS.read_bytes() if entry.filename == PROJECTS.name else original.read(entry)
+        if entry.filename in {EDGES.name, article_csv.name, bibliographic_rows.name, bibliography_file.name, network_file.name}:
+            content = (ROOT / entry.filename).read_bytes()
+        if entry.filename in ("extensao_projetos.csv", "extensao_nos.csv", "extensao_arestas.csv"):
+            unique = ("source", "target") if entry.filename == "extensao_arestas.csv" else ("id",)
+            content = acrescentar_csv(content, linhas_extensao(new_actions, entry.filename), unique)
+        if entry.filename == "indicadores.json":
+            content = json.dumps(payload["revision"]["summary"], ensure_ascii=False, indent=2).encode()
+        if entry.filename == "artigos.csv":
+            ids_added = set(article_ids.values())
+            rows_added = [
+                {k: json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v
+                 for k, v in article.items()}
+                for article in payload["articles"] if article["id"] in ids_added
+            ]
+            content = acrescentar_csv(content, rows_added, ("doi",))
         if entry.filename == author_path.name:
             content = author_path.read_bytes()
         elif entry.filename == "vinculos_discentes.csv":
@@ -146,6 +191,8 @@ with ZipFile(archive) as original, ZipFile(temporary, "w") as output:
                 writer.writerow(row)
             content = result.getvalue().encode("utf-8-sig")
         output.writestr(entry, content)
+    if bibliography_file.name not in original.namelist():
+        output.write(bibliography_file, bibliography_file.name)
     if author_path.name not in original.namelist():
         output.write(author_path, author_path.name)
 temporary.replace(archive)

@@ -40,3 +40,16 @@ As 286 ações conhecidas tiveram a equipe nominal pública conferida. O grafo p
 ## Consulta pública de 01/12/2026
 
 Método v1.1 preservado. 292 equipes de extensão conferidas, incluindo 6 ações antes ausentes da base. 98 códigos de pesquisa reconsultados em listagens; 16 equipes documentais mantidas com suas datas originais. Cobertura pública parcial. Artigos e matrículas não foram atualizados. Ver revisao-redes-2026-12-01.json e auditoria-redes.json.
+
+## Varredura de 03/12/2026
+
+A aba Atualização apresenta a cobertura por fonte, os DOI pendentes e as
+incorporações documentadas. Veja [a revisão bibliográfica e de redes](revisao-bibliografica-2026-12-03.json).
+As páginas públicas do SIGAA, OpenAlex, Crossref e editoras foram consultadas
+com escopo desde janeiro de 2025. Ausência de resposta ou de perfil público
+fica na cobertura como lacuna. Atribuição ao programa requer evidência
+independente da mera semelhança de nomes.
+
+Para gerar a edição portátil e as exportações com os registros validados,
+execute `python3 scripts/preparar_redes_publicas.py` em uma cópia da raiz
+do repositório. O GitHub Pages executa essa etapa na publicação.

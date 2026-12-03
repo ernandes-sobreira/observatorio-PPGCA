@@ -1,0 +1,4638 @@
+{
+  "data": "2026-12-03",
+  "inicio": "2025-01-01",
+  "resumo": {
+    "perfis": 33,
+    "openalex": 30,
+    "crossref": 25,
+    "sigaa": 20,
+    "candidatos": 136,
+    "metadadosCrossref": 88,
+    "metadadosCrossrefConsultados": 139
+  },
+  "redes": {
+    "data": "2026-12-03",
+    "pesquisa": 98,
+    "extensao": 279,
+    "perfisComLacunas": 15,
+    "fichasConsultadas": 279,
+    "fichasVerificadas": 279,
+    "acoesNovas": [
+      "EV511-2026"
+    ]
+  },
+  "incorporados": [
+    {
+      "doi": "10.30681/rbegdr.v10i3.15510",
+      "date": "2026-11-20",
+      "title": "Entre lixões e aterros: avanços, contradições e perspectivas da gestão de resíduos em Mato Grosso",
+      "authors": "Daiana Ferreira Dias; Sandro Benedito Sguarezi; Allan Kardec Pinto Acosta Benitez; Ernandes Sobreira Oliveira Junior",
+      "journal": "Revista Brasileira de Estudos de Gestão e Desenvolvimento Regional",
+      "faculty_keys": [
+        "ERNANDES SOBREIRA OLIVEIRA JUNIOR",
+        "SANDRO BENEDITO SGUAREZI"
+      ],
+      "issn": "2966-1870",
+      "theme": "territorio",
+      "source": "https://periodicos.unemat.br/rbedrpp/pt_BR/article/view/15510",
+      "evidence": "Título, data, DOI e autoria conferidos na editora e no Crossref. Atribuição por docentes identificados no cadastro institucional do PPGCA."
+    }
+  ],
+  "cobertura": [
+    {
+      "person": "Ana Paula Dalbem Barbosa",
+      "sources": {
+        "OpenAlex": {
+          "query": "Ana Paula Dalbem Barbosa",
+          "ids": [
+            "A5026091421"
+          ],
+          "orcids": [
+            "0000-0002-6282-4799"
+          ],
+          "pages": 1,
+          "count": 5,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Ana Paula Dalbem Barbosa",
+          "pages": 2,
+          "count": 2,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Antonio Francisco Malheiros",
+      "sources": {
+        "OpenAlex": {
+          "query": "Antonio Francisco Malheiros",
+          "ids": [
+            "A5045517485"
+          ],
+          "orcids": [
+            "0000-0001-8169-0557"
+          ],
+          "pages": 1,
+          "count": 24,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Antonio Francisco Malheiros",
+          "pages": 2,
+          "count": 3,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=61265003",
+          "sha256": "c111252cee77e27c345a9167a07f467fc7b61e7270476a5bf53f5c6d1c4ce7d5",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Aumeri Carlos Bampi",
+      "sources": {
+        "OpenAlex": {
+          "query": "Aumeri Carlos Bampi",
+          "ids": [
+            "A5022640169",
+            "A5107057989"
+          ],
+          "orcids": [
+            "0000-0002-3410-9376"
+          ],
+          "pages": 1,
+          "count": 17,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Aumeri Carlos Bampi",
+          "pages": 2,
+          "count": 7,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=83260001",
+          "sha256": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Aurea Regina Alves Ignacio",
+      "sources": {
+        "OpenAlex": {
+          "query": "Aurea Regina Alves Ignacio",
+          "ids": [
+            "A5076009328"
+          ],
+          "orcids": [
+            "0000-0003-4672-1818"
+          ],
+          "pages": 1,
+          "count": 13,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Aurea Regina Alves Ignacio",
+          "pages": 2,
+          "count": 3,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=83200001",
+          "sha256": "e60b29b66efe5b4589c6c3d4d296ce5e83ec0ad4139125377bd6de8757f1a3cf",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Beatriz Schwantes Marimon",
+      "sources": {
+        "OpenAlex": {
+          "query": "Beatriz Schwantes Marimon",
+          "ids": [
+            "A5026069744",
+            "A5158857861"
+          ],
+          "orcids": [
+            "0000-0002-3608-3739"
+          ],
+          "pages": 1,
+          "count": 50,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Beatriz Schwantes Marimon",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sigaa.unemat.br/sigaa/public/docente/producao.jsf?siape=82328201",
+          "status": "consulta incompleta",
+          "error": "identidade não conferida na página pública",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Breno Dias Vitorino",
+      "sources": {
+        "OpenAlex": {
+          "query": "Breno Dias Vitorino",
+          "ids": [
+            "A5091257365"
+          ],
+          "orcids": [
+            "0000-0002-5293-8581"
+          ],
+          "pages": 1,
+          "count": 9,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Breno Dias Vitorino",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "<urlopen error timed out>"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=320561002",
+          "sha256": "2a0ca7e7afc236a956c1d9ff204fc944aeb4f9c14407af8c9ccf70927e088061",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Carla Galbiati",
+      "sources": {
+        "OpenAlex": {
+          "query": "Carla Galbiati",
+          "ids": [
+            "A5068622947"
+          ],
+          "orcids": [
+            "0000-0001-5442-1562"
+          ],
+          "pages": 1,
+          "count": 3,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Carla Galbiati",
+          "pages": 2,
+          "count": 1,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=80797005",
+          "sha256": "813187588288e0f60ddbd2110fe3bd14638a6f64f928c1eb482f6d317f3019e0",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Carlos Eduardo Young",
+      "sources": {
+        "OpenAlex": {
+          "query": "Carlos Eduardo Young",
+          "ids": [],
+          "orcids": [],
+          "pages": 0,
+          "count": 0,
+          "status": "perfil ausente"
+        },
+        "Crossref": {
+          "query": "Carlos Eduardo Young",
+          "pages": 1,
+          "count": 0,
+          "status": "consulta parcial por nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Celia Alves De Souza",
+      "sources": {
+        "OpenAlex": {
+          "query": "Celia Alves De Souza",
+          "ids": [
+            "A5084981646",
+            "A5112294746",
+            "A5122180632",
+            "A5143680014"
+          ],
+          "orcids": [
+            "0000-0002-9068-9328"
+          ],
+          "pages": 1,
+          "count": 16,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Celia Alves De Souza",
+          "pages": 2,
+          "count": 1,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Claumir Cesar Muniz",
+      "sources": {
+        "OpenAlex": {
+          "query": "Claumir Cesar Muniz",
+          "ids": [
+            "A5039965098"
+          ],
+          "orcids": [
+            "0000-0002-2082-2234"
+          ],
+          "pages": 1,
+          "count": 27,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Claumir Cesar Muniz",
+          "pages": 1,
+          "count": 9,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=65536013",
+          "sha256": "4137bbac6f38974562c0776a1f3057713f4ed154794777fa59f748cfe651ee0a",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Danielle Tavares Teixeira",
+      "sources": {
+        "OpenAlex": {
+          "query": "Danielle Tavares Teixeira",
+          "ids": [
+            "A5073051603"
+          ],
+          "orcids": [],
+          "pages": 1,
+          "count": 0,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Danielle Tavares Teixeira",
+          "pages": 1,
+          "count": 0,
+          "status": "consulta parcial por nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Dionei Jose Da Silva",
+      "sources": {
+        "OpenAlex": {
+          "query": "Dionei Jose Da Silva",
+          "ids": [
+            "A5089163510"
+          ],
+          "orcids": [
+            "0000-0002-6189-9756"
+          ],
+          "pages": 1,
+          "count": 8,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Dionei Jose Da Silva",
+          "pages": 2,
+          "count": 5,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=80970002",
+          "sha256": "52fb15c0d16fecd0bacd88cbdb486446fd557a6a3c52fe88d8aeb078f015d12d",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Eliane Ignotti",
+      "sources": {
+        "OpenAlex": {
+          "query": "Eliane Ignotti",
+          "ids": [
+            "A5070816322",
+            "A5116458761",
+            "A5136216556"
+          ],
+          "orcids": [
+            "0000-0002-9743-1856"
+          ],
+          "pages": 1,
+          "count": 8,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Eliane Ignotti",
+          "pages": 2,
+          "count": 5,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sigaa.unemat.br/sigaa/public/docente/producao.jsf?siape=82314101",
+          "status": "consulta incompleta",
+          "error": "identidade não conferida na página pública",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Ernandes Sobreira Oliveira Junior",
+      "sources": {
+        "OpenAlex": {
+          "query": "Ernandes Sobreira Oliveira Junior",
+          "ids": [
+            "A5017365748",
+            "A5135350384",
+            "A5158510626",
+            "A5163756923"
+          ],
+          "orcids": [
+            "0000-0002-6953-6917"
+          ],
+          "pages": 1,
+          "count": 32,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Ernandes Sobreira Oliveira Junior",
+          "pages": 2,
+          "count": 17,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=118188003",
+          "sha256": "e53b7a7a67f4d538b2126a0ebd0c3fb055bfd31c783edec0a551bfe9ff895fb2",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Gustavo Rodrigues Canale",
+      "sources": {
+        "OpenAlex": {
+          "query": "Gustavo Rodrigues Canale",
+          "ids": [
+            "A5089605884"
+          ],
+          "orcids": [
+            "0000-0002-3932-282X"
+          ],
+          "pages": 1,
+          "count": 20,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Gustavo Rodrigues Canale",
+          "pages": 2,
+          "count": 4,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Immaculada Oliveras Menor",
+      "sources": {
+        "OpenAlex": {
+          "query": "Immaculada Oliveras Menor",
+          "ids": [],
+          "orcids": [],
+          "pages": 0,
+          "count": 0,
+          "status": "perfil ausente"
+        },
+        "Crossref": {
+          "query": "Immaculada Oliveras Menor",
+          "pages": 1,
+          "count": 2,
+          "status": "consulta parcial por nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Josue Ribeiro Da Silva Nunes",
+      "sources": {
+        "OpenAlex": {
+          "query": "Josue Ribeiro Da Silva Nunes",
+          "ids": [
+            "A5082020123"
+          ],
+          "orcids": [
+            "0000-0003-3927-5063"
+          ],
+          "pages": 1,
+          "count": 28,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Josue Ribeiro Da Silva Nunes",
+          "pages": 1,
+          "count": 8,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=66972005",
+          "sha256": "1f5a143b48ee9ebdddc50b72003f5d96ae57dfdc7fa56f2fcc94157ecfb59146",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Juliano Andre Bogoni",
+      "sources": {
+        "OpenAlex": {
+          "query": "Juliano Andre Bogoni",
+          "ids": [
+            "A5163818811"
+          ],
+          "orcids": [],
+          "pages": 1,
+          "count": 0,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Juliano Andre Bogoni",
+          "pages": 1,
+          "count": 0,
+          "status": "consulta parcial por nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=52857001",
+          "sha256": "086e99da07aa9c5dd876584a3369ac0b089ef20352cc69a80690ec5767d98bf0",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Liliane Cristine Schlemer Alcantara",
+      "sources": {
+        "OpenAlex": {
+          "query": "Liliane Cristine Schlemer Alcantara",
+          "ids": [
+            "A5020637619",
+            "A5154442948"
+          ],
+          "orcids": [
+            "0000-0001-8502-720X"
+          ],
+          "pages": 1,
+          "count": 18,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Liliane Cristine Schlemer Alcantara",
+          "pages": 2,
+          "count": 6,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Maira Luiza Spanholi",
+      "sources": {
+        "OpenAlex": {
+          "query": "Maira Luiza Spanholi",
+          "ids": [
+            "A5086907069"
+          ],
+          "orcids": [
+            "0000-0002-2026-7752"
+          ],
+          "pages": 1,
+          "count": 10,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Maira Luiza Spanholi",
+          "pages": 2,
+          "count": 2,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=340631001",
+          "sha256": "3ee5ecfd02b24f6ae28783bf35b16b4ea83c64c801bd50c36fb740d249431eb9",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Manoel Dos S. Filho",
+      "sources": {
+        "OpenAlex": {
+          "query": "Manoel dos Santos Filho",
+          "ids": [
+            "A5007582400",
+            "A5155235257",
+            "A5158236937"
+          ],
+          "orcids": [
+            "0000-0002-9784-7114"
+          ],
+          "pages": 1,
+          "count": 25,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Manoel dos Santos Filho",
+          "pages": 2,
+          "count": 10,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=71440008",
+          "sha256": "9f9fa3398a7432bd654c8f6377d09f77de781f83d5311fdd0f578588918bf7df",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Mara Maria Dutra",
+      "sources": {
+        "OpenAlex": {
+          "query": "Mara Maria Dutra",
+          "ids": [
+            "A5067357057"
+          ],
+          "orcids": [
+            "0000-0003-3944-9107"
+          ],
+          "pages": 1,
+          "count": 1,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Mara Maria Dutra",
+          "pages": 2,
+          "count": 1,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Maria Antonia Carniello",
+      "sources": {
+        "OpenAlex": {
+          "query": "Maria Antonia Carniello",
+          "ids": [
+            "A5085815103"
+          ],
+          "orcids": [
+            "0000-0002-7474-4227"
+          ],
+          "pages": 1,
+          "count": 12,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Maria Antonia Carniello",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=83215001",
+          "sha256": "b3a7bfa30e1a2916fa3fcc5915d47a9415a19e6aa9bc8a7c00ba587a0c76e104",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Maria Aparecida Pereira Pierangelli",
+      "sources": {
+        "OpenAlex": {
+          "query": "Maria Aparecida Pereira Pierangelli",
+          "ids": [],
+          "orcids": [],
+          "pages": 0,
+          "count": 0,
+          "status": "perfil ausente"
+        },
+        "Crossref": {
+          "query": "Maria Aparecida Pereira Pierangelli",
+          "pages": 1,
+          "count": 0,
+          "status": "consulta parcial por nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=110049004",
+          "sha256": "4f95f7cdf04ad8d8fbef2dedfba48329e3b3cf32c704be58f29c5b38b5f22c96",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Patrick Rodrigues Fleury Cabral",
+      "sources": {
+        "OpenAlex": {
+          "query": "Patrick Rodrigues Fleury Cabral",
+          "ids": [
+            "A5089738705"
+          ],
+          "orcids": [
+            "0000-0002-8471-3037"
+          ],
+          "pages": 1,
+          "count": 3,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Patrick Rodrigues Fleury Cabral",
+          "pages": 2,
+          "count": 0,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Ricardo Keichi Umetsu",
+      "sources": {
+        "OpenAlex": {
+          "query": "Ricardo Keichi Umetsu",
+          "ids": [
+            "A5064132518"
+          ],
+          "orcids": [
+            "0000-0002-0345-269X"
+          ],
+          "pages": 1,
+          "count": 1,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Ricardo Keichi Umetsu",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=114819007",
+          "sha256": "c5321d00cddd6836215a64a93fce54a2d2d9cc8e9ff52a6a92ce7bfa87ad6146",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Rodrigo Aranda",
+      "sources": {
+        "OpenAlex": {
+          "query": "Rodrigo Aranda",
+          "ids": [
+            "A5051583041",
+            "A5103030810",
+            "A5153953671",
+            "A5158776447",
+            "A5161269446"
+          ],
+          "orcids": [
+            "0000-0001-7183-1598",
+            "0000-0002-4392-6423"
+          ],
+          "pages": 1,
+          "count": 10,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Rodrigo Aranda",
+          "pages": 3,
+          "count": 5,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Sandra De Souza Hacon",
+      "sources": {
+        "OpenAlex": {
+          "query": "Sandra De Souza Hacon",
+          "ids": [
+            "A5066783754",
+            "A5130622082",
+            "A5147595616"
+          ],
+          "orcids": [
+            "0000-0002-8222-0992"
+          ],
+          "pages": 1,
+          "count": 20,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Sandra De Souza Hacon",
+          "pages": 2,
+          "count": 9,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "status": "vínculo público de perfil ausente",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Sandra Mara Alves Silva Neves",
+      "sources": {
+        "OpenAlex": {
+          "query": "Sandra Mara Alves da Silva Neves",
+          "ids": [
+            "A5027124404",
+            "A5103959864",
+            "A5122249432",
+            "A5122652370",
+            "A5143564304",
+            "A5161170252",
+            "A5163098311"
+          ],
+          "orcids": [
+            "0000-0002-2065-244X"
+          ],
+          "pages": 1,
+          "count": 23,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Sandra Mara Alves da Silva Neves",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=58842001",
+          "sha256": "a4921850ea7b8a6663dc0ff1ddb8244c159edf664d0cec5cba8e762ce7212ddd",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Sandro Benedito Sguarezi",
+      "sources": {
+        "OpenAlex": {
+          "query": "Sandro Benedito Sguarezi",
+          "ids": [
+            "A5050931748"
+          ],
+          "orcids": [
+            "0000-0001-7361-8977"
+          ],
+          "pages": 1,
+          "count": 35,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Sandro Benedito Sguarezi",
+          "pages": 0,
+          "count": 0,
+          "status": "consulta incompleta",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=82438001",
+          "sha256": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Solange Kimie Ikeda Castrillon",
+      "sources": {
+        "OpenAlex": {
+          "query": "Solange Kimie Ikeda Castrillon",
+          "ids": [
+            "A5004698211"
+          ],
+          "orcids": [
+            "0000-0003-1862-4615"
+          ],
+          "pages": 1,
+          "count": 18,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Solange Kimie Ikeda Castrillon",
+          "pages": 2,
+          "count": 7,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=48690002",
+          "sha256": "33019979b1e706dc20179611a84a2a0db2a1879225b3414de1e2859f5edac8dd",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Vagner Ferreira Do Nascimento",
+      "sources": {
+        "OpenAlex": {
+          "query": "Vagner Ferreira Do Nascimento",
+          "ids": [
+            "A5068053258",
+            "A5122692146",
+            "A5136585689"
+          ],
+          "orcids": [
+            "0000-0002-3355-163X"
+          ],
+          "pages": 1,
+          "count": 36,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Vagner Ferreira Do Nascimento",
+          "pages": 2,
+          "count": 34,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=253847001",
+          "sha256": "4105bd5afa65e47fa83ecf6ffe4a8793530a3b6d4707bc1b44a32c0876a6d9a3",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    },
+    {
+      "person": "Wilkinson Lopes Lazaro",
+      "sources": {
+        "OpenAlex": {
+          "query": "Wilkinson Lopes Lazaro",
+          "ids": [
+            "A5040545382"
+          ],
+          "orcids": [
+            "0000-0002-6499-6631"
+          ],
+          "pages": 1,
+          "count": 18,
+          "status": "resultados recuperados; atribuição requer verificação"
+        },
+        "Crossref": {
+          "query": "Wilkinson Lopes Lazaro",
+          "pages": 2,
+          "count": 5,
+          "status": "consulta por ORCID e nome"
+        },
+        "SIGAA": {
+          "url": "https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=118181002",
+          "sha256": "70ec82c45d2a9d7c2fab7b83c5b7a2a94a69fe13ccf6ed5fa60aadf3fc3c2364",
+          "status": "consultado",
+          "source": "https://sigaa.unemat.br/sigaa/public/programa/equipe.jsf?id=655"
+        }
+      }
+    }
+  ],
+  "candidatosDescartados": [
+    {
+      "doi": "10.1590/2317-6369/12024en2026v51e12",
+      "title": "Avaliação da exposição de base a poluentes atmosféricos associados à fumaça em bombeiros e brigadistas durante o treinamento no bioma Pantanal",
+      "date": "2026-01-01",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article",
+      "reason": "Versão em inglês do artigo já catalogado com DOI em português",
+      "evidence": "https://www.scielo.br/j/rbso/a/5BST5PMhm66fThxb98rJ3pQ/?lang=en"
+    },
+    {
+      "doi": "10.1016/j.socscimed.2026.119724",
+      "title": "Causal effect of mandatory elementary education textbooks on literacy and cognition of low socioeconomic status older adults",
+      "date": "2026-08-23",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article",
+      "reason": "Homônimo. O artigo identifica Rodrigo Aranda do Departamento de Economia da Western Michigan University.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/42664748/"
+    }
+  ],
+  "titulosSigaaAReconciliar": [
+    {
+      "title": "EDUCACIÓN AMBIENTAL: PRINCIPIOS Y ENFOQUES HACIA LA CONCIENCIA CRÍTICA",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "ASSOCIAÇÃO DOS PESCADORES PROFISSIONAIS DE CÁCERES, MATO GROSSO, BRASIL: COMO MANTER VIVA A TRADIÇÃO DA PESCA ARTESANAL?ASSOCIATION OF PROFESSIONAL FISHERMEN OF CÁCERES, MATO GROSSO, BRAZIL: HOW TO KEEP THE TRADITION OF ARTISANAL FISHING ALIVE?ASOCIACIÓN DE PESCADORES PROFESIONALES DE CÁCERES, MATO GROSSO, BRASIL: -CÓMO MANTENER VIVA LA TRADICIÓN DE LA PESCA ARTESANAL?",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "SOCIOECONOMIC PROFILE OF WASTE PICKERS: ENVIRONMENTAL ASSOCIATION OF WASTE PICKERS TO RECYCLE (AACR), MATO GROSSO, BRAZIL",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "EL BUEN VIVIR, LOS CONOCIMIENTOS TRADICIONALES Y LOS CONOCIMIENTOS ECOLÓGICOS LOCALES",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "MÁS ALLÁ DE LA RECOLECCIÓN",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "PANORAMA DA COLETA SELETIVA NA PERSPECTIVA DA ASSOCIAÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS DE CÁCERES-MT - ASCARCOVERVIEW OF SELECTIVE COLLECTION FROM THE PERSPECTIVE OF THE ASSOCIATION OF RECYCLABLE MATERIAL COLLECTORS OF CÁCERES-MT - ASCARCVISIÓN GENERAL DE LA RECOGIDA SELECTIVA DESDE LA PERSPECTIVA DE LA ASOCIACIÓN DE RECOGEDORES DE MATERIAL RECICLABLE DE CÁCERES-MT -",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "ca2a50ebe87cfc16e5962af1a53e347aff274357c742f95f488a29f24cf97afe"
+    },
+    {
+      "title": "Net CO Emissions From Dry Inland Waters Persist in the Presence of Vegetation",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "e53b7a7a67f4d538b2126a0ebd0c3fb055bfd31c783edec0a551bfe9ff895fb2"
+    },
+    {
+      "title": "Mapping the silence of the soil: the dynamics of soil organic carbon from 1987 to 2023 in Mato Grosso",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "e53b7a7a67f4d538b2126a0ebd0c3fb055bfd31c783edec0a551bfe9ff895fb2"
+    },
+    {
+      "title": "Background exposure to smoke-related pollutants among firefighters during training in the Pantanal biome",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "e53b7a7a67f4d538b2126a0ebd0c3fb055bfd31c783edec0a551bfe9ff895fb2"
+    },
+    {
+      "title": "A RECICLAGEM SEM QUEM RECICLA: PEGADA AMBIENTAL, RESÍDUOS SÓLIDOS URBANOS E A AUSÊNCIA DOS CATADORES NA PRODUÇÃO CIENTÍFICA (2002-2026)",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "e53b7a7a67f4d538b2126a0ebd0c3fb055bfd31c783edec0a551bfe9ff895fb2"
+    },
+    {
+      "title": "Ecoturismo e Desenvolvimento Socioambiental: Abordagem em Áreas de Concessão Florestal sob a Perspectiva da Lei no 11.284/2006",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "DINÁMICA SOCIOTERRITORIAL Y FORMACIÓN DE JUARA EN LA AMAZONÍA DE MATO GROSSO: COLONIZACIÓN, EXPANSIÓN DE LA FRONTERA AGRÍCOLA Y CUESTIONES AMBIENTALES",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "Transformações Socioambientais na Terra Indígena (TI) Urubu Branco: Implicações no Modo de Vida Tradicional do Povo Apyãwa em Mato Grosso, Brasil",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "O PAPEL DO ESTADO NA APLICAÇÃO DO ART. 1.276 DO CÓDIGO CIVIL NA EFETIVAÇÃO DO DIREITO À MORADIA E NA REDUÇÃO DO DÉFICIT HABITACIONAL NO BRASIL",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "EL ECOFEMINISMO Y LOS DESAFÍOS SOCIOAMBIENTALES EN BRASIL",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "EFEITOS SOCIOAMBIENTAIS DA INSTALAÇÃO DE UMA USINA HIDRELÉTRICA NA FRONTEIRA ENERGÉTICA NA AMAZÔNIA: ESTUDO DE CASO DA UHE COLÍDER EM MATO GROSSO",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "TERRA E POVO TAPAYUNA: violência, aniquilamento, desterritorialização e (r)existência no avanço da fronteira capitalista no Vale do Arinos-MT",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "A Tecnologia, a Ética e a Responsabilidade Socioambiental em Tempos de Crise: Reflexões Ecossociais a Partir de Hans Jonas",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "O ENSINO DE GEOGRAFIA EM UMA ESCOLA PÚBLICA: PERCEPÇÕES SOCIOAMBIENTAIS DOCENTES FRENTE À EXPANSÃO AGRÍCOLA CAPITALISTA NA AMAZÔNIA NORTE MATO-GROSSENSE",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "Ciência e Vozes da Amazônia na COP-30",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "Crecimiento urbano e impactos ambientales en la Amazonía Legal brasileña: el caso de Sinop/MT",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    },
+    {
+      "title": "POLÍTICAS PÚBLICAS VOLTADAS AO CAMPESINATO: EFEITOS SIGNIFICATIVOS NO ASSENTAMENTO SANTO ANTÔNIO DO BELEZA, VILA RICA - MTPUBLIC POLICIES AIMED AT THE PEASANTRY: SIGNIFICANT EFFECTS IN THE SANTO ANTÔNIO DO BELEZA SETTLEMENT, VILA RICA - MTPOLÍTICAS PÚBLICAS ORIENTADAS AL CAMPESINADO: EFECTOS SIGNIFICATIVOS EN EL ASENTAMIENTO SANTO ANTÔNIO DO BELEZA, VILA RICA - MT",
+      "status": "título a reconciliar por DOI e editora",
+      "sourceHash": "7be0ef9c85149fea33a8bfbe9248cdce521a8739dc9124ced722ce97f35d8789"
+    }
+  ],
+  "pendencias": [
+    {
+      "doi": "10.1002/9781394307166.ch05",
+      "title": "Human Pressure on the Pantanal: A Four‐decade Analysis of Land Cover Changes, Ecological Degradation, and Future Prospects",
+      "date": "2025-12-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "other"
+    },
+    {
+      "doi": "10.1016/j.erss.2026.105039",
+      "title": "What makes community energy solutions last? Shared internet as a governance anchor for microgrid longevity in the Amazon – A mixed-methods study",
+      "date": "2026-10-28",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2026.181538",
+      "title": "Corrigendum to “The effect of fire on the carbon fluxes and productivity of Brazilian woodland savannas” [Science of The Total Environment volume 987 (2025) 179626]",
+      "date": "2026-02-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1016/j.ssmph.2025.101851",
+      "title": "Taxing for healthier beginnings: The impact of a major tobacco tax hike on birth weight in Mexico",
+      "date": "2025-08-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1038/s41477-026-02461-y",
+      "title": "Reply to Leuzinger and Körner: Increasing tree size across Amazonia detected by plot-networks",
+      "date": "2026-11-05",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1111/1365-2745.70305/v2/response1",
+      "title": "Author response for \"Unravelling the drivers of island species richness in tropical savannas\"",
+      "date": "2025-12-08",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "peer-review"
+    },
+    {
+      "doi": "10.1111/1365-2745.70318/v2/response1",
+      "title": "Author response for \"Wide variation in hydraulic safety margins across and within Southern Amazonian forests\"",
+      "date": "2025-10-31",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "peer-review"
+    },
+    {
+      "doi": "10.1111/ele.70191/v2/response1",
+      "title": "Author response for \"Forest Age Rivals Climate to Explain Reproductive Allocation Patterns in Forest Ecosystems Globally\"",
+      "date": "2025-06-17",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "peer-review"
+    },
+    {
+      "doi": "10.1111/ele.70191/v3/response1",
+      "title": "Author response for \"Forest Age Rivals Climate to Explain Reproductive Allocation Patterns in Forest Ecosystems Globally\"",
+      "date": "2025-06-27",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "peer-review"
+    },
+    {
+      "doi": "10.13140/rg.2.2.14153.30568",
+      "title": "Investigação de exposição ao vírus mayaro em animais domésticos das aldeias indígenas do Pantanal de Mato Grosso, 2025",
+      "date": "2026-11-06",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.13140/rg.2.2.16427.40480",
+      "title": "Investigation of Saint Louis encephalitis virus in indigenous communities of the Pantanal of Mato Grosso, Brazil, 2025",
+      "date": "2026-11-03",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.13140/rg.2.2.20005.67042",
+      "title": "Serological survey of western equine encephalitis virus in domestic animals from indigenous communities of the Pantanal, west-central Brazil",
+      "date": "2026-11-05",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.13140/rg.2.2.20864.19204",
+      "title": "Relato de experiência: vigilância de agentes zoonóticos em comunidades de povos indígenas e tradicionais do Pantanal",
+      "date": "2026-11-06",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.13140/rg.2.2.24357.26089",
+      "title": "Serological investigation of West Nile virus in domestic animals from indigenous communities in the Pantanal: preliminary data",
+      "date": "2026-11-05",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.13140/rg.2.2.30478.32324",
+      "title": "Investigation of the exposure to ilheus virus of domestic animals of indigenous communities of the Pantanal, Mato Grosso, Brazil",
+      "date": "2026-11-03",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.15485/2523672",
+      "title": "Reproductive and leaf litterfall fluxes in forest ecosystem sites globally (1950-2022)",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.1590/0034-7167-2024-0555pt",
+      "title": "Interações entre estresse ocupacional, fadiga por compaixão e engajamento no trabalho em enfermeiros",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.1590/0034-7167-2025-0082pt",
+      "title": "Reiki como ferramenta potencializadora de cuidado na perspectiva da complexidade: pesquisa qualitativa",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1590/0034-7167.202578supl101es",
+      "title": "Dilemas éticos en el trabajo de los profesionales de enfermería",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1590/0034-7167.202578supl101pt",
+      "title": "Dilemas éticos no trabalho dos profissionais de enfermagem",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.1590/1980-220x-reeusp-2026-0074en",
+      "title": "Satisfacción con la experiencia académica de los estudiantes de enfermería admitidos mediante acciones afirmativas",
+      "date": "2026-01-01",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1590/1980-220x-reeusp-2026-0074pt",
+      "title": "Satisfação com a experiência acadêmica de estudantes de enfermagem admitidos por ações afirmativas",
+      "date": "2026-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.1590/2358-28982026e210705p",
+      "title": "Custos das hospitalizações como impacto da poluição atmosférica por queimadas e incêndios florestais na Amazônia Legal e Cerrado setentrional no Brasil (2010-2021)",
+      "date": "2026-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.17026/ls/ox7li2",
+      "title": "Data for: Methane emissions through water hyacinth are controlled by plant traits and environmental conditions",
+      "date": "2026-05-20",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.17605/osf.io/4pw2b",
+      "title": "ARBOVIROSES EM POVOS INDÍGENAS: UMA REVISÃO INTEGRATIVA SOBRE EXPOSIÇÃO VIRAL, FATORES AMBIENTAIS E CONHECIMENTOS ECOLÓGICOS TRADICIONAIS",
+      "date": "2026-10-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.17605/osf.io/64hjs",
+      "title": "Climate change and environmental circulation of enteroparasites in the Pantanal: eco-epidemiological mechanisms and implications for traditional communities",
+      "date": "2026-08-24",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.17605/osf.io/6nmgk",
+      "title": "Mensuração de estradiol, testosterona e 11-cetotestosterona para sexagem e estadiamento gonadal em Siluriformes: uma revisão de escopo.",
+      "date": "2026-07-13",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.17605/osf.io/c5ztv",
+      "title": "Interações tróficas fauna-palmeira envolvendo espécies do gênero Attalea em biomas brasileiros",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.18270/rce.5422",
+      "title": "El cáncer y la salud mental una relación en doble vía (Brasil – Colombia)",
+      "date": "2026-11-06",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.18554/reas.8152",
+      "title": "A prevalência de sintomas depressivos entre profissionais de enfermagem do pronto atendimento no contexto pandêmico",
+      "date": "2026-11-11",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-10423892/v1",
+      "title": "The new microclimatic scenario of the Pantanal: a temporal analysis of thermo-pollutant dynamics",
+      "date": "2026-07-22",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-10973377/v1",
+      "title": "Interaction Effects of PM2.5 and High Temperatures on the Respiratory Health of Vulnerable Age Groups in the Brazilian Amazon.",
+      "date": "2026-09-09",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11220181/v1",
+      "title": "Two mechanisms behind the drying of the Pantanal: less water arriving",
+      "date": "2026-11-10",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.2139/ssrn.5247299",
+      "title": "Empowering Remote Communities: The Feasibility of Solar Pv Micro-Grids in the Brazilian Amazon",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.2139/ssrn.6828060",
+      "title": "Aquatic pathways drive mercury biomagnification in a tropical floodplain food web up to jaguars (Panthera onca)",
+      "date": "2026-01-01",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.22477/9788570132468.cap2",
+      "title": "A Floresta Amazônica em transformação devido ao desmatamento, queimadas e as mudanças climáticas globais",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.22533/at.ed.609112526025",
+      "title": "A COLETA SELETIVA DE RESÍDUOS SÓLIDOS NA REGIÃO SUDOESTE DE MT: DESAFIOS PARA A EDUCAÇÃO AMBIENTAL",
+      "date": "2025-02-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.26694/reppggeo.v12i3.7638",
+      "title": "CARACTERÍSTICAS MORFOMÉTRICAS E HIDRODINÂMICA DA BACIA HIDROGRÁFICA DO CÓRREGO CACHOEIRINHA, MUNICÍPIO DE CÁCERES - MATO GROSSO",
+      "date": "2025-11-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v12i3.7645",
+      "title": "EVOLUÇÃO DA PISCICULTURA NO ESTADO DE MATO GROSSO: PANORAMA DA CADEIA PRODUTIVA DE PEIXES EM CATIVEIROS",
+      "date": "2025-11-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article",
+      "reason": "Página da revista informa publicação em 2025, mas o fascículo traz 2023. Conciliar data original antes de incluir."
+    },
+    {
+      "doi": "10.26694/reppggeo.v12i3.7650",
+      "title": "HIDRODINÂMICA DA BACIA HIDROGRAFICA DO CÓRREGO CARAMUJO - MATO GROSSO",
+      "date": "2025-11-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v12i3.7657",
+      "title": "PERIFERIA URBANA E EXCLUSÃO NA FRONTEIRA CAPITALISTA AMAZÔNICA: ESTUDO DO LOTEAMENTO MORADIA BELA VISTA EM COLÍDER, MT",
+      "date": "2025-11-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v12i3.7663",
+      "title": "USO E OCUPAÇÃO DA TERRA E MUDANÇAS TIPOLÓGICAS NO CÓRREGO DA SAÚDE, JAURU-MATO GROSSO",
+      "date": "2025-11-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article",
+      "reason": "PDF informa publicação em abril de 2024 e o índice retorna data posterior; conferir versão e data original."
+    },
+    {
+      "doi": "10.26694/reppggeo.v7i1.7889",
+      "title": "FORMAÇÃO GEOLÓGIA E GEOMORFOLOGICA DA BACIA HIDROGRÁFICA DO CORREGO SALOBRA: PORTO ESTRELA, MATO GROSSO",
+      "date": "2025-11-30",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v7i1.7890",
+      "title": "CARACTERIZAÇÃO AMBIENTAL DA BACIA HIDROGRÁFICA DO RIO BRANCO, CONTRIBUINTE DO PANTANAL MATO-GROSSENSE",
+      "date": "2025-11-30",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v7i1.7891",
+      "title": "SISTEMAS DENUDACIONAIS E AGRADACIONIAS NO CORREDOR FLUVIAL DO RIO PARAGUAI EM CÁCERES, PANTANAL SUPERIOR, MATO GROSSO",
+      "date": "2025-11-30",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v7i1.7895",
+      "title": "PROCESSO DE URBANIZAÇÃO DA BACIA DO SANGRADOURO CÁCERES, MATO GROSSO",
+      "date": "2025-11-30",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v8i3.7843",
+      "title": "ASPECTOS FÍSICO-AMBIENTAIS NA BACIA HIDROGRÁFICA DO RIO SEPOTUBA, ALTO PARAGUAI – MATO GROSSO",
+      "date": "2025-11-23",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v8i3.7875",
+      "title": "ESTRUTURA DA COMUNIDADE ARBÓREA DE UMA ÁREA DE CERRADO, SUDOESTE DO ESTADO DE MATO GROSSO, FRONTEIRA BRASIL – BOLÍVIA",
+      "date": "2025-11-29",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.26694/reppggeo.v9i1.7734",
+      "title": "VARIÁVEIS HIDRODINÂMICAS E SEDIMENTOLÓGICAS NO BAIXO CURSO DO RIO CABAÇAL EM CÁCERES – MT",
+      "date": "2025-11-20",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.30681/978-85-7911-287-4",
+      "title": "Nascentes urbanas: um olhar para a conservação",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "edited-book"
+    },
+    {
+      "doi": "10.30681/978-85-7911-288-1",
+      "title": "Modelagem e experimentação em Biologia: um guia prático",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "edited-book"
+    },
+    {
+      "doi": "10.30681/978-85-7911-290-4",
+      "title": "Pantanal invisível: guia de macroinvertebrados aquáticos",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "edited-book"
+    },
+    {
+      "doi": "10.31223/x5ht8c",
+      "title": "Spatio-temporal Analysis of Vegetation Disturbance and Recovery in the Cerrado-Amazon Transition Using Landsat Time Series and Deep Learning",
+      "date": "2025-10-22",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.32749/nucleodoconhecimento.com.br/economia/inadimplencia-nos-servicos",
+      "title": "Inadimplência nos serviços de água e esgotamento sanitário em Manaus/AM: uma análise dos impactos da pandemia",
+      "date": "2025-01-09",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.32749/nucleodoconhecimento.com.br/meio-ambiente/diagnostico-ambiental",
+      "title": "Diagnóstico ambiental das áreas de proteção de mananciais currais e pedras no distrito federal",
+      "date": "2025-11-07",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.3390/psychiatryint7060267",
+      "title": "Positive Mental Health, General Self-Efficacy, and Anxiety and Depressive Symptoms Among Health Sciences Students During the COVID-19 Pandemic: A Cross-Sectional Study",
+      "date": "2026-12-01",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.34734/fzj-2025-01877",
+      "title": "Canopy functional trait variation across Earth’s tropical forests",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.34734/fzj-2026-00296",
+      "title": "Determinants of L-band backscatter in dry tropical ecosystems: Implications for biomass mapping",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30164.2",
+      "title": "Ficha de Mico emiliae",
+      "date": "2025-03-19",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30187.2",
+      "title": "Ficha de Sapajus apella",
+      "date": "2025-03-27",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30194.1",
+      "title": "Ficha de Plecturocebus grovesi",
+      "date": "2025-01-28",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30200.2",
+      "title": "Ficha de Ateles chamek",
+      "date": "2025-02-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30201.2",
+      "title": "Ficha de Ateles marginatus",
+      "date": "2025-02-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30204.2",
+      "title": "Ficha de Alouatta caraya",
+      "date": "2025-02-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30205.2",
+      "title": "Ficha de Alouatta discolor",
+      "date": "2025-02-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30246.2",
+      "title": "Ficha de Chiropotes albinasus",
+      "date": "2025-02-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.30273.2",
+      "title": "Ficha de Plecturocebus vieirai",
+      "date": "2025-02-12",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "dataset"
+    },
+    {
+      "doi": "10.37002/salve.ficha.38948.2",
+      "title": "Ficha de Aotus azarae",
+      "date": "2025-01-16",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.37689/acta-ape/2025spe09e",
+      "title": "Medicina tradicional indígena en la formación de enfermeros y sus aportes para las prácticas avanzadas.",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.37689/acta-ape/2025spe09f",
+      "title": "Médecine traditionnelle indigène dans la formation des infirmiers et soutiens pour les pratiques avancées",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.37689/acta-ape/2025spe09p",
+      "title": "Medicina tradicional indígena na formação de enfermeiros e subsídios para práticas avançadas",
+      "date": "2025-01-01",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.47094/978-65-284-0417-9/52-62",
+      "title": "ATUAÇÃO DAS MULHERES EMPREENDEDORAS NA FEIRA MUNICIPAL DE JUARA – MT",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.47242/978-65-82825-00-2-32",
+      "title": "ANÁLISES DOS EFEITOS DAS FAKE NEWS NA EDUCAÇÃO AMBIENTAL E AS ESTRATÉGIAS DE COMBATE: REVISÃO NARRATIVA",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-82825-01-9-10",
+      "title": "TRANSFORMAÇÃO DA PAISAGEM NATURAL NA ORLA DO RIO PARAGUAI NA CIDADE DE CÁCERES - MATO GROSSO, BRASIL",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-82825-01-9-12",
+      "title": "GEOTECNOLOGIAS APLICADAS AO ESTUDO DO DESMATAMENTO E USO DA TERRA NA SUB-BACIA DO CÓRREGO DO SANGUE",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-82825-01-9-14",
+      "title": "PRESSÃO ANTRÓPICA NA PAISAGEM DA BACIA HIDROGRÁFICA DO RIO SANTA RITA/MT, BRASIL",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-82825-01-9-6",
+      "title": "ANÁLISE MULTITEMPORAL DA COBERTURA VEGETAL E USOS DA TERRA NA BACIA HIDROGRÁFICA DO RIO SEPOTUBA, MATO GROSSO – BRASIL",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-82825-02-6-23",
+      "title": "O USO DA GEOTECNOLOGIA COMO FERRAMENTA NO GERENCIAMENTO DE RISCO CARDIOVASCULAR EM TERRITÓRIO DA ATENÇÃO BÁSICA",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-87959-53-5-10",
+      "title": "DINÂMICA ESPAÇO TEMPORAL DA COBERTURA VEGETAL E USO DA TERRA DA BACIA HIDROGRÁFICA DO RIO SANTA RITA-MT, BRASIL",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-87959-54-2-38",
+      "title": "ANÁLISE GEOECOLÓGICA DA PAISAGEM DA RESERVA DE DESENVOLVIMENTO SUSTENTÁVEL DE QUILOMBOS DE BARRA DO TURVO/SP",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-87959-56-6-42",
+      "title": "ANÁLISE DA CAPACIDADE E CONFLITO DE USO DA TERRA DO MUNICÍPIO MATO-GROSSENSE DE MIRASSOL D’OESTE, BRASIL",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47242/978-65-87959-99-3-21",
+      "title": "ANÁLISE DA SUSCEPTIBILIDADE À EROSÃO HÍDRICA LAMINAR NA BACIA HIDROGRÁFICA DO RIO JAUQUARA, MT - BRASIL",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47402/ed.ep.c25331373",
+      "title": "QUALIDADE NA PRESTAÇÃO DE SERVIÇO EM UMA EMPRESA AUTO ELÉTRICA EM JUARA-MT",
+      "date": "2025-06-13",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47402/ed.ep.c2547024076",
+      "title": "O USO DE PEIXES NATIVOS COMO CONTROLE BIOLÓGICO DE LARVAS DO Aedes Aegypti",
+      "date": "2025-03-10",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47402/ed.ep.c2547125076",
+      "title": "CONDIÇÕES AMBIENTAIS DOS CÓRREGOS URBANOS DE UMA CIDADE PANTANEIRA COM A PRESENÇA DE LARVAS DO AEDES AEGYPTI",
+      "date": "2025-03-10",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47402/ed.ep.c2547226076",
+      "title": "LESÕES CUTÂNEAS: UMA QUESTÃO DE ATENÇÃO BÁSICA",
+      "date": "2025-03-10",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.47879/ed.ep.20250101p272",
+      "title": "PLATAFORMA DE GESTÃO DA EMPREGABILIDADE DE EGRESSOS DE UMA ESCOLA TÉCNICA DE CAFELÂNDIA/SP",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.48016/agendaodscap5",
+      "title": "EMANCIPAÇÃO DA EXTENSÃO UNIVERSITÁRIA: UMA TRANSFORMAÇÃO PARADIGMÁTICA NA EDUCAÇÃO SUPERIOR",
+      "date": "2025-04-13",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.48209/978-65-5417-805-3",
+      "title": "O Programa PET Equidade como Estratégia de Intermediação entre o Currículo Prescrito, o Currículo Vivido e a Formação em Saúde em Conexão com o SUS",
+      "date": "2026-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.5061/dryad.612jm64kr",
+      "title": "Data and code from: Unravelling the drivers of island species richness in tropical savannas",
+      "date": "2026-03-03",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.51189/v-conacea/86930",
+      "title": "GESTÃO DE RESÍDUOS SÓLIDOS: A EXPERIÊNCIA DO TURISMO DE BASE COMUNITÁRIA DA COMUNIDADE DO CINTURÃO VERDE-FACÃO, CÁCERES, MATO GROSSO",
+      "date": "2026-09-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.51189/vi-conacea/86930",
+      "title": "GESTÃO DE RESÍDUOS SÓLIDOS: A EXPERIÊNCIA DO TURISMO DE BASE COMUNITÁRIA DA COMUNIDADE DO CINTURÃO VERDE-FACÃO, CÁCERES, MATO GROSSO",
+      "date": "2026-09-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.51189/vi-conbiv/75772",
+      "title": "INTERFERÊNCIA ANTRÓPICA NA ALIMENTAÇÃO DO MACACO-ARANHA-DE-CARA-BRANCA (ATELES MARGINATUS) NO PARQUE NATURAL MUNICIPAL FLORESTAL DE SINOP, MT",
+      "date": "2026-05-04",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.51189/vii-coninters/91062",
+      "title": "SERVIÇOS ECOSSISTÊMICOS EM UMA ÁREA PROTEGIDA DO CERRADO MATO GROSSENSE: CONTRIBUIÇÕES PARA A SUSTENTABILIDADE",
+      "date": "2026-09-21",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.51859/amplla.ecv5467-9",
+      "title": "EDUCAÇÃO POPULAR E AS CONTRIBUIÇÕES DE PAULO FREIRE COM AS PEDAGOGIAS DA AUTONOMIA, DO OPRIMIDO E DA ESPERANÇA",
+      "date": "2025-12-30",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.51891/rease.v11i2.18258",
+      "title": "ESTRATÉGIAS E IMPACTOS DA GESTÃO HOSPITALAR DURANTE A COVID-19: PERSPECTIVAS PARA O FUTURO",
+      "date": "2025-02-24",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.5194/egusphere-egu24-19716",
+      "title": "\"Fire impacts in the Cerrado: Integrating LiDAR and field data to monitor vegetation structure and post-fire recovery.\"",
+      "date": "2025-01-20",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.5194/egusphere-egu24-8510",
+      "title": "The GEO-TREES initiative: high-accuracy ground data for satellite-derived biomass mapping",
+      "date": "2025-01-20",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.5281/zenodo.18300311",
+      "title": "Data from: Detected shifts towards drought-adaptive strategies in the Amazon Forest over the last four decades",
+      "date": "2026-01-19",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.21843779",
+      "title": "Raw GBIF occurrence records of Desmodus rotundus used for ecological niche modelling across the Neotropics",
+      "date": "2026-08-07",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22757360",
+      "title": "Para Além do Silêncio: Conhecendo Demandas, Emoções e Dificuldades de Pertencimento na Adolescência",
+      "date": "2026-09-15",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22758077",
+      "title": "Diálogos Contemporâneos em Ciências Humanas: Da Formação Docente às Dinâmicas Sociais e Tecnológicas na Escola",
+      "date": "2026-09-15",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22761057",
+      "title": "Levantamento da Avifauna na Universidade do Estado de Mato Grosso (UNEMAT), Campus Tangará da Serra-MT",
+      "date": "2026-09-15",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22761190",
+      "title": "Experimentação e Aprendizagem em Biologia: O Desenvolvimento de Anfíbios como Experiência de Investigação no Laboratório",
+      "date": "2026-09-15",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22761507",
+      "title": "Estudos Avançados em Ciências Biológicas: Biodiversidade, Serviços Ecossistêmicos e Biotecnologia",
+      "date": "2026-09-15",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.22877862",
+      "title": "Supplementary data - Carbon accumulation in tropical dry forests and savannas despite widespread land cover change, revealed by radar remote sensing",
+      "date": "2026-09-21",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.23188580",
+      "title": "Thermal limits and sensitivity of Brosimum rubescens Taub. (Moraceae): Implications for monodominance in a warming climate",
+      "date": "2026-10-06",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.23424345",
+      "title": "Anais da XIII Semana científica e de extensão Água, vida e clima: uma relação que precisamos entender",
+      "date": "2025-10-17",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.23461234",
+      "title": "diatom-shift: cross-atlas generalization of diatom image classifiers",
+      "date": "2026-10-19",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.23598120",
+      "title": "Diversas pero no dispersas. Experiencia de investigación-acción feminista en las comunidades de Cinturão Verde y Facão (Cáceres, Mato Grosso, Brasil)",
+      "date": "2026-10-23",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5281/zenodo.24715210",
+      "title": "Raw iNaturalist Data on Apoidea and Vespoidea in Mato Grosso, Brazil (2024–2025)",
+      "date": "2026-12-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5285/b5486372-a0f2-4cd5-b017-0916418ad2ce",
+      "title": "Mean annual ecosystem carbon fluxes in woody, grass and soil pools across intact tropical savannas and dry forests at 10 km resolution, 2000-2024",
+      "date": "2026-09-28",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5380/raega.v63i2.99704",
+      "title": "EVENTOS DE SECA, VARIABILIDADE ESPACIAL E TEMPORAL DA CHUVA NO PANTANAL BRASILEIRO",
+      "date": "2025-08-20",
+      "sources": [
+        "Crossref"
+      ],
+      "crossref": "journal-article"
+    },
+    {
+      "doi": "10.54899/dcs.v23i101.027",
+      "title": "EDUCAÇÃO AMBIENTAL (EA) COMO MECANISMO TRANSVERSAL ENTRE A EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA (EPT) E A EDUCAÇÃO POPULAR (EP)",
+      "date": "2026-11-19",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado",
+      "reason": "Autor e DOI identificados na editora; contribuição ao PPGCA em conferência."
+    },
+    {
+      "doi": "10.55161/delq8140",
+      "title": "Conserving Ecosystems and Their Connectivity for Health Promotion in the Amazon",
+      "date": "2025-11-11",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "report"
+    },
+    {
+      "doi": "10.55161/jofu4548",
+      "title": "Conservação de ecossistemas e sua conectividade para a promoção da saúde na Amazônia",
+      "date": "2025-11-11",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "report"
+    },
+    {
+      "doi": "10.55161/ksgl5884",
+      "title": "SUMÁRIO EXECUTIVO - CONECTIVIDADE DA AMAZÔNIA PARA UM PLANETA VIVO",
+      "date": "2025-11-11",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "report"
+    },
+    {
+      "doi": "10.55161/rerz3859",
+      "title": "Conservar los ecosistemas y su conectividad para promover la salud en la Amazonía",
+      "date": "2025-11-11",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.55161/stvf1003",
+      "title": "Informe de Evaluación de la Amazonía 2025: Conectividad de la Amazonía para un Planeta Vivo",
+      "date": "2025-08-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.55161/tzqj8693",
+      "title": "Relatório de Avaliação da Amazônia 2025: Conectividade de a Amazônia para um Planeta Vivo",
+      "date": "2025-08-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.55161/wzhb2034",
+      "title": "Amazon Assessment Report 2025: Connectivity of the Amazon for a Living Planet",
+      "date": "2025-08-26",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.55161/yskx4713",
+      "title": "RESUMEN EJECUTIVO - CONECTIVIDAD DE LA AMAZONÍA PARA UN PLANETA VIVO",
+      "date": "2025-11-11",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.5521/forestplots.net/2026_1",
+      "title": "Data package for 'Beú R. G., et al. 2026. Wide variation in hydraulic safety margins across and within Southern Amazon forests, Journal of Ecology, 14. https://doi.org/10.1111/1365-2745.70318'",
+      "date": "2026-03-31",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.55449/conresol.8.25.iii-018",
+      "title": "EDUCAÇÃO AMBIENTAL CRÍTICA: EXPERIÊNCIA TRANSFORMADORA COM CATADORES NUMA ASSOCIAÇÃO DE RECICLAGEM",
+      "date": "2025-05-06",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.55449/conresol.8.25.viii-011",
+      "title": "Paralelo do marco legal de organizações de catadores de materiais recicláveis: Brasil e Moçambique",
+      "date": "2025-05-06",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.55905/revconv.18n.5-364",
+      "title": "Assistência psicológica no luto antecipatório em pacientes paliativos: uma revisão",
+      "date": "2025-05-27",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.56238/1stcongresssevenmultidisciplinarystudies-165",
+      "title": "Climate emergency: A proposal for a socio-participatory conservation unit for water restoration in the Pantanal",
+      "date": "2025-09-08",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "proceedings-article"
+    },
+    {
+      "doi": "10.56238/sevened2024.037-185",
+      "title": "ORIGINAL PEOPLES AND TRADITIONAL COMMUNITIES AND PUBLIC POLICIES IN BRAZIL",
+      "date": "2025-01-24",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.56238/sevened2024.041-027",
+      "title": "EMPIRICAL APPROACH/SOCIAL REPRESENTATIONS: PERCEPTION OF THE BODY AT WORK AMONG COOPERATIVE WOMEN OF THE CATAMATO NETWORK",
+      "date": "2025-03-14",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.56238/sevened2025.029-045",
+      "title": "OVERVIEW OF SELECTIVE COLLECTION FROM THE PERSPECTIVE OF THE ASSOCIATION OF RECYCLABLE MATERIAL COLLECTORS OF CÁCERES-MT – ASCARC Authors Karen Mamoré de Matos Sebalhos",
+      "date": "2025-09-22",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "book-chapter"
+    },
+    {
+      "doi": "10.56238/sevened2025.029-061",
+      "title": "CLIMATE EMERGENCY: A PROPOSAL FOR A SOCIO-PARTICIPATORY CONSERVATION UNIT FOR WATER RESTORATION IN THE PANTANAL",
+      "date": "2025-09-22",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    },
+    {
+      "doi": "10.56238/sevened2025.036-002",
+      "title": "REGULATORY CHALLENGES OF THE CARBON CREDIT MARKET IN BRAZIL",
+      "date": "2025-11-10",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "edited-book"
+    },
+    {
+      "doi": "10.58210/rie4048",
+      "title": "As redes sociais e o mal-estar do indivíduo no neoliberalismo tecnoinformacional",
+      "date": "2026-11-16",
+      "sources": [
+        "Crossref",
+        "OpenAlex"
+      ],
+      "crossref": "journal-article",
+      "reason": "Autor e DOI identificados na editora; contribuição ao PPGCA em conferência."
+    },
+    {
+      "doi": "10.64628/ade.mkg93faaj",
+      "title": "Clima, ambiente e saúde: uma ligação fundamental que continua fora do centro do debate",
+      "date": "2025-11-20",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.64628/ade.u9fcpuycw",
+      "title": "Environment and health: a connection that remains unseen in the Climate Change Conferences",
+      "date": "2025-11-21",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "posted-content"
+    },
+    {
+      "doi": "10.71819/gwyj2y",
+      "title": "Coleção de Ictiofauna da Universidade do Estado de Mato Grosso - UNEMAT Cáceres",
+      "date": "2025-01-01",
+      "sources": [
+        "OpenAlex"
+      ],
+      "crossref": "não recuperado"
+    }
+  ],
+  "acoesVerificadas": [
+    {
+      "id": "EV511-2026",
+      "title": "Viveiro educador: Pequenas Mãos que Restauram o Pantanal e o Cerrado",
+      "year": 2026,
+      "type": "EVENTO",
+      "docs": "SOLANGE KIMIE IKEDA CASTRILLON (MEMBRO)",
+      "faculty": [
+        "SOLANGE KIMIE IKEDA CASTRILLON"
+      ],
+      "graphFaculty": [
+        "SOLANGE KIMIE IKEDA CASTRILLON"
+      ],
+      "graphPeople": [
+        {
+          "key": "LOCAL:EV511-2026:RONALDO OLEGARIO DA SILVA",
+          "name": "RONALDO OLEGÁRIO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "role": "MEMBRO",
+          "category": "DOCENTE",
+          "program": true,
+          "identifiedAcrossProjects": true
+        },
+        {
+          "key": "SIGAA:https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002",
+          "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+          "role": "COORDENADOR(A)",
+          "category": "DOCENTE",
+          "program": false,
+          "identifiedAcrossProjects": true
+        },
+        {
+          "key": "LOCAL:EV511-2026:JOSE APARECIDO MACEDO",
+          "name": "JOSÉ APARECIDO MACEDO",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELISANGELA FRANCISCA DA SILVA",
+          "name": "ELISANGELA FRANCISCA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:BRUNA CAROLINE PASPARDELLI CORTELETE",
+          "name": "Bruna Caroline Paspardelli Cortelete",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:MAURA RODRIGUES PALOCIO",
+          "name": "Maura Rodrigues Palocio",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ANA LIVIA BORGES FARIAS",
+          "name": "ANA LÍVIA BORGES FARIAS",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:EDUARDO FAGUNDES MENDES",
+          "name": "EDUARDO FAGUNDES MENDES",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELLEN CRISTINA MAGALHAES NACANISHI",
+          "name": "Ellen Cristina Magalhães Nacanishi",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        }
+      ],
+      "membershipEvidence": [
+        {
+          "key": "LOCAL:EV511-2026:RONALDO OLEGARIO DA SILVA",
+          "name": "RONALDO OLEGÁRIO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "role": "MEMBRO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "SIGAA:https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002",
+          "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+          "role": "COORDENADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:JOSE APARECIDO MACEDO",
+          "name": "JOSÉ APARECIDO MACEDO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELISANGELA FRANCISCA DA SILVA",
+          "name": "ELISANGELA FRANCISCA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:BRUNA CAROLINE PASPARDELLI CORTELETE",
+          "name": "Bruna Caroline Paspardelli Cortelete",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:MAURA RODRIGUES PALOCIO",
+          "name": "Maura Rodrigues Palocio",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ANA LIVIA BORGES FARIAS",
+          "name": "ANA LÍVIA BORGES FARIAS",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:EDUARDO FAGUNDES MENDES",
+          "name": "EDUARDO FAGUNDES MENDES",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELLEN CRISTINA MAGALHAES NACANISHI",
+          "name": "Ellen Cristina Magalhães Nacanishi",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        }
+      ],
+      "teamAudit": {
+        "verified": true,
+        "sourceKind": "public_detail",
+        "date": "2026-12-03",
+        "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+        "team": [
+          {
+            "name": "RONALDO OLEGÁRIO DA SILVA",
+            "key": "RONALDO OLEGARIO DA SILVA",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+            "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+            "category": "DOCENTE",
+            "role": "MEMBRO",
+            "portal": "https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=48690002"
+          },
+          {
+            "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+            "key": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+            "category": "DOCENTE",
+            "role": "COORDENADOR(A)",
+            "portal": "https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002"
+          },
+          {
+            "name": "JOSÉ APARECIDO MACEDO",
+            "key": "JOSE APARECIDO MACEDO",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "ELISANGELA FRANCISCA DA SILVA",
+            "key": "ELISANGELA FRANCISCA DA SILVA",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "Bruna Caroline Paspardelli Cortelete",
+            "key": "BRUNA CAROLINE PASPARDELLI CORTELETE",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "Maura Rodrigues Palocio",
+            "key": "MAURA RODRIGUES PALOCIO",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "ANA LÍVIA BORGES FARIAS",
+            "key": "ANA LIVIA BORGES FARIAS",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "EDUARDO FAGUNDES MENDES",
+            "key": "EDUARDO FAGUNDES MENDES",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "Ellen Cristina Magalhães Nacanishi",
+            "key": "ELLEN CRISTINA MAGALHAES NACANISHI",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          }
+        ]
+      },
+      "graphEligible": true,
+      "source": "SIGAA — ficha nominal pública",
+      "status": "",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+      "team": "RONALDO OLEGÁRIO DA SILVA:COLABORADOR(A); SOLANGE KIMIE IKEDA CASTRILLON:MEMBRO; ALESSANDRA APARECIDA ELZANNA TAVARES MORINI:COORDENADOR(A); JOSÉ APARECIDO MACEDO:COLABORADOR(A); ELISANGELA FRANCISCA DA SILVA:COLABORADOR(A); Bruna Caroline Paspardelli Cortelete:PÓS-GRADUANDO; Maura Rodrigues Palocio:PÓS-GRADUANDO; ANA LÍVIA BORGES FARIAS:PÓS-GRADUANDO; EDUARDO FAGUNDES MENDES:PÓS-GRADUANDO; Ellen Cristina Magalhães Nacanishi:PÓS-GRADUANDO",
+      "themes": [
+        "educacao"
+      ],
+      "primaryTheme": "educacao",
+      "lastPublicCheck": "2026-12-03",
+      "participations": [
+        {
+          "id": "EV511-2026",
+          "year": 2026,
+          "title": "Viveiro educador: Pequenas Mãos que Restauram o Pantanal e o Cerrado",
+          "area": "",
+          "kind": "extension",
+          "faculty_key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "faculty_name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "participation_evidence": "Projeto/ação listado na página pública deste docente",
+          "source_url": "https://sigaa.unemat.br/sigaa/public/docente/extensao.jsf?siape=48690002",
+          "collected_at": "2026-12-03T14:52:51.651337+00:00",
+          "snapshot_sha256": "1e69df387cf2f429504779645c6d25e799857d825db0586a66bc3268342c22cf",
+          "details_urls": [
+            "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975"
+          ]
+        }
+      ]
+    }
+  ],
+  "fichasExtensao": [
+    {
+      "id": "CR008-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801668",
+      "sha256": "57e5d697a708854cee303a717f17fe75f356db2fabdcd461ad38327aa0e0318e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR018-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801716",
+      "sha256": "d793bb04dc0a6e0cdd0cddae6851f0cb23a4f8fdee98527f871dc2ff1a2e9ccb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR112-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802159",
+      "sha256": "4f07428795d19b68f189a51f915cfef33ac695533d8f335e5c9f94dbbe398a8c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR125-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802334",
+      "sha256": "3b88f5e9531ffe153f9c5fce653ab970daab393037d27aae9d7ec1d854ef418a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR141-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802309",
+      "sha256": "817688d69242dec9406b422aa4b4eebdc554fe8372cc5452fc17567725201f51",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR150-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802454",
+      "sha256": "35e25098a6f2a7a24b1b018da12fb939bfa9329e7029550378241ed57c52d6cb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR151-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802511",
+      "sha256": "40924862e1ebc4a56e2a1d39beb6dde39b1e391ae5a16ff5978ab420a760d76c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR158-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802625",
+      "sha256": "9ff71f17506959a66f2cec515d16047cf5d39a9ae4d69e887dac19b49003426c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR217-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91803131",
+      "sha256": "50d4647aad2314c9c006b5710da0a947f81ecb0c4d4a95687bad12350d1e2229",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV026-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801649",
+      "sha256": "4f7f40d9a4389f28cc3004f6fa7493fb56931e50569c82b9f2da020dedb6a683",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV029-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801667",
+      "sha256": "2cd2d9023e93f9e14f87fab9fa27717ba712880529c594ff52a50f1c83fe32d1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV043-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801782",
+      "sha256": "e2c39232f091d36303446e5cd1785a7f97b0e3dbb14c3009fb4103e913d51302",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV057-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801797",
+      "sha256": "617300ffb2e65ff75e21f6e4766afbdfef6306b39f9a00cc94aa59a115d19ae1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV137-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802013",
+      "sha256": "cc19d388b016606b90d45ea8123a76cc9892809a61006e3a77c0086052b7aaa7",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV147-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802027",
+      "sha256": "87dbf4c83ac8d3895aa0cc2f1ac2caaaa97e6fa14d52b153472653842638c879",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV176-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802094",
+      "sha256": "8dee069182a6ba86cb9b53a66c10a6878c57611d92c688c435ef3ffe22380887",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV247-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801983",
+      "sha256": "5d40e76f9f6fa771712fdf25e7c776c4728b357bb639153a37e6de0ab88a1e69",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV354-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802481",
+      "sha256": "52bc39e512189ab8f598c0d3a600f290403e9717da1f9802ed6d202ce3bb77a8",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV375-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802577",
+      "sha256": "4a6a2350b127ae17a4d57608016921247e9900b5af66b8f5f44c0839eb0b3ac1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV466-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802830",
+      "sha256": "35c49b1c06e2bc6154fe6f1a9acc7014b80a2dd1fd204eed253922230e0f220c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV485-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802867",
+      "sha256": "065bf350957f624965b2ab233953a5ae37845d4118ef118c0bd0a809dbe298c1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV497-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802903",
+      "sha256": "eba7d749c1c7a4b071010e84a3f5f3f5bc0c1a72a84fc5b3e2c948485d31957d",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV511-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+      "sha256": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ028-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801318",
+      "sha256": "be776285cd1abeca849cbf1995a71b97399d7167d9b2055082e1f3e6ae477fea",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ030-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801275",
+      "sha256": "0a536a5423a576395682f8a0a217529f88341fb6c9433273cb1f0ab932ac0b48",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ034-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801324",
+      "sha256": "2d51845585d2367536fb1fee5369f42920dfc243d5e25c2bf96968aa1a30e4eb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ047-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801401",
+      "sha256": "b7cca3ce7f2658e835f0921ca441c35d3577114ea7534f9ce416d3c1fac8ede2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ059-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801410",
+      "sha256": "7ca5c1ab24afcc74128566f04d3e4964264f9318fd78570c0c252496d9c80154",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ073-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801411",
+      "sha256": "af75b816bdd47641f0397ca929982eb4a15b4cf18f0bb0da4336e371314b8c0a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ076-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801389",
+      "sha256": "c9f7c0c55ee66a05b5d051a9cb7e36a51233ba06b85c2aeedea66424f9bde818",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ077-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801280",
+      "sha256": "be91db62edb6ee758aa9ab4b3e62571bc73802133fb1eb9a57930a0acd69ea8b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ090-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801419",
+      "sha256": "a20a34ba627f7bd3fcb586ab874f0a7edc1bd019459cf649bddf401a67f31b96",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ092-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801425",
+      "sha256": "4fb952d611e3407fa552c55afeee8ea0ee902e11d7cd076338efd44a7c49ed04",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ138-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801758",
+      "sha256": "a50b1b506513e9ab6a73d8e2f88c1889b2b9f63c98f2cb0249e2f5aa7cefd946",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ243-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802205",
+      "sha256": "944d0646c174b394b36012633b3acf365ee188b912947e1b59961f6f20146906",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ282-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802461",
+      "sha256": "8792218b66883a596effbaf9df56ac9393a14316efe277e6e2df9da9b4554526",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ375-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802807",
+      "sha256": "1cd0855fc17f89fb99fd8699888fa1407ca30700cbea3bc867e7295257213653",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ387-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802705",
+      "sha256": "12385ef514e2c468c8c29e29205bd365f9535326f891db223d46d5bf532f789c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ390-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802821",
+      "sha256": "d0fe619ac5f502542012157f24864ede92a0e881f9e5787ae4618aa689160917",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ474-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91803297",
+      "sha256": "3c1572b0a3df691e8a19afdc8b495bbf35f91f948af2b575932f571e9f2702b5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ475-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91803267",
+      "sha256": "feb1c32abf2eeaee2a5dc4d7d114be1a28ab18e25f990b82a165125945fdbd34",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ478-2026",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91803352",
+      "sha256": "624cc8b2108adf639b8f691cdff4d134f5a61eab356c5247bfa931aa82b5fc70",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR017-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799264",
+      "sha256": "bb53c30ad32bfdaffa2bd359b0e3a0c24109166238842988d25de8c820771df4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR025-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799507",
+      "sha256": "91bc8bf51efe1a44e1fff186fde685952ebb9a694a8fce07fc0654371b29b0d1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR075-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799667",
+      "sha256": "136550e45499b20ee1f3828bed5795ea1c4dce4c572f180dd71cee26b9a04d74",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR085-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799950",
+      "sha256": "c211f00cdfaa854573bbf60ea4dc0284b0713c30a311b8bf186f0df8ee235fc5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR090-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799948",
+      "sha256": "667ada16165d4d8ce1177cfbfa22bd644eff257eb68599d6bd915a2bf55c9c1e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR139-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800257",
+      "sha256": "5ac7c803ca1285db438813b5c162e870b727c2e7dd1d2340f852846d914da765",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR149-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800259",
+      "sha256": "8aec0b21691e124da14db0880a72d30fc0ae471b3c31e9c7eed21d7c4771cf85",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR193-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800546",
+      "sha256": "93d2cb8f72f052e18c1a10917cbc2e96b8bf18146db36ccfa873ce540a00bea2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR194-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800534",
+      "sha256": "0a48d891e99d9dcecc8b5d4c99813fe3d8a3e67307cd43856608ebbfb69b1da1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR251-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800866",
+      "sha256": "a63a67d37621b44a168226d5addff2ca59745a8d41d76f73f69f03de1145d024",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR284-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801114",
+      "sha256": "0f29d88ef482bc8916bf78a8273b7bf9fed260b6a823c1aa563b682a1ed8af51",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV030-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799515",
+      "sha256": "6873d8371d35ba8d8ac4570bbaec9c2d8317b5fa0911febe841ba92782eab85c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV031-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799558",
+      "sha256": "1a8ea12e2217ea254ec21891ef0372fb48aa40eba162b1c9b5ccf6e916ecb334",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV160-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799844",
+      "sha256": "9a2042de01fdadc5162efe57c5270c78c03ed23ea163dc5e3fdbe98b021c1273",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV163-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799816",
+      "sha256": "d5e960f8b24cb8f62377d42fd7de9b270bbc1fb1ab6d406b49d2500cffd17ef3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV183-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800001",
+      "sha256": "73ca82427d38d2bebe66dcc4edb0c6795146385e596ed5bf64f8fa68041afdd7",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV200-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800046",
+      "sha256": "60651b04dd0a1b3122dea8a5db6f49947b4b7c3f5b162a2eb27e45f9724aa471",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV210-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799923",
+      "sha256": "ffed232b6761f0cd623b14bb053d2e91fd3166c62e0ea7440b3c48dcfeecd9b0",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV211-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799922",
+      "sha256": "6fbc2b38d1949f44096243472261709e664cda5b9c9348dc2b2c20cd61a4a45b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV213-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800107",
+      "sha256": "a4685dc5380e7edf151a67a4317b11ae4e8422d457fa76cc78715fcdb3439a24",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV283-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800120",
+      "sha256": "2695917329aa8d4e195260085b766361a5e928482cb509f51b404fe2f6a3d296",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV288-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800212",
+      "sha256": "5aea3feacee54ec2d5efc42dc55c76db3d1b8090d0fc19d388d6035ccd4bbaab",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV397-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800246",
+      "sha256": "9391a1f5211e40ae5a70e8feee6511b570ac7755fc7dc98b48a2c6886d61853e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV417-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800567",
+      "sha256": "d58156c10bbd90a4bc5f5a3568e3b6aa3474ac1294471f8c1798195b6715ab93",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV424-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800592",
+      "sha256": "07e681126268e8e58a05a9aa8dc0668b658d03c3a1aa40a41082c419aaa4de6c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV438-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800663",
+      "sha256": "c1f43660119ede02b479744c8312bb06d1f92627163093e1c77b12a615a908ac",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV458-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800767",
+      "sha256": "e76a82eff9a88a5cb6b8cbdc8df8e6df9f8f7962bfdb0171816b83d2851c6e5e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV547-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800996",
+      "sha256": "3bbc1ab2b5a6b63b7c85187125428dbb5031ccc8020e862009ab8018f081ad9a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV549-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800972",
+      "sha256": "bc5ab87cde2ef6f90e899a3bd80fa5f246589d745d04be76739ab9f01c998106",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV586-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801053",
+      "sha256": "b71fd73248bc22ae3cc3b07891ce6bae4cb2cd99c70682b91f7e758eabe2e92a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV647-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801108",
+      "sha256": "c97b7e5879655b838617e5fa7c9461012235d59791d9017ed387d5d92bacd990",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV654-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801224",
+      "sha256": "e4806648c4a8f357dfdf89bbe07e2933c383cf1061bcbefe8ef3d185108a3eb2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV680-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801239",
+      "sha256": "3ae0c3a85701aed09b5437a15cef1ae677c500c15742e4d556b562f321d208ee",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV717-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801429",
+      "sha256": "98d79d2562d5c2017816a4675153cf80af012405c438d0e023749c8f601430cc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV771-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801567",
+      "sha256": "83a95e60391187359e31d3506d3d8500b221d064400018611c90157eee5fccbf",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ004-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798873",
+      "sha256": "5563dcc75076431b87f0192b464931ee9d1333fd4da3358f3821933fd832a859",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ016-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799071",
+      "sha256": "6d02dc413fd724194b58730db61270e7beafabf2688b0da47f105a8afd944bf2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ129-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799472",
+      "sha256": "60f3aa07771ef1dcf8a0a462c217eb1980da3d7501c2b6a70188df86b8470a21",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ157-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799439",
+      "sha256": "75ebeece5f1d1e986a857ace251c19edae913f2c7672c5c2ce39cc649033f290",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ169-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799825",
+      "sha256": "4bc85237bb891e439d5d5022bb5f70333f5feaaa5ed783c5def0dc508a4996b9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ174-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800118",
+      "sha256": "c79c0da8074ef82588b32057a8b0081a024610a4a8eb711610d0aa63d8fa3e85",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ175-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800117",
+      "sha256": "f64389aa29de614dfa5286266c7f137e3fdd8c77eb2895725d3ea23cdbba873a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ178-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800144",
+      "sha256": "b49b9f832673b8848b90dddd748bbaefed906645f1ddc3aa54b0a88024647327",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ201-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800085",
+      "sha256": "6df4bdfa75e3be36f59f0e4d026f817c935c95cc8dc9150920dce45751939e9b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ237-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799569",
+      "sha256": "acfa5baba92a991e28eb4068d6cb26259c785176211dd90df55d0099f273844f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ241-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800317",
+      "sha256": "c24435e73c33a0acb3eaac39820d7174100b249b1d0f141c350fc6a06251dd5d",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ266-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800471",
+      "sha256": "cbfec1493b9544cc448d1544ae635bd622adb8e4ccc6943f4b7f0552dba9179f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ306-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800631",
+      "sha256": "92f62a21d1e6f0b3d79a20c6b71319e98e4e0eb73aa3c85fcc9a6e7f37c2438e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ347-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800689",
+      "sha256": "9881e8bfa3e841086458156ba2cf977edd6629617546c83d116fc119b81a820b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ350-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800793",
+      "sha256": "0149827bf0be209f43c3d735865af8d2005c8472da53e73373aab16ab74755ce",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ351-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800744",
+      "sha256": "33a7a42de2f4acfcac7b9d42e3155ce6c538e9d534923b41b2b22016ec3b71db",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ370-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800864",
+      "sha256": "21b7d749f83d15667e7e692c61f695534b4e750b894893badca540efa73630f8",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ371-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91800865",
+      "sha256": "589547c98fd1eeba17ee04aba42213edae4f606da181338f4bfa879b4a986867",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ386-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801030",
+      "sha256": "861bd3b5f66d097af58d8a28fd2f7322b9c63356db8186261cc6809a8339f258",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ422-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801260",
+      "sha256": "2d2bb7f4d5f20e715dafc09bb5a5abc684d58f96704e4d16ac473cc31857e3bc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ427-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801195",
+      "sha256": "aabb377af932fd1c7e6411c45e6fe990fb4b3820b8c01420ed78ba12296bd317",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ441-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801487",
+      "sha256": "c7dddf2ec16d4b33dae511dc6d772d6b051fc572239eed297abbbf5a68e11618",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ454-2025",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91801528",
+      "sha256": "12c85f0ee1ff370d8275b89136794e3630c2a70a13f2cbb5165c56925457d52a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR019-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797365",
+      "sha256": "f6739e49c609421d5dc72e132ed3d6b56ed4549349e1d6ff09937f3ad284146e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR020-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797366",
+      "sha256": "12642ef191ebe6fd6e19b1a0d542246634521577f9e2c04fca17edefdd7c5fd6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR021-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797367",
+      "sha256": "986bd8f4f8bf5939ab33b3d182b942ee64626c430477c8f99eb1ae666f090dda",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR029-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797465",
+      "sha256": "fd45673847d8f0e9381d88734987951ae1ff6477ebfbd08a0ed3b6276df98ebd",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR079-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797713",
+      "sha256": "2c798e009be9a3e18580116b2796292df9ec44685f4531923fd6f876a482533c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR081-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797888",
+      "sha256": "b3f6d08d783cad2512affe6ddaf895f00ccaf2af4f16b449de34902105b8f86b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR082-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797758",
+      "sha256": "760f09ac0106fc43933c03e28c95a7bf4f8098ec96eb0b00c48ebf9d7c194776",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR091-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797926",
+      "sha256": "4a2d80f580422009c5c70f2668b9f7af0f75108d1b18ed3dad7bff64c305e7a9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR099-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797883",
+      "sha256": "4d7f0f940118014cf45a1e964f46fc3b21dc3e276c0d52a00a4629758181f5d6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR109-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798010",
+      "sha256": "4f0e54fa901943ea2442ef5f1a80ded3639343869c57704868df366f23705c90",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR131-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798031",
+      "sha256": "bb4ee2f500bd8a3ac7fc93bdfe0bd3fea70a29223b6882c312bf84caac6a8877",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR137-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798236",
+      "sha256": "f4873e5ce5bcbbe36f81b7e0976723c13f48cb05e4c4089b2fbc1c3cb43654e2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR166-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798284",
+      "sha256": "1c024e5037470e753a4f7ac8e4eed9b5215583d0f8efcb3f4040f1db3f54a7d9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR169-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797283",
+      "sha256": "7ffe52ccfb7da4252da5708889774235eba5bc5033421a0d5d35e4fd58488b2a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR190-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798434",
+      "sha256": "e24d3e3aaab5d989667dd6801366694df109dab1717a216d1f62612c04313fe7",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR234-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798665",
+      "sha256": "88c8647d777bfc1eaa25f711ea4ff18a8b3118b5c92b172804d2fa5660d6adc2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR264-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798993",
+      "sha256": "e40254c271616feb118605b51faaa493ca8391c660ac17b54bc912d5ec0ac2b6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV002-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797232",
+      "sha256": "3ab8698a49ec072770f1a840176341a96e52a1fa796ca646d7cae8bb3a560f3b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV032-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797412",
+      "sha256": "0160768e7737cfbf117e26e2e3adeb2df751a5974b173f25439cd0be22b023bd",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV072-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797308",
+      "sha256": "dcb63a6f28490e532e7a9bbb3812bc1bbfa575535bbd127d2c460c334f118141",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV101-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797669",
+      "sha256": "19c37ecfa1d200aeaa5daa7840e46a3bdf515a38b15cc6042f0db1eb9e596010",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV104-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797738",
+      "sha256": "23da8fed0d33900bf0e353c1ba8e545a234bc8c0deceb9ba8fef9ee212c75ec8",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV118-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797736",
+      "sha256": "2991efcd9c36aeebe3b5ca20925a8058551d7390ed4805490bd84ae021548754",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV128-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797711",
+      "sha256": "21505430e166522a4b7b045b5313b4adc1c14d433cb2262851885197d5c1b6fc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV142-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797907",
+      "sha256": "40e8f9c637d9047f42d72475a7138d2ef3b839eb869a2f0af7f5f0001e59a57e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV145-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797885",
+      "sha256": "772363f0c962984072354cd2056300a61950a7eafe907698239ee6c02276bb84",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV182-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797965",
+      "sha256": "6d4d966e3fc8b7a908fdc6a32f585b107a80eb2c46a94ada18f21bebc6020fc9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV222-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798100",
+      "sha256": "bc534ee4dbf87ef81e31f51db4b077fd1e239f111a5f5afffdb96efde63f5469",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV229-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798147",
+      "sha256": "932048809d613837a04a994eca311670afa4e45c137ca36e15d73d98240cb4c4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV241-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798221",
+      "sha256": "97c4cc3662faa5eefe58b196db858a5ccf688d48500fc9c94d097e2c00851d26",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV248-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798094",
+      "sha256": "5dc06d9d07996ca2193f66ca57cb4e020b767fd68894fdcc0c7b89155e622352",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV249-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798157",
+      "sha256": "67e3e39c52e5753a395c1e32f8672b07623c9fe6727e24b361a86ff4161ad99e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV258-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798235",
+      "sha256": "1aa2145d52221410571545af518934760d8d9cced078ed1a8a39146387d7a5e5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV262-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798172",
+      "sha256": "0959ba913a61e24b9b25c0bff20c4f5da0b8bf6fd9173fd475ff92d085906ff7",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV264-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798240",
+      "sha256": "cddd25088951020f70f93b43a6c0e53d6c61e4abc474deede25b3abd665bac69",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV277-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798332",
+      "sha256": "f4f7ea40d46dea2b783a4da82df1bf4bb5ad1efdd1c8e8db9d5692c9ba4d16e4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV295-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798327",
+      "sha256": "7e12027ce3945b7c676d46e763756441042899a730247bc892686db26420d39f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV311-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798532",
+      "sha256": "e7c3d98f150f201b2b41c485f88fca028b9755f2953508b2148bcb9ff349105f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV319-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798520",
+      "sha256": "2ba28e4579b0015f27062646eb1104d52e455481f6c76022c3337aa50857419d",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV326-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798498",
+      "sha256": "5cf2852940ec2702fa5dd34494c25805b303ef19e4718b82284198294ed0c095",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV334-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798499",
+      "sha256": "217c2753d07fba756838463c53b2d50e65f8af5dcd576c7b6363b6bce9e739f5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV383-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798238",
+      "sha256": "5669bae7708c7e7d8ac4cd6f28b0409620698a212d0db3bd9aa4570f274403f6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV443-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798420",
+      "sha256": "d028fedffd0322bc588917c048702f2569dacdbeb899303eaed748669b185bb9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG004-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797492",
+      "sha256": "02a7d33c097b1307e0b694f2d41c82779eebf6f785c478010f47ee4f5075e40a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG005-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798206",
+      "sha256": "29277e1573031e71aceb76478521e19d0256be4fddb6e80c6b294a18bc446867",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ014-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797028",
+      "sha256": "5afcb21fae30823c8412e54076a3ae76873c9d904584d39d7de796a0ff84fcae",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ015-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797241",
+      "sha256": "a3123edf77cff6bf25af76c56d760ff32f91ab024ac0576f9bb4937bb250c219",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ045-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797364",
+      "sha256": "214b309c141a5a46f754db6ea5765d5cc0d1c1857c75ab758a301b07b5ed6be0",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ058-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797390",
+      "sha256": "28a9d087f7a2cd1e9b50b059a174ad220d9bd3e9106a92f84b81fceb980a32cf",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ060-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797410",
+      "sha256": "8ddbb6808f3b7d306ca95b4b92b9d06e14e348acf858b37a809e72a9b7470e0f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ069-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797212",
+      "sha256": "5070048f576a84caddec491e48f47d4e8918a2428edf34f38490319f8c8962eb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ088-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797431",
+      "sha256": "dd0e6eec584a8d74ac55a369543f9fa0ff47a317649cb683f721cb35d0ce5ade",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ095-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797580",
+      "sha256": "35398684ef78391d2d02b30664a15c68f5ced5c3427bd5678f58e3e629843c28",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ104-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797625",
+      "sha256": "904e3971387e454e63628c9b585a505c9f2ee2eef7dd671a2c848c43da99ab4c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ109-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797508",
+      "sha256": "08a939613dc7dce34df8cb621abb965b91da901497ea1379fbfa7a531d777308",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ114-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797354",
+      "sha256": "0753b2592e6ce10d4994732bce5a901d5b758e3a7e0fec50587e1ccff230337c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ128-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797442",
+      "sha256": "171fd23305c2615defb86156b2f7db164879f25c35629286fa1dd729d75392da",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ175-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798054",
+      "sha256": "108854e556044cadbd628f7fb91fac850390212e60ab0bc62b275db66916090f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ214-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798017",
+      "sha256": "b4d5b71f96ccc58e091499666106f95c1af4bf44f0ac5546a2dd129ef245f8bf",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ215-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798075",
+      "sha256": "6fc98b10bc5b5e6e81de61f153cc9f8d5d41cde0ae492c2fccb3cd29339d0768",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ219-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798162",
+      "sha256": "5bbb1b48f158fa629d2afdab82768167071ead45827e4c6a477d8990f81b97dd",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ226-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798161",
+      "sha256": "d9b5c265fa1a6ba21f51945aeb564e61634fd3cc3d74416e8671cd9ebb2746ab",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ244-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798259",
+      "sha256": "b4f0b6b3c9b90f21d8fa3d9bbf4d8d5b1e1e692534fe160a7db9810739aa473b",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ247-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797226",
+      "sha256": "ce311a3221e00f5c72b75c6872fed3f4867fd8d44a9372a412583b9d8a7d4267",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ257-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798272",
+      "sha256": "71f14a7d8f7c7a689c2bf7562b26fe2d24c5931d174369db1202dac1f6efdd45",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ266-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798165",
+      "sha256": "32b414fa8398fc38333a76e50f088e3e45ff4d6d6df1a013a3fa4d5f588c3c2f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ302-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798496",
+      "sha256": "c9b633eb715a53c3f9309e5c0bc3a28111153f196799bea7ed48b6209c7cc230",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ327-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798443",
+      "sha256": "f1c56012dc65c1d7d8c520400ddd6e897fac6236dadd81279982163f84eaf3b3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ339-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797648",
+      "sha256": "6dd9856ad7122686efe8902738b446342c677242b572420315911035947bc09f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ342-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798614",
+      "sha256": "051bfaaa719d28bd4fbdbd6adf2b0b72328175cd1c2f77b44a9a5c44c846e76c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ343-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798476",
+      "sha256": "b2402c004dc460dbb910b04ef6bd05bca5ead68f9bec944502e2a0b078df3fb6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ358-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798385",
+      "sha256": "37666d85a5466adbc8ad1f583f09a7fb62637aef986c967d3a79b4ffca6d9ae4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ371-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91798487",
+      "sha256": "5c6dc50063ceeab9309050cd9fe87250a24da25ffc70b86948ee31507b46c3a2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ436-2024",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91799124",
+      "sha256": "e69d1e0090a605a0d82320ce092b4acbaf9369efdcfd7540d16c13e2453a78f6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR002-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795312",
+      "sha256": "87adeea235f0d0d5d358d79b81db5660b9f74a01a0081e5a120c5a4a51a8d8d1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR021-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795422",
+      "sha256": "446a3215a4c7759555506185a097826cdbb518addd974ac99f10b4d3a0bc244c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR030-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795458",
+      "sha256": "9e7fb49091812d89709ce1013817ff0a497c136e97ba2a1ec02ea74a3fcf5fc6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR044-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795410",
+      "sha256": "da1c3eff83b3d8ff0d991f7dee6ccae93d0e4b498bc7f91c5094aff175f8e7c3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR180-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795971",
+      "sha256": "1dc8a51fcdf881619c2d55c52b2b828954cec8cfd134015632f4fc324bf1037c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR295-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796763",
+      "sha256": "8d82ec810016c95fb1738b8d6a4d3365c31392ed0d4d0de2837d9f674110efd4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR315-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796880",
+      "sha256": "7b828438d559069ab3ec0ebc625202340d97bde34ac7d6d6d50f0c63c46c7b52",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR338-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797071",
+      "sha256": "9a773ad688fb6ad9109f1dee760e09f66534b654b1956ca09abfe4a01a2c4dcb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV008-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795364",
+      "sha256": "cc73ccac5a85350951fc6087046d4027a794925a0f29dab42f3e1a48209a36b3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV078-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795577",
+      "sha256": "3439ed8357df137c108b519d58de4b54e197cfd266576a7349ac55eafb9f9cf0",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV147-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795754",
+      "sha256": "100f2b302c972d917cabc3e1848b689c54eea40044d9005a6a43663024aaaee4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV157-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795757",
+      "sha256": "0a39d24296f59212697bb16dd917c5d68c8aef4a8d1900f9b68a99b2fd2dd5c9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV234-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795675",
+      "sha256": "6231a5b4df11b5a7563a09dcf9f3901e7ca8009e5a366b793b2598fb1c26aa09",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV265-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795959",
+      "sha256": "8b0d6b5e2a124da250841ff63b33c352f5a852056bed34c50746f6dca2285a80",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV280-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795834",
+      "sha256": "37d83eab14c179b82fd2f1b590489f6cc52c0a6819aeea6da306df532eb9b950",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV288-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795983",
+      "sha256": "4d73f00f2da5bc23a52711b22a443822d65197e92fa4ecbade7b6b82f00190ec",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV306-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796015",
+      "sha256": "70ac8ff2c3e2d9ef2324dfe9d9504715f33a45ff93df2dbfec598c795f813ccc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV349-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796027",
+      "sha256": "09bc88262036237b3ffc298960f0a7f60219ac3a4e178c41e2a7ca333a7c2169",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV363-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795883",
+      "sha256": "c6cb15835b9aeb371c77606a77b8485dcb7f2861119dac9c644b62760c40d3d3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV366-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796153",
+      "sha256": "14ce625164e040e6be27e88bb3d5d49306b6b88116ec80c5650ff7f2716dafcc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV403-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796274",
+      "sha256": "033a9b1f7b93fd06cdfe6b4146430fc7cf34be75ff2deb00a933cb59af9bcf84",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV407-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796301",
+      "sha256": "25c64b265cef106ffe0952a9fd65f830738f44f2122272eb4492b6b4f5fce215",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV418-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796312",
+      "sha256": "c29cd5d27415408ce92f76834257f5eb4f0650247afb81afe1f0cca110bc099f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV420-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796410",
+      "sha256": "363cf0d329e37203b77a144ef05492b37d31d61c01e66d69cf8ff7ac7a202890",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV432-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796432",
+      "sha256": "d960f257916d30188af8155873dd96f382d0f59e4f2f6e4c8ec1565469561360",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV479-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796567",
+      "sha256": "83b551b403967b16e0a9f69071b7c128424f76d3b705ef85eb7a9395989263e2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV498-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796459",
+      "sha256": "8ddaea211782c57c37e5cb81f21756b0b7018b8508f525c84fd30e7c21561be6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV521-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796755",
+      "sha256": "f212f0ca09d36c59211ccf9b5c50ce2914b837e08aa530b6623fc4a2cc22b6df",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV553-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796862",
+      "sha256": "ab6ebaf91c7404183aea140498311b741900ab932d47720bd83d701254325ae6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV565-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796852",
+      "sha256": "e0f0914928ceb71e45b2c3918a27769c5e07b864c2a85a8364d2979ec76b20e9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV607-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796973",
+      "sha256": "daa185f3e8a87a17632d38ddc824dd073e8c0f6b2c6639b0837e134c9deb80fa",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV634-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797083",
+      "sha256": "de02ff2bb24b3a2b549b0044a67f68b555851da8c786d5afb879ad53001c3af6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG003-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795489",
+      "sha256": "5bdd10f5a82d6613ebe2c7633f0490bfc1c3be54d2588e51c7d4ab2fa1cc92cc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG004-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795679",
+      "sha256": "7f3c8fc11b33366bac703f88f9b61cb867f89b351ffe4109b88c65ccf1429252",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG022-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797211",
+      "sha256": "e71ce6e7c9be94b97b665cbfb7d41a3cdf3e5f17b4a32b837d3b1721cd4717d4",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ017-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795348",
+      "sha256": "9f2cf9eddaa32b1421f4f9a6404a219e0cff7c909085b967838f1c7c53bdf81d",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ048-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795473",
+      "sha256": "19585fd4c0693279feb9732ff200c421a29769688ebbace05222917e685436b2",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ066-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795491",
+      "sha256": "3ef385e49729e8b882cc2025d30d2a2d6c8de437e9c748f20301a569af4ee540",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ077-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795601",
+      "sha256": "c6d96a3a20347cefebbe77093383af20a76eb882ae8ec071c9188735b2746f21",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ084-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795719",
+      "sha256": "1ba384e3dc31f44975dd0882e46220d300b0186598780c9515c892fcd3a2c431",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ087-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795633",
+      "sha256": "d09e4bc93ba949355545663f812ced5fbbf878c97cc9a56fc4871a92fa8da603",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ115-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795753",
+      "sha256": "240dbd673ff7f8444b0aa8ea825f5c4b021ee95d0ca217076277c109cba7fa22",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ154-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795995",
+      "sha256": "4521722a47d258ec5c0ffa4ba0c8ba41a2f5719eb8b35df83acb5e358fb7067c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ227-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796571",
+      "sha256": "fc476c0ecbafb69324a90471cfca679c179ac49b98086124206e6136d421e545",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ271-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796697",
+      "sha256": "ab9a3d5cb45735ceed6776da654fbeda21fdcbcac823fc7c48eb93a9dff9cfad",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ297-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796865",
+      "sha256": "8224b2f762d82258e59cfc76b6bf7586d1110b8bd991e0cfdea75966825a32e1",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ299-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91796923",
+      "sha256": "3dca0be1cb2f1a72b2af5bba81e1c746ccc61e707c3a74e53a94341280d53d3e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ330-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797032",
+      "sha256": "15846dad347fd53373d2c79b011f7215a979a493140421ffa562437ba28a3273",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ333-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797023",
+      "sha256": "65605a2a0e66c37e7903c3cf98c834412457731232c381f5195a8ca6e644242a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ337-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797140",
+      "sha256": "826c6700b01ac783b0bcf537d9b1d5653f05e092709a79c2aa15a9d6b8ff7ca9",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ367-2023",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91797174",
+      "sha256": "64fa4e78821f12837945ec085307dcc40854aca6cf633c5adf437d214ad1bfa3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR183-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794873",
+      "sha256": "2c4f926c1aa6d35705eb88f18a925bcd53b4bb0a56ece9f0fd9202105e338514",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR196-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794968",
+      "sha256": "5207b81ec865112940479765670e8bc0c628f25e3322f09514cc4c2ea305261c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR198-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794956",
+      "sha256": "71c8eeeb82f0b567278f33093d63f769191e4e86ecd476015b507126d0569e24",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR206-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795003",
+      "sha256": "5062a04c5ea7de63ac3db37e94393b740579029f7af9e1d891ddc7931a6086c3",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV079-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794315",
+      "sha256": "1001fc8fc66f8aa01dcf5469198e8da0bffd8d5e67f0dbd8d89c41ec57d6e92a",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV104-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794464",
+      "sha256": "b9495873da88337abb22c464a92319f36d86148bab2f4f070a56e40c5c685614",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV124-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794521",
+      "sha256": "d560b8ec999bbb37be1da1776729884ede9144a0d5b4d04c2dcfe79ddc898e28",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV173-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794652",
+      "sha256": "481e402a1b2dbb039f8d2dd42a43797ddf0e830241d65f6371a5ee7ff3b4cbe5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV175-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794656",
+      "sha256": "c6f03d5a276d4370443ca5c0945a4efa983604db8bcbf0125f7df6393435e6bb",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV333-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794823",
+      "sha256": "5f9a1ddb6a4eb3f1a65c373da5602ec86b44d05aa77bc6cc358ff84d3a6a9bd5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV449-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795071",
+      "sha256": "97bce273e9d4f6289d34bd30edd109a523bb7d0cd236be7f2bd2896fb0252ca5",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV578-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795248",
+      "sha256": "f9059d0ad2c903e90ea5d9145e45aa2d4320621ddd8050b674bc5727faf65994",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PD003-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794554",
+      "sha256": "31dd191093d4cb8261a7235a7d71f0a8cab4f739d86e9ec895b024ac9556b3fe",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG010-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794582",
+      "sha256": "c6bcf65afd897448b33c9b08ebbc39c3278edbc3c06e12bcf8e72d2cfb0402ee",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG020-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794408",
+      "sha256": "3b032096e4d207c96175d34480aaa645ba900ead62c64b84334b54efb7946284",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG021-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795095",
+      "sha256": "511747647564b9e833c1b094662dc31ef04cb16f21ac12150189e3b4c0ba3605",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PG026-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795142",
+      "sha256": "0b4f9d642d22772f0ecb2241102400781522092d48bf73ea4192f01576ec5285",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ021-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793704",
+      "sha256": "89dbc4163669ae319ccd460af0b1d90a83b8e65bdcb3ceb4c95413f6333dd755",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ036-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793944",
+      "sha256": "a569bb664247afb36c53fc152aea8d842d2c203102071e8dede4f0ad4ef8f452",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ058-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794052",
+      "sha256": "2c0f0129ef079ccd4f3183b53b38e52124a1a4f3df9a86eb648373c36872ceef",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ116-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794225",
+      "sha256": "618ae1f4545a225c942ee3bd4938517d8b531afbaac8e4b9c685ddc433f38032",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ166-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794259",
+      "sha256": "10368adcc1bb5df58adbd66be4453775b325dddddac8c658bd2c6d4d64ad2151",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ179-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794339",
+      "sha256": "f182d962e4b0c07bf8253eaf85a9f9355efd2ac229838e2dc2153b3e68546e49",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ181-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794327",
+      "sha256": "d8edf775110427ac19349aabaea78b13274fb41e20df9dfd2b9a2dda719df750",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ184-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794364",
+      "sha256": "9cb82daaaa987c78cf7998affabc1924f32556eed3bf6bca50ea8ff367a21f3c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ192-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794551",
+      "sha256": "99b5783381142723de3e78f560a8410f9bc6d39b363d51f8971cd6bfd8d9d49c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ246-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794688",
+      "sha256": "b8c889a8153ccdb34605e8c8a8e996452a1f36f134d88e4855e6f6e04688cd0c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ249-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794715",
+      "sha256": "f02dfcc19fcb885e467c9e09e0d8c23a1b636c41a2d181bba49e1c54b2519f5e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ265-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794570",
+      "sha256": "7466d9761095f363fa0491db0f4db1e1888350b6cf34214dd3407eebc81a5e56",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ288-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794745",
+      "sha256": "e541d5410dc0c9cf96a2cba7ce3ab2b79bd42b943349b6160033dcb6aeaf7615",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ292-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794901",
+      "sha256": "0da90f12980662ae99af4c4b3e962e7c87531a4247f2cb6baca4ca697c8febcc",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ301-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794973",
+      "sha256": "a7c530b63380b7b812733fa296e7e14bae87966e668ddefc2cb3902b10422569",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ314-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91794986",
+      "sha256": "56faedde47adac0d881489e49d952c00dc1be029ea061364fb95f4ecaaec86e0",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ389-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795352",
+      "sha256": "a668449102c19fbd815c825ce572a53c25fce6184cf895113c9971332694b3cf",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ390-2022",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91795353",
+      "sha256": "b43a622307aac687f856060cceb3055a133bb74bd290754f40fadfdc7fb06a03",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "CR077-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793873",
+      "sha256": "f524f76e16618c1cb30bf74330c49634fc7788c10c30147a99afad19d9337bdd",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV004-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793447",
+      "sha256": "7eb55f7dab489f1d3fde29940068d240639c163a735b98cbac96a20a366f5e5c",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV007-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793489",
+      "sha256": "bcae213ae5f4c673267933f98fe4e8de1b6e0c5903dd44b855b9db4de7c2aa90",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV018-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793541",
+      "sha256": "a884a36bdbf01db2821b8cef787d923a9a477988c473f60854a6365e9c593b12",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV033-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793586",
+      "sha256": "6f8679b64a9e0dabb9fbf2de4126e2529df976375e031aecb3e6af6f39c76937",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV067-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793787",
+      "sha256": "4687938c090eab0eabded7f6304660af799e509b271496018bd69eae2dce3331",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV096-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793861",
+      "sha256": "df92d954752c235e54bfd81f190e9d7bd5e52327f41e601b9de5462f0165eb88",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV109-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793848",
+      "sha256": "cc97b594c5a004ad7118f881a49dc702864d46406f6cafc10d26bc47f47ad5ef",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "EV110-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793882",
+      "sha256": "4f904d3e1693093b1ba5dd3e37639005a0ad7112da455b9a9f11b6a9dd052ac6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ019-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793363",
+      "sha256": "b57d0bc645ed6441abd12bf1c1a77b38a0251133745613916d1dbc65b86bc0b6",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ025-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793373",
+      "sha256": "e21893868a90816537888084c44ca67c9c9ada21e8700b98361d9dac12837672",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ041-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793425",
+      "sha256": "f4b043febac6f44431bb05992ed010957637771a8e710f611fae73304e245da7",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ050-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793379",
+      "sha256": "829e3cac2aae869f73a4d417b5755fbba45a227e3f1797b2f1ea18c372aac88e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ090-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793591",
+      "sha256": "6400cfbb17253b9d27a35cfd419fff23f2b0f662f734e44bb5525086b0eafe58",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ117-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793800",
+      "sha256": "8062385741c33e98915d49966f4113cf0c2d02aea71d67e5b683d1cd19d65926",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ120-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793936",
+      "sha256": "6877213ececa237c1fc747f4b20340ad1c1524251bbf6f74a5af3186b61fa43e",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ121-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793942",
+      "sha256": "6445161bb2ac0df621a959f9a71815f4896ca40669084137c137813345c3cc34",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ125-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793801",
+      "sha256": "c0e6e54cecc5f8e604992c1bffab01a98735b38d268ce10845e2051623f50f9f",
+      "equipeVerificada": true,
+      "erros": []
+    },
+    {
+      "id": "PJ132-2021",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91793943",
+      "sha256": "220250de6d781bbca178eaf9810d7f6f7cf55895fcf6b7da088cf1c0f6f9cc67",
+      "equipeVerificada": true,
+      "erros": []
+    }
+  ]
+}

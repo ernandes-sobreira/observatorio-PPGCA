@@ -90,11 +90,29 @@ auditPaneV3 = function () {
 
 const atualizacaoAnterior = updatePaneV3;
 updatePaneV3 = function () {
-  const bibliografia = `<section class="panel"><h2>Produção de artigos</h2>
-    <p><b>Auditoria do acervo:</b> 12/11/2026. Foram reconsultadas ${REV.summary.artigos_reconsultados} publicações por metadados bibliográficos e páginas de periódicos.</p>
-    <p><b>Busca piloto:</b> 03/12/2026. O perfil público de Ernandes Sobreira Oliveira Junior no SIGAA exibiu 11 registros. As versões em português e inglês do estudo sobre exposição à fumaça correspondem a uma única publicação. A consulta cobre um perfil docente.</p>
-    <p><b>Publicação localizada fora da base:</b> <a href="https://doi.org/10.30681/rbegdr.v10i3.15510" target="_blank" rel="noopener">Entre lixões e aterros: avanços, contradições e perspectivas da gestão de resíduos em Mato Grosso</a>. DOI e autoria publicados pelo periódico. Entrada pendente de integração ao acervo e aos indicadores.</p>
-    <div class="panel-actions"><a class="pill-btn" href="https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=118188003" target="_blank" rel="noopener">Perfil público consultado</a><a class="pill-btn" href="auditoria-artigos.csv" download>Baixar auditoria bibliográfica</a><button class="pill-btn" data-tab="Artigos">Explorar artigos</button></div>
-  </section>`;
-  return atualizacaoAnterior().replace('<section class="panel">', bibliografia + '<section class="panel">');
+  const run = REV.bibliographyRun;
+  if (!run) return atualizacaoAnterior();
+  const r = run.resumo;
+  const n = run.redes;
+  const date = run.data.split('-').reverse().join('/');
+  const updates = run.incorporados.map(a => '<li><button class="link" data-art="' + esc(a.id)
+    + '">' + esc(a.title) + '</button> · <a href="' + safeUrl('https://doi.org/' + a.doi) + '">DOI</a></li>').join('');
+  const review = `<section class="panel"><h2>Produção bibliográfica · ${date}</h2>
+    <p>Busca desde janeiro de 2025. ${r.perfis} integrantes no universo de consulta, com resultados para ${r.openalex} no OpenAlex, buscas concluídas para ${r.crossref} no Crossref e páginas de produção recuperadas para ${r.sigaa} no SIGAA.</p>
+    <p>${r.candidatos} DOIs fora do acervo ainda exigem revisão. ${r.metadadosCrossref} de ${r.metadadosCrossrefConsultados} consultas diretas ao Crossref retornaram metadados. Os resultados por pessoa e as lacunas estão no arquivo de auditoria.</p>
+    <h3>Publicações incorporadas</h3><ul>${updates}</ul>
+    <a class="pill-btn" href="revisao-bibliografica-2026-12-03.json" download>Baixar cobertura e pendências</a>
+    <a class="pill-btn" href="auditoria-artigos.csv" download>Baixar catálogo auditado</a></section>
+    <section class="panel"><h2>Pesquisa e extensão · ${date}</h2><p>${n.pesquisa} códigos de pesquisa e ${n.extensao} ações observados nas listagens. ${n.fichasVerificadas} de ${n.fichasConsultadas} fichas de extensão verificadas nesta revisão. ${n.perfisComLacunas} perfis com lacunas de acesso ou listagem. A última evidência válida foi preservada.</p><p>Ações acrescentadas com ficha nominal: ${esc(n.acoesNovas.join(', ') || 'nenhuma')}.</p></section>`;
+  return atualizacaoAnterior()
+    .replace('Pesquisa e extensão consultadas em 01/12/2026', 'Método e referência de 01/12/2026')
+    .replace('Consulta pública mais recente: 01/12/2026.', 'A coleta de referência anterior ocorreu em 01/12/2026.')
+    .replace('A rotina mensal configurada cobre pesquisa e extensão; artigos e vínculos discentes ainda dependem de rotinas próprias de conferência.', 'A rotina mensal cobre artigos, pesquisa e extensão. Os vínculos acadêmicos são conferidos em fontes próprias.')
+    .replace('<section class="panel">', review + '<section class="panel">');
+};
+const kpisAntesDaRevisaoBibliografica = kpis;
+kpis = function () {
+  kpisAntesDaRevisaoBibliografica();
+  const first = document.querySelector('#kpis .kpi strong');
+  if (first) first.textContent = allAuditArticles.length;
 };
