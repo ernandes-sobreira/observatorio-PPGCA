@@ -1,0 +1,49 @@
+function resumoEstrategico() {
+  const artigos = scoped();
+  const destaques = artigos
+    .filter(a => a.doi && a.intUnemat && exactArtIds.has(a.id))
+    .sort((a, b) => b.faculty_keys.length - a.faculty_keys.length || b.date.localeCompare(a.date))
+    .slice(0, 3);
+  const equipeVerificada = tipo => [...projectData(tipo)]
+    .filter(p => p.teamAudit?.verified && p.graphEligible !== false)
+    .sort((a, b) => b.graphPeople.length - a.graphPeople.length || a.id.localeCompare(b.id))[0];
+  const projetos = ['Pesquisa', 'Extensão'].map(tipo => {
+    const p = equipeVerificada(tipo);
+    return p ? `<li><button class="link" data-tab="${tipo}" data-project-open="${esc(p.id)}">${esc(p.title)}</button> <span class="meta">${p.graphPeople.length} participantes registrados</span></li>` : '';
+  }).join('');
+  const pontes = artigos.filter(a => a.ponte_estrita).length;
+  const semOferta = artigos.filter(a => !a.lines_recalculadas.length).length;
+  return `<section class="panel" aria-label="Resumo estratégico"><h2>Resumo estratégico</h2>
+    <div class="grid2">
+      <section class="panel soft"><h3>Forças</h3>
+        <strong>Publicações em destaque</strong><p class="meta">DOI, afiliação estrangeira com UNEMAT e autoria discente ou de egresso identificada. Ordem por número de docentes do programa e data.</p>
+        ${destaques.length ? `<ul>${destaques.map(a => `<li><button class="link" data-art="${a.id}">${esc(a.title)}</button></li>`).join('')}</ul>` : '<p>Sem publicações que atendam aos critérios no recorte.</p>'}
+        <strong>Projetos e ações em destaque</strong><p class="meta">Maior equipe documentada em pesquisa e em extensão na base.</p><ul>${projetos}</ul>
+      </section>
+      <section class="panel"><h3>Fraquezas</h3><p>${pontes} publicações aproximam docentes com oferta exclusiva em linhas opostas. Em ${semOferta}, nenhum autor identificado tem linha associada pelo edital de 2026.</p><button class="link" data-tab="Linhas">Conferir as publicações por linha</button></section>
+      <section class="panel"><h3>Oportunidades</h3><p>Articular água, clima e saúde em projetos com docentes das duas linhas. Usar as colaborações internacionais com autoria discente como ponto de partida para coorientações e propostas conjuntas.</p><button class="link" data-tab="Prioridades">Ver prioridades</button></section>
+      <section class="panel"><h3>Ameaças</h3><p>Descontinuidade de financiamento para monitoramento de longo prazo e instabilidade das fontes públicas que documentam as equipes. São riscos estratégicos a acompanhar.</p><button class="link" data-tab="Atualização">Ver cobertura e fontes</button></section>
+    </div></section>`;
+}
+
+const homeComIndicadores = home;
+home = function () {
+  return homeComIndicadores()
+    .replace('<div class="grid2"><section class="panel"><div class="section-head"><h2>Temas da produção', resumoEstrategico() + '<div class="grid2"><section class="panel"><div class="section-head"><h2>Temas da produção')
+    .replace(/<section class="panel"><h2>O que a rede indica<\/h2>[\s\S]*?<\/section>$/, '');
+};
+
+const linhasComEdital = linesPane;
+linesPane = function () {
+  const artigos = scoped();
+  const duas = artigos.filter(a => a.lines_recalculadas.includes('I') && a.lines_recalculadas.includes('II'));
+  const pontes = duas.filter(a => a.ponte_estrita);
+  const semOferta = artigos.filter(a => !a.lines_recalculadas.length);
+  const cards = stat(artigos.filter(a => a.lines_recalculadas.join(';') === 'I').length, 'Só Linha I na autoria')
+    + stat(artigos.filter(a => a.lines_recalculadas.join(';') === 'II').length, 'Só Linha II na autoria')
+    + stat(duas.length, 'I e II representadas na autoria', `${pontes.length} com docentes distintos de linhas exclusivas opostas. ${duas.length - pontes.length} por autoria com oferta nas duas linhas, sem esse par de docentes.`)
+    + stat(semOferta.length, 'Sem correspondência no edital 2026', 'Nenhum autor identificado foi associado a uma linha pelo edital de orientação.');
+  return linhasComEdital()
+    .replace(/<div class="grid4">[\s\S]*?<div class="public-alert">/, `<p class="data-note">A contagem cruza a autoria com a oferta de orientação de 2026. Ela descreve as linhas representadas pelos autores, sem classificar o tema de cada publicação.</p><div class="grid4">${cards}</div><div class="public-alert">`)
+    + `<details class="panel"><summary>Conferir publicações sem correspondência no edital (${semOferta.length})</summary>${paperList(semOferta, semOferta.length)}</details>`;
+};

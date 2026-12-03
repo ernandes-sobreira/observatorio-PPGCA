@@ -69,6 +69,13 @@ for name in ("index.html", "observatorio-portatil.html"):
         'Cada traço significa uma participação documentada.',
         'Traços contínuos indicam ficha nominal ou relatório. Traços tracejados indicam participação em listagem individual.',
     )
+    strategy = (ROOT / "scripts" / "resumo-estrategico.js").read_text(encoding="utf-8")
+    marker_start = "// Resumo estratégico incorporado pelo build."
+    if marker_start not in after:
+        before_render, trigger, remainder = after.rpartition("\nrender();")
+        if not trigger:
+            raise ValueError(f"Renderização final ausente em {name}")
+        after = before_render + "\n" + marker_start + "\n" + strategy + trigger + remainder
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page.write_text(before + marker + data + ";" + newline + after, encoding="utf-8")
 
