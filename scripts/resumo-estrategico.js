@@ -67,41 +67,23 @@ linesPane = function () {
     .replace(/<section class="panel"><h2>Pontes entre professores de linhas opostas<\/h2>[\s\S]*?<\/section>/, '');
 };
 
-const fontesFormacao = {
-  30: ['Conferência de identidade ainda aberta para este DOI.', []],
-  126: ['A editora e a dissertação institucional registram o mesmo nome completo. O resultado de seleção do PPGCA documenta a candidatura ao doutorado. A condição acadêmica na data do artigo exige confirmação própria.', [['Dissertação institucional', 'https://arquivos-sigaa.unemat.br/arquivos/2023123094b9d51346085c4f5e1ccd456/Dissertac807a771o_Isabela_FC.pdf'], ['Resultado da seleção', 'https://cms.unemat.br/download/documentos/bloco-documento-arquivo/uRGKP9VVa3eKAa4QAmJ5xo8D0YpzORoMK6MJANWa/Divulgacao-do-Resultado-Final-Preliminar-Turma-2026-Retificado.pdf']]],
-  155: ['A editora informa o mesmo ORCID para a autora deste artigo e do DOI terminado em 18693. Falta documentar a ligação do ORCID com a grafia completa do cadastro.', [['ORCID', 'https://orcid.org/0009-0009-2592-8941'], ['Outro registro da editora', 'https://ojs.ufgd.edu.br/rbclima/article/view/18693']]],
-  216: ['O PDF da editora fornece um contato institucional associado à grafia abreviada. O cadastro PPGCA registra a grafia completa. A confirmação pode ser feita por identificador ou registro acadêmico que ligue as grafias.', [['PDF da editora', 'https://ojs.ufgd.edu.br/rbclima/article/download/18693/11014/71117'], ['Cadastro público PPGCA', 'https://caceres.unemat.br/faculdades/facab/stricto/ppgca/discentes']]],
-  230: ['O SIGAA registra defesa em 07/09/2021 e a orientação de Ernandes. Uma publicação sobre o tema da dissertação apresenta a grafia com sobrenome adicional e ORCID. Conferir o identificador também no artigo de 2025 para fechar a atribuição.', [['Defesas do PPGCA', 'https://sigaa.unemat.br/sigaa/public/programa/defesas.jsf?id=655'], ['Artigo relacionado à dissertação', 'https://periodicos.unievangelica.edu.br/index.php/fronteiras/article/view/6450']]],
-  288: ['A indexação bibliográfica usa a grafia abreviada e o SIGAA registra o sobrenome adicional. A ligação entre as duas grafias permanece em conferência.', [['PubMed', 'https://pubmed.ncbi.nlm.nih.gov/39779615/'], ['Defesas do PPGCA', 'https://sigaa.unemat.br/sigaa/public/programa/defesas.jsf?id=655']]]
-};
-
-const prioridadeAnterior = priorityPane;
+const prioridadeFormacaoAnterior = priorityPane;
 priorityPane = function () {
-  const casos = REV.authorReview;
-  const pessoas = new Set(casos.map(m => m.studentId)).size;
-  return prioridadeAnterior().replace(
-    /(<h2>Formação e autoria<\/h2>)\s*<p>[\s\S]*?<\/p>/,
-    (_, titulo) => titulo + '<p>' + casos.length + ' registros de publicação × pessoa, de ' + pessoas
-      + ' pessoas, têm conferência de identidade ou vínculo acadêmico em aberto. A situação na data da publicação exige documentação própria.</p>'
-      + '<button class="link" data-tab="Auditoria">Conferir casos, DOI e fontes</button>'
+  return prioridadeFormacaoAnterior().replace(
+    /(<h2>Formação e autoria<\/h2>)<p>[\s\S]*?<\/p>/,
+    '$1<p>Os seis casos de grafia desta revisão foram atribuídos. A situação acadêmica na data do artigo e a orientação seguem os registros disponíveis.</p><button class="link" data-tab="Auditoria">Ver as atribuições e os DOI</button>'
   );
 };
 
-const auditoriaAnterior = auditPaneV3;
+const auditoriaFormacaoAnterior = auditPaneV3;
 auditPaneV3 = function () {
-  return auditoriaAnterior().replace(/<h3>Casos que ainda exigem vínculo documental entre grafias<\/h3>[\s\S]*?(?=<a class="pill-btn" href="auditoria-autorias.json")/,
-    '<h3>Revisão de formação e autoria · 03/12/2026</h3>'
-    + '<p>A identificação do autor, a situação acadêmica na publicação e a orientação são verificações distintas. As evidências abaixo estão em revisão e os indicadores usam a base validada anterior.</p>'
-    + '<div class="tw"><table><thead><tr><th>Pessoa no cadastro</th><th>Publicação</th><th>Evidência e pendência</th></tr></thead><tbody>'
-    + REV.authorReview.map(m => {
-      const [nota, fontes] = fontesFormacao[m.articleId] || [m.motivo, []];
-      const doi = artMap.get(m.articleId)?.doi || m.doi;
-      const links = [...(doi ? [['DOI', 'https://doi.org/' + doi]] : []), ...fontes];
-      return '<tr><td>' + esc(m.studentName) + '</td><td><button class="link" data-art="' + esc(m.articleId) + '">'
-        + esc(artMap.get(m.articleId)?.title || m.articleId) + '</button></td><td>' + esc(nota)
-        + '<div class="meta">' + links.map(([texto, url]) => '<a href="' + safeUrl(url) + '" target="_blank" rel="noopener">' + esc(texto) + '</a>').join(' · ')
-        + '</div></td></tr>';
-    }).join('') + '</tbody></table></div>'
-  ).replace('Seis vínculos entre grafias de autores e nomes acadêmicos aguardam comprovação de identidade.', 'Os casos acima precisam de confirmação de identidade ou de situação acadêmica antes de entrar nos indicadores.');
+  const validados = REV.resolvedAuthorReview.filter(m => m.evidence?.startsWith('Atribuição ao PPGCA confirmada'));
+  const linhas = validados.map(m =>
+    '<tr><td>' + esc(m.studentName) + '</td><td><button class="link" data-art="' + esc(m.articleId) + '">'
+    + esc(artMap.get(m.articleId)?.title || m.articleId) + '</button></td><td><a href="'
+    + safeUrl('https://doi.org/' + m.doi) + '" target="_blank" rel="noopener">DOI</a></td></tr>').join('');
+  return auditoriaFormacaoAnterior()
+    .replace(/<h3>Casos que ainda exigem vínculo documental entre grafias<\/h3>[\s\S]*?(?=<a class="pill-btn" href="auditoria-autorias.json")/,
+      '<h3>Atribuições validadas em 03/12/2026</h3><p>Seis vínculos de autoria de quatro pessoas incorporados aos indicadores, com confirmação de Ernandes Sobreira Oliveira Junior.</p><div class="tw"><table><thead><tr><th>Pessoa no cadastro</th><th>Publicação</th><th>Fonte</th></tr></thead><tbody>' + linhas + '</tbody></table></div>')
+    .replace('<li>Seis vínculos entre grafias de autores e nomes acadêmicos aguardam comprovação de identidade.</li>', '');
 };

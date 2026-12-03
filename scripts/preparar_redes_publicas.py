@@ -1,6 +1,7 @@
 """Prepare the published network snapshot from the checked-in public extracts."""
 import csv
 import json
+from io import StringIO
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -47,6 +48,47 @@ for kind, records in projects.items():
                 raise ValueError(f"Arestas sem evidência: {project['id']}: {sorted(missing)}")
 
 PROJECTS.write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+author_path = ROOT / "auditoria-autorias.json"
+author_audit = json.loads(author_path.read_text(encoding="utf-8"))
+confirmed = {
+    (row["articleId"], row["studentId"]): row for row in author_audit["resolvidos"]
+    if row.get("evidence", "").startswith("Atribuição ao PPGCA confirmada")
+}
+
+def atualizar_autorias(payload):
+    revision = payload["revision"]
+    rows = payload["matches"]
+    previous = [row for row in rows if row["quality"] == "exata"]
+    for row in rows:
+        verified = confirmed.get((row["articleId"], row["studentId"]))
+        if verified:
+            row.update(quality="exata", evidence=verified["evidence"])
+    exact = [row for row in rows if row["quality"] == "exata"]
+    old_ids = {row["articleId"] for row in previous}
+    ids = {row["articleId"] for row in exact}
+    revision.update(matches=rows, authorReview=author_audit["a_conferir"],
+                    resolvedAuthorReview=author_audit["resolvidos"])
+    revision["summary"].update(vinculos_resolvidos=len(author_audit["resolvidos"]),
+                               vinculos_a_conferir=len(author_audit["a_conferir"]),
+                               artigos_com_discentes=len(ids))
+    payload["stats"].update(matchedArticlesExact=len(ids),
+                            matchedStudentsExact=len({row["studentId"] for row in exact}),
+                            probableMatches=sum(row["quality"] == "provável" for row in rows))
+    for faculty in payload["faculty"]:
+        key = faculty["key"]
+        before = [row for row in previous if row["advisor"] == key]
+        after = [row for row in exact if row["advisor"] == key]
+        faculty["advisedStudentsPublished"] += len({row["studentId"] for row in after} - {row["studentId"] for row in before})
+        faculty["advisedStudentPapers"] += len({row["articleId"] for row in after} - {row["articleId"] for row in before})
+        faculty["advisorCoauthorPapers"] += len(
+            {row["articleId"] for row in after if row["relation"] == "Orientador é coautor"}
+            - {row["articleId"] for row in before if row["relation"] == "Orientador é coautor"}
+        )
+        faculty["articlesWithStudentsAsCoauthors"] += sum(
+            article["id"] in ids - old_ids and key in article["faculty_keys"]
+            for article in revision["articles"]
+        )
+
 for name in ("index.html", "observatorio-portatil.html"):
     page = ROOT / name
     before, marker, rest = page.read_text(encoding="utf-8").partition("const D=")
@@ -54,6 +96,7 @@ for name in ("index.html", "observatorio-portatil.html"):
     if not marker or not line.endswith(";"):
         raise ValueError(f"Dados incorporados ausentes em {name}")
     payload = json.loads(line[:-1])
+    atualizar_autorias(payload)
     payload["revision"]["researchProjects"] = projects["research"]
     payload["revision"]["extensionProjects"] = projects["extension"]
     after = after.replace(
@@ -84,5 +127,25 @@ temporary = archive.with_suffix(".tmp")
 with ZipFile(archive) as original, ZipFile(temporary, "w") as output:
     for entry in original.infolist():
         content = PROJECTS.read_bytes() if entry.filename == PROJECTS.name else original.read(entry)
+        if entry.filename == author_path.name:
+            content = author_path.read_bytes()
+        elif entry.filename == "vinculos_discentes.csv":
+            rows = csv.DictReader(StringIO(content.decode("utf-8-sig")))
+            result = StringIO(newline="")
+            writer = csv.DictWriter(result, rows.fieldnames)
+            writer.writeheader()
+            remaining = confirmed.copy()
+            for row in rows:
+                verified = remaining.pop((int(row["articleId"]), row["studentId"]), None)
+                if verified:
+                    row.update(quality="exata", evidence=verified["evidence"])
+                writer.writerow(row)
+            for verified in remaining.values():
+                row = {field: verified.get(field, "") for field in rows.fieldnames}
+                row["coadvisors"] = json.dumps(verified["coadvisors"], ensure_ascii=False)
+                writer.writerow(row)
+            content = result.getvalue().encode("utf-8-sig")
         output.writestr(entry, content)
+    if author_path.name not in original.namelist():
+        output.write(author_path, author_path.name)
 temporary.replace(archive)
