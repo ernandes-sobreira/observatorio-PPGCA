@@ -2803,6 +2803,46 @@
           "hash": "28d82bf8ec1dc6b40ab6808ce40d5294fc53ef426a6c07d4cd8ae3e664a0da7e",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118188003",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC493-2025:MILAINE FERNANDES DOS SANTOS",
+          "name": "MILAINE FERNANDES DOS SANTOS",
+          "role": "VICE COORDENADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "df916bdd3358b19a7456e7a8fe412dac5de7b5a5191afd8637db580e3b4fa5ee"
+        },
+        {
+          "key": "LOCAL:PVC493-2025:MONIQUE FLAVIA LEITE DA CONCEICAO",
+          "name": "MONIQUE FLÁVIA LEITE DA CONCEIÇÃO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "df916bdd3358b19a7456e7a8fe412dac5de7b5a5191afd8637db580e3b4fa5ee"
+        },
+        {
+          "key": "LOCAL:PVC493-2025:DERICK BATISTA SILVA",
+          "name": "DERICK BATISTA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "df916bdd3358b19a7456e7a8fe412dac5de7b5a5191afd8637db580e3b4fa5ee"
+        },
+        {
+          "key": "LOCAL:PVC493-2025:MATHEUS RIBEIRO NASCIMENTO",
+          "name": "MATHEUS RIBEIRO NASCIMENTO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "df916bdd3358b19a7456e7a8fe412dac5de7b5a5191afd8637db580e3b4fa5ee"
         }
       ],
       "graphEligible": true,
@@ -3161,6 +3201,46 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC590-2025:AMABILEN DE OLIVEIRA FURLAN",
+          "name": "AMABILEN DE OLIVEIRA FURLAN",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "29/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d175d1532cc348d7f0a411b164255ef8058e7a1242f3def6fbdffa699f5a4923"
+        },
+        {
+          "key": "LOCAL:PVC590-2025:JONATHAN ANDERSON DE PAULA CALDAS",
+          "name": "JONATHAN ANDERSON DE PAULA CALDAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "29/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d175d1532cc348d7f0a411b164255ef8058e7a1242f3def6fbdffa699f5a4923"
+        },
+        {
+          "key": "LOCAL:PVC590-2025:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "Derick Victor de Souza Campos",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "29/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d175d1532cc348d7f0a411b164255ef8058e7a1242f3def6fbdffa699f5a4923"
+        },
+        {
+          "key": "LOCAL:PVC590-2025:LEANDRO NOGUEIRA PRESSINOTTI",
+          "name": "LEANDRO NOGUEIRA PRESSINOTTI",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "29/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d175d1532cc348d7f0a411b164255ef8058e7a1242f3def6fbdffa699f5a4923"
         }
       ],
       "graphEligible": true,
@@ -3486,6 +3566,106 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC591-2025:JONATHAN ANDERSON DE PAULA CALDAS",
+          "name": "JONATHAN ANDERSON DE PAULA CALDAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:EVERTON VALDOMIRO PEDROSO BRUM",
+          "name": "EVERTON VALDOMIRO PEDROSO BRUM",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:RODRIGO BRUNO ZANIN",
+          "name": "RODRIGO BRUNO ZANIN",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:GUSTAVO DOMINGOS SAKR BISINOTO",
+          "name": "GUSTAVO DOMINGOS SAKR BISINOTO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "Derick Victor de Souza Campos",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:BEATRIZ FERRAZ BUHLER",
+          "name": "BEATRIZ FERRAZ BUHLER",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:DAIANA FERREIRA DIAS",
+          "name": "DAIANA FERREIRA DIAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:JOSIANE SANTOS BATISTA CARIOCA DE PAULA",
+          "name": "Josiane Santos Batista Carioca de Paula",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:GUSTAVO ZANINELO OLIVEIRA",
+          "name": "GUSTAVO ZANINELO OLIVEIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
+        },
+        {
+          "key": "LOCAL:PVC591-2025:THIAGO FERREIRA PEREIRA",
+          "name": "THIAGO FERREIRA PEREIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "27/05/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "68395c6986f23e507aeb27bc9d941a41885faf08350766760758a7fc57562e33"
         }
       ],
       "graphEligible": true,
@@ -5984,6 +6164,56 @@
           "hash": "28d82bf8ec1dc6b40ab6808ce40d5294fc53ef426a6c07d4cd8ae3e664a0da7e",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118188003",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PIC238-2024:ALICE ALEXANDRE PAGAN",
+          "name": "ALICE ALEXANDRE PAGAN",
+          "role": "MEMBRO EXTERNO",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d6cbfbf293389e16615f6f4190931859e093780e81924ff19140e5362521d987"
+        },
+        {
+          "key": "LOCAL:PIC238-2024:EDSON JOSE WARTHA",
+          "name": "EDSON JOSÉ WARTHA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d6cbfbf293389e16615f6f4190931859e093780e81924ff19140e5362521d987"
+        },
+        {
+          "key": "LOCAL:PIC238-2024:FABIANA MARIS VERSUTI",
+          "name": "FABIANA MARIS VERSUTI",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d6cbfbf293389e16615f6f4190931859e093780e81924ff19140e5362521d987"
+        },
+        {
+          "key": "LOCAL:PIC238-2024:GRACIELA DA SILVA OLIVEIRA",
+          "name": "GRACIELA DA SILVA OLIVEIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d6cbfbf293389e16615f6f4190931859e093780e81924ff19140e5362521d987"
+        },
+        {
+          "key": "LOCAL:PIC238-2024:BEATRIZ FERRAZ BUHLER",
+          "name": "BEATRIZ FERRAZ BUHLER",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "d6cbfbf293389e16615f6f4190931859e093780e81924ff19140e5362521d987"
         }
       ],
       "graphEligible": true,
@@ -6629,6 +6859,56 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC342-2024:THIAGO FERREIRA PEREIRA",
+          "name": "THIAGO FERREIRA PEREIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "87ed6d8a51c8ff8cc9f8a25b589b67191dbe73e46b8d3cf31a65faa6346f6a15"
+        },
+        {
+          "key": "LOCAL:PVC342-2024:ACISA RAIMUNDA DE SOUZA",
+          "name": "ACISA RAIMUNDA DE SOUZA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "87ed6d8a51c8ff8cc9f8a25b589b67191dbe73e46b8d3cf31a65faa6346f6a15"
+        },
+        {
+          "key": "LOCAL:PVC342-2024:JOSIANE SANTOS BATISTA CARIOCA DE PAULA",
+          "name": "Josiane Santos Batista Carioca de Paula",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "87ed6d8a51c8ff8cc9f8a25b589b67191dbe73e46b8d3cf31a65faa6346f6a15"
+        },
+        {
+          "key": "LOCAL:PVC342-2024:CLEVERSON RICARDO SOARES VIANA",
+          "name": "CLEVERSON RICARDO SOARES VIANA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "87ed6d8a51c8ff8cc9f8a25b589b67191dbe73e46b8d3cf31a65faa6346f6a15"
+        },
+        {
+          "key": "LOCAL:PVC342-2024:BEATRIZ FERRAZ BUHLER",
+          "name": "BEATRIZ FERRAZ BUHLER",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "87ed6d8a51c8ff8cc9f8a25b589b67191dbe73e46b8d3cf31a65faa6346f6a15"
         }
       ],
       "periodYears": {
@@ -7635,6 +7915,16 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC461-2024:RENATO FONSECA DE ARRUDA",
+          "name": "RENATO FONSECA DE ARRUDA",
+          "role": "VICE COORDENADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ac5555d0e37b6c6416543bc678587325ba68fcdd0464cff033642c88f40ee8f7"
         }
       ],
       "graphEligible": true,
@@ -8167,6 +8457,176 @@
           "hash": "9b252576058d96473021574524133a459430662698e3d4b53293313ced71603a",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=58842001",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC568-2024:EDUARDO CESAR DA SILVA",
+          "name": "EDUARDO CESAR DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:STEFANY MARCHI DE ANDRADE CHALEGRA",
+          "name": "STÉFANY MARCHI DE ANDRADE CHALEGRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:JONATHAN ANGELO DE QUEIROZ",
+          "name": "JONATHAN ANGELO DE QUEIROZ",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:MAELLY DALLET ALVES GONCALVES",
+          "name": "MAELLY DALLET ALVES GONÇALVES",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:JOAO DOS SANTOS VILA DA SILVA",
+          "name": "JOÃO DOS SANTOS VILA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:LEILA NALIS PAIVA DA SILVA ANDRADE",
+          "name": "LEILA NALIS PAIVA DA SILVA ANDRADE",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:JOAQUIM MANOEL DA SILVA",
+          "name": "JOAQUIM MANOEL DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:RODRIGO BRUNO ZANIN",
+          "name": "RODRIGO BRUNO ZANIN",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:AMINTAS NAZARETH ROSSETE",
+          "name": "AMINTAS NAZARETH ROSSETE",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:ADRIANE ESQUIVEL MUELBERT",
+          "name": "ADRIANE ESQUIVEL MUELBERT",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:DAVID ROBERTO GALBRAITH",
+          "name": "DAVID ROBERTO GALBRAITH",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:FREDERICO AUGUSTO GUIMARAES GUILHERME",
+          "name": "FREDERICO AUGUSTO GUIMARÃES GUILHERME",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:GUARINO RINALDI COLLI",
+          "name": "GUARINO RINALDI COLLI",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:PAULO MONTEIRO BRANDO",
+          "name": "PAULO MONTEIRO BRANDO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:TED RONALD FELDPAUSCH",
+          "name": "TED RONALD FELDPAUSCH",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:BEN HUR MARIMON JUNIOR",
+          "name": "BEN HUR MARIMON JUNIOR",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
+        },
+        {
+          "key": "LOCAL:PVC568-2024:ALFREDO ZENEN DOMINGUEZ GONZALEZ",
+          "name": "ALFREDO ZENEN DOMINGUEZ GONZALEZ",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "21e3cdd586d4441f29c93349f52ae9ef8d9bdf0961af7bab4786476edd1ab0ad"
         }
       ],
       "graphEligible": true,
@@ -8827,6 +9287,116 @@
           "role": "COORDENADOR(A)",
           "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036",
           "url": null
+        },
+        {
+          "key": "LOCAL:PIC136-2023:ANA SCHRAMM",
+          "name": "ANA SCHRAMM",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:ANDRE REYNALDO SANTOS PERISSE",
+          "name": "ANDRE REYNALDO SANTOS PÉRISSÉ",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:GLAUBER CIRINO",
+          "name": "GLAUBER CIRINO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:DJAIR SERGIO DE FREITAS JUNIOR",
+          "name": "DJAIR SERGIO DE FREITAS JUNIOR",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:ANGELA DE MORAES OSTRITZ",
+          "name": "ANGELA DE MORAES OSTRITZ",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:LUDMILLA DA SILVA VIANA JACOBSON",
+          "name": "Ludmilla da Silva Viana Jacobson",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:FILIPE LEONEL VARGAS",
+          "name": "FILIPE LEONEL VARGAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:SOFIA ELLEN CAUMO MIRANDA",
+          "name": "SOFIA ELLEN CAUMO MIRANDA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:HERMANO ALBUQUERQUE DE CASTRO",
+          "name": "HERMANO ALBUQUERQUE DE CASTRO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:CARLA SIMONE GIROTTO DE ALMEIDA PINA",
+          "name": "CARLA SIMONE GIROTTO DE ALMEIDA PINA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
+        },
+        {
+          "key": "LOCAL:PIC136-2023:MAISA CONSUELO DOS SANTOS SHIMOKAWA",
+          "name": "MAÍSA CONSUELO DOS SANTOS SHIMOKAWA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "15/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "fe2a763da9b799623737642ce2db07e0888b6794f5380154c0c6ce798450c036"
         }
       ],
       "graphEligible": true,
@@ -9205,6 +9775,46 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PIC138-2023:ALCIONE LESCANO DE SOUZA JUNIOR",
+          "name": "ALCIONE LESCANO DE SOUZA JUNIOR",
+          "role": "COLABORADOR",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "11/05/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "741d8954113e3500331a69eff1bef66c68fbfc2174a49efc4a035128ff54ed5c"
+        },
+        {
+          "key": "LOCAL:PIC138-2023:SOFIA ELLEN CAUMO MIRANDA",
+          "name": "SOFIA ELLEN CAUMO MIRANDA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "11/05/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "741d8954113e3500331a69eff1bef66c68fbfc2174a49efc4a035128ff54ed5c"
+        },
+        {
+          "key": "LOCAL:PIC138-2023:MAISA CONSUELO DOS SANTOS SHIMOKAWA",
+          "name": "MAÍSA CONSUELO DOS SANTOS SHIMOKAWA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "11/05/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "741d8954113e3500331a69eff1bef66c68fbfc2174a49efc4a035128ff54ed5c"
+        },
+        {
+          "key": "LOCAL:PIC138-2023:CARLA SIMONE GIROTTO DE ALMEIDA PINA",
+          "name": "CARLA SIMONE GIROTTO DE ALMEIDA PINA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "11/05/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "741d8954113e3500331a69eff1bef66c68fbfc2174a49efc4a035128ff54ed5c"
         }
       ],
       "graphEligible": true,
@@ -9465,6 +10075,56 @@
           "role": "COORDENADOR(A)",
           "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91",
           "url": null
+        },
+        {
+          "key": "LOCAL:PIC238-2023:ALICE ALEXANDRE PAGAN",
+          "name": "ALICE ALEXANDRE PAGAN",
+          "role": "MEMBRO EXTERNO",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "05/03/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91"
+        },
+        {
+          "key": "LOCAL:PIC238-2023:EDSON JOSE WARTHA",
+          "name": "EDSON JOSÉ WARTHA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "05/03/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91"
+        },
+        {
+          "key": "LOCAL:PIC238-2023:FABIANA MARIS VERSUTI",
+          "name": "FABIANA MARIS VERSUTI",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "05/03/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91"
+        },
+        {
+          "key": "LOCAL:PIC238-2023:GRACIELA DA SILVA OLIVEIRA",
+          "name": "GRACIELA DA SILVA OLIVEIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "05/03/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91"
+        },
+        {
+          "key": "LOCAL:PIC238-2023:BEATRIZ FERRAZ BUHLER",
+          "name": "BEATRIZ FERRAZ BUHLER",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "05/03/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "5c9ea63e46ccd26021462ec16c22947caf560df41fbbb7c18855538ba6303a91"
         }
       ],
       "graphEligible": true,
@@ -9772,6 +10432,106 @@
           "hash": "9b252576058d96473021574524133a459430662698e3d4b53293313ced71603a",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=58842001",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PIC57-2023:JOLIENE DA SILVA PEREIRA",
+          "name": "Joliene da Silva Pereira",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:HELIBERA RITA RAMOS CAPISTRANO AQUINO",
+          "name": "HELIBERA RITA RAMOS CAPISTRANO AQUINO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:RENE ARNOUX DA SILVA CAMPOS",
+          "name": "RENE ARNOUX DA SILVA CAMPOS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:JESA PEREIRA KREITLOW",
+          "name": "JESÃ PEREIRA KREITLOW",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:LUCIENE DA COSTA RODRIGUES",
+          "name": "LUCIENE DA COSTA RODRIGUES",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:LIANE AMELIA CHAVES",
+          "name": "LIANE AMELIA CHAVES",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:ALINE DA SILVA FAZOLO",
+          "name": "ALINE DA SILVA FAZOLO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:EDINEIA APARECIDA DOS SANTOS GALVANIN",
+          "name": "EDINÉIA APARECIDA DOS SANTOS GALVANIN",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:JOAO DOS SANTOS VILA DA SILVA",
+          "name": "JOÃO DOS SANTOS VILA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
+        },
+        {
+          "key": "LOCAL:PIC57-2023:TANIA PAULA DA SILVA",
+          "name": "TANIA PAULA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "17/03/2025",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "ef84a248a0c595098a01f906f3e6d6f1822f7fe05fc969717780f51db53a347a"
         }
       ],
       "periodYears": {
@@ -10593,6 +11353,46 @@
           "hash": "28d82bf8ec1dc6b40ab6808ce40d5294fc53ef426a6c07d4cd8ae3e664a0da7e",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118188003",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC130-2023:JONATHAN ANDERSON DE PAULA CALDAS",
+          "name": "JONATHAN ANDERSON DE PAULA CALDAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "52c292d8a5db6a25c575947b34aac40ed26d7db91c2f79c52042ca41d4ccff97"
+        },
+        {
+          "key": "LOCAL:PVC130-2023:JERRY MAGNO FERREIRA PENHA",
+          "name": "JERRY MAGNO FERREIRA PENHA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "52c292d8a5db6a25c575947b34aac40ed26d7db91c2f79c52042ca41d4ccff97"
+        },
+        {
+          "key": "LOCAL:PVC130-2023:LUCIA APARECIDA DE FATIMA MATEUS",
+          "name": "LUCIA APARECIDA DE FATIMA MATEUS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "52c292d8a5db6a25c575947b34aac40ed26d7db91c2f79c52042ca41d4ccff97"
+        },
+        {
+          "key": "LOCAL:PVC130-2023:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "DERICK VICTOR DE SOUZA CAMPOS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "52c292d8a5db6a25c575947b34aac40ed26d7db91c2f79c52042ca41d4ccff97"
         }
       ],
       "periodYears": {
@@ -10802,6 +11602,36 @@
           "hash": "28d82bf8ec1dc6b40ab6808ce40d5294fc53ef426a6c07d4cd8ae3e664a0da7e",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118188003",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC131-2023:JERRY MAGNO FERREIRA PENHA",
+          "name": "JERRY MAGNO FERREIRA PENHA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "8f39a2765dc0ed13646d333fb4b7ef4affb361d8fb811e6a5b8f296ea69a7c1e"
+        },
+        {
+          "key": "LOCAL:PVC131-2023:LUCIA APARECIDA DE FATIMA MATEUS",
+          "name": "LUCIA APARECIDA DE FATIMA MATEUS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "8f39a2765dc0ed13646d333fb4b7ef4affb361d8fb811e6a5b8f296ea69a7c1e"
+        },
+        {
+          "key": "LOCAL:PVC131-2023:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "DERICK VICTOR DE SOUZA CAMPOS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "23/05/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "8f39a2765dc0ed13646d333fb4b7ef4affb361d8fb811e6a5b8f296ea69a7c1e"
         }
       ],
       "periodYears": {
@@ -11427,6 +12257,56 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC186-2023:SOLANGE APARECIDA ARROLHO DA SILVA",
+          "name": "SOLANGE APARECIDA ARROLHO DA SILVA",
+          "role": "VICE COORDENADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "17554da8a9f3172ac9028c0970926ee5adb22418e86a68474bb624ec1d22cbb2"
+        },
+        {
+          "key": "LOCAL:PVC186-2023:LUCIA APARECIDA DE FATIMA MATEUS",
+          "name": "LUCIA APARECIDA DE FATIMA MATEUS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "17554da8a9f3172ac9028c0970926ee5adb22418e86a68474bb624ec1d22cbb2"
+        },
+        {
+          "key": "LOCAL:PVC186-2023:JERRY MAGNO FERREIRA PENHA",
+          "name": "JERRY MAGNO FERREIRA PENHA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "17554da8a9f3172ac9028c0970926ee5adb22418e86a68474bb624ec1d22cbb2"
+        },
+        {
+          "key": "LOCAL:PVC186-2023:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "Derick Victor de Souza Campos",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "17554da8a9f3172ac9028c0970926ee5adb22418e86a68474bb624ec1d22cbb2"
+        },
+        {
+          "key": "LOCAL:PVC186-2023:FERNANDO VIEIRA BORGES",
+          "name": "Fernando Vieira Borges",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "18/11/2024",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "17554da8a9f3172ac9028c0970926ee5adb22418e86a68474bb624ec1d22cbb2"
         }
       ],
       "periodYears": {
@@ -11629,6 +12509,56 @@
           "role": "COLABORADOR(A)",
           "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc",
           "url": null
+        },
+        {
+          "key": "LOCAL:PVC188-2023:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "DERICK VICTOR DE SOUZA CAMPOS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "21/08/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc"
+        },
+        {
+          "key": "LOCAL:PVC188-2023:ADRIELY LUIZA FERREIRA",
+          "name": "ADRIELY LUIZA FERREIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "21/08/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc"
+        },
+        {
+          "key": "LOCAL:PVC188-2023:JONATHAN ANDERSON DE PAULA CALDAS",
+          "name": "JONATHAN ANDERSON DE PAULA CALDAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "21/08/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc"
+        },
+        {
+          "key": "LOCAL:PVC188-2023:DAIANE SOUZA MARTINS NIECZAY",
+          "name": "DAIANE SOUZA MARTINS NIECZAY",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "21/08/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc"
+        },
+        {
+          "key": "LOCAL:PVC188-2023:JANEIDE CABOCLO DA SILVA",
+          "name": "JANEIDE CABOCLO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "21/08/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "7a43cbcd0712438a00f74d17cda0971615264e3426cbc0895065518ce5ccd5fc"
         }
       ],
       "graphEligible": true,
@@ -11909,6 +12839,56 @@
           "hash": "e2d1d284e6e4d75e646324d0467a5692988121f940c6448c039d3c56dcd638e3",
           "url": "https://sigaa.unemat.br/sigaa/public/docente/pesquisa.jsf?siape=118181002",
           "historical": false
+        },
+        {
+          "key": "LOCAL:PVC189-2023:JONATHAN ANDERSON DE PAULA CALDAS",
+          "name": "JONATHAN ANDERSON DE PAULA CALDAS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "19/09/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "9137587536eaea91b0c468a879b021ddf6da92d97d6a4b7f8330a52fb17fc5c8"
+        },
+        {
+          "key": "LOCAL:PVC189-2023:ADRIELY LUIZA FERREIRA",
+          "name": "ADRIELY LUIZA FERREIRA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "19/09/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "9137587536eaea91b0c468a879b021ddf6da92d97d6a4b7f8330a52fb17fc5c8"
+        },
+        {
+          "key": "LOCAL:PVC189-2023:DERICK VICTOR DE SOUZA CAMPOS",
+          "name": "DERICK VICTOR DE SOUZA CAMPOS",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "19/09/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "9137587536eaea91b0c468a879b021ddf6da92d97d6a4b7f8330a52fb17fc5c8"
+        },
+        {
+          "key": "LOCAL:PVC189-2023:DAIANE SOUZA MARTINS NIECZAY",
+          "name": "DAIANE SOUZA MARTINS NIECZAY",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "19/09/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "9137587536eaea91b0c468a879b021ddf6da92d97d6a4b7f8330a52fb17fc5c8"
+        },
+        {
+          "key": "LOCAL:PVC189-2023:JANEIDE CABOCLO DA SILVA",
+          "name": "JANEIDE CABOCLO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe no relatório institucional fornecido",
+          "sourceDate": "19/09/2023",
+          "consultedDate": "2026-11-12",
+          "url": null,
+          "hash": "9137587536eaea91b0c468a879b021ddf6da92d97d6a4b7f8330a52fb17fc5c8"
         }
       ],
       "graphEligible": true,
@@ -186727,6 +187707,309 @@
         "addedFromTeam": []
       },
       "lastPublicCheck": "2026-12-01"
+    },
+    {
+      "id": "EV511-2026",
+      "title": "Viveiro educador: Pequenas Mãos que Restauram o Pantanal e o Cerrado",
+      "year": 2026,
+      "type": "EVENTO",
+      "docs": "SOLANGE KIMIE IKEDA CASTRILLON (MEMBRO)",
+      "faculty": [
+        "SOLANGE KIMIE IKEDA CASTRILLON"
+      ],
+      "graphFaculty": [
+        "SOLANGE KIMIE IKEDA CASTRILLON"
+      ],
+      "graphPeople": [
+        {
+          "key": "LOCAL:EV511-2026:RONALDO OLEGARIO DA SILVA",
+          "name": "RONALDO OLEGÁRIO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "role": "MEMBRO",
+          "category": "DOCENTE",
+          "program": true,
+          "identifiedAcrossProjects": true
+        },
+        {
+          "key": "SIGAA:https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002",
+          "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+          "role": "COORDENADOR(A)",
+          "category": "DOCENTE",
+          "program": false,
+          "identifiedAcrossProjects": true
+        },
+        {
+          "key": "LOCAL:EV511-2026:JOSE APARECIDO MACEDO",
+          "name": "JOSÉ APARECIDO MACEDO",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELISANGELA FRANCISCA DA SILVA",
+          "name": "ELISANGELA FRANCISCA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "category": "EXTERNO",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:BRUNA CAROLINE PASPARDELLI CORTELETE",
+          "name": "Bruna Caroline Paspardelli Cortelete",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:MAURA RODRIGUES PALOCIO",
+          "name": "Maura Rodrigues Palocio",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ANA LIVIA BORGES FARIAS",
+          "name": "ANA LÍVIA BORGES FARIAS",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:EDUARDO FAGUNDES MENDES",
+          "name": "EDUARDO FAGUNDES MENDES",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELLEN CRISTINA MAGALHAES NACANISHI",
+          "name": "Ellen Cristina Magalhães Nacanishi",
+          "role": "PÓS-GRADUANDO",
+          "category": "DISCENTE",
+          "program": false,
+          "identifiedAcrossProjects": false
+        }
+      ],
+      "membershipEvidence": [
+        {
+          "key": "LOCAL:EV511-2026:RONALDO OLEGARIO DA SILVA",
+          "name": "RONALDO OLEGÁRIO DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "role": "MEMBRO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "SIGAA:https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002",
+          "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+          "role": "COORDENADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:JOSE APARECIDO MACEDO",
+          "name": "JOSÉ APARECIDO MACEDO",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELISANGELA FRANCISCA DA SILVA",
+          "name": "ELISANGELA FRANCISCA DA SILVA",
+          "role": "COLABORADOR(A)",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:BRUNA CAROLINE PASPARDELLI CORTELETE",
+          "name": "Bruna Caroline Paspardelli Cortelete",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:MAURA RODRIGUES PALOCIO",
+          "name": "Maura Rodrigues Palocio",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ANA LIVIA BORGES FARIAS",
+          "name": "ANA LÍVIA BORGES FARIAS",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:EDUARDO FAGUNDES MENDES",
+          "name": "EDUARDO FAGUNDES MENDES",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        },
+        {
+          "key": "LOCAL:EV511-2026:ELLEN CRISTINA MAGALHAES NACANISHI",
+          "name": "Ellen Cristina Magalhães Nacanishi",
+          "role": "PÓS-GRADUANDO",
+          "source": "Equipe nominal pública da ação",
+          "sourceDate": "2026-12-03T14:54:23.529611+00:00",
+          "consultedDate": "2026-12-03",
+          "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+          "hash": "22cb49ac01538e34296914d2a68ce0a9519fff88cb15a9fc80259d6d72a3fadf"
+        }
+      ],
+      "teamAudit": {
+        "verified": true,
+        "sourceKind": "public_detail",
+        "date": "2026-12-03",
+        "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+        "team": [
+          {
+            "name": "RONALDO OLEGÁRIO DA SILVA",
+            "key": "RONALDO OLEGARIO DA SILVA",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "SOLANGE KIMIE IKEDA CASTRILLON",
+            "key": "SOLANGE KIMIE IKEDA CASTRILLON",
+            "category": "DOCENTE",
+            "role": "MEMBRO",
+            "portal": "https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=48690002"
+          },
+          {
+            "name": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+            "key": "ALESSANDRA APARECIDA ELZANNA TAVARES MORINI",
+            "category": "DOCENTE",
+            "role": "COORDENADOR(A)",
+            "portal": "https://sigaa.unemat.br/sigaa/public/docente/portal.jsf?siape=80522002"
+          },
+          {
+            "name": "JOSÉ APARECIDO MACEDO",
+            "key": "JOSE APARECIDO MACEDO",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "ELISANGELA FRANCISCA DA SILVA",
+            "key": "ELISANGELA FRANCISCA DA SILVA",
+            "category": "EXTERNO",
+            "role": "COLABORADOR(A)",
+            "portal": null
+          },
+          {
+            "name": "Bruna Caroline Paspardelli Cortelete",
+            "key": "BRUNA CAROLINE PASPARDELLI CORTELETE",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "Maura Rodrigues Palocio",
+            "key": "MAURA RODRIGUES PALOCIO",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "ANA LÍVIA BORGES FARIAS",
+            "key": "ANA LIVIA BORGES FARIAS",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "EDUARDO FAGUNDES MENDES",
+            "key": "EDUARDO FAGUNDES MENDES",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          },
+          {
+            "name": "Ellen Cristina Magalhães Nacanishi",
+            "key": "ELLEN CRISTINA MAGALHAES NACANISHI",
+            "category": "DISCENTE",
+            "role": "PÓS-GRADUANDO",
+            "portal": null
+          }
+        ]
+      },
+      "graphEligible": true,
+      "source": "SIGAA — ficha nominal pública",
+      "status": "",
+      "url": "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975",
+      "team": "RONALDO OLEGÁRIO DA SILVA:COLABORADOR(A); SOLANGE KIMIE IKEDA CASTRILLON:MEMBRO; ALESSANDRA APARECIDA ELZANNA TAVARES MORINI:COORDENADOR(A); JOSÉ APARECIDO MACEDO:COLABORADOR(A); ELISANGELA FRANCISCA DA SILVA:COLABORADOR(A); Bruna Caroline Paspardelli Cortelete:PÓS-GRADUANDO; Maura Rodrigues Palocio:PÓS-GRADUANDO; ANA LÍVIA BORGES FARIAS:PÓS-GRADUANDO; EDUARDO FAGUNDES MENDES:PÓS-GRADUANDO; Ellen Cristina Magalhães Nacanishi:PÓS-GRADUANDO",
+      "themes": [
+        "educacao"
+      ],
+      "primaryTheme": "educacao",
+      "lastPublicCheck": "2026-12-03",
+      "participations": [
+        {
+          "id": "EV511-2026",
+          "year": 2026,
+          "title": "Viveiro educador: Pequenas Mãos que Restauram o Pantanal e o Cerrado",
+          "area": "",
+          "kind": "extension",
+          "faculty_key": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "faculty_name": "SOLANGE KIMIE IKEDA CASTRILLON",
+          "participation_evidence": "Projeto/ação listado na página pública deste docente",
+          "source_url": "https://sigaa.unemat.br/sigaa/public/docente/extensao.jsf?siape=48690002",
+          "collected_at": "2026-12-03T14:52:51.651337+00:00",
+          "snapshot_sha256": "1e69df387cf2f429504779645c6d25e799857d825db0586a66bc3268342c22cf",
+          "details_urls": [
+            "https://sigaa.unemat.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91802975"
+          ]
+        }
+      ]
     }
   ]
 }

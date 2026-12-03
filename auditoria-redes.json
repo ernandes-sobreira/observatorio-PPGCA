@@ -42593,5 +42593,16 @@
         ]
       }
     ]
+  },
+  "revisaoPublica20261203": {
+    "data": "2026-12-03",
+    "pesquisa": 98,
+    "extensao": 279,
+    "perfisComLacunas": 15,
+    "fichasConsultadas": 279,
+    "fichasVerificadas": 279,
+    "acoesNovas": [
+      "EV511-2026"
+    ]
   }
 }

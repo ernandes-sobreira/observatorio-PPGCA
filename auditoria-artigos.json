@@ -2806,5 +2806,14 @@
     "fonte": "OpenAlex (registro bibliográfico por DOI)",
     "url": "https://api.openalex.org/works/W7225205891",
     "tipo": "article"
+  },
+  {
+    "article_id": 316,
+    "doi": "10.30681/rbegdr.v10i3.15510",
+    "titulo": "Entre lixões e aterros: avanços, contradições e perspectivas da gestão de resíduos em Mato Grosso",
+    "consulta": "2026-12-03",
+    "fonte": "Editora e Crossref",
+    "url": "https://periodicos.unemat.br/rbedrpp/pt_BR/article/view/15510",
+    "tipo": "article"
   }
 ]
