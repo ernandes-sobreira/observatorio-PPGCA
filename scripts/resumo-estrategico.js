@@ -87,3 +87,14 @@ auditPaneV3 = function () {
       '<h3>Atribuições validadas em 03/12/2026</h3><p>Seis vínculos de autoria de quatro pessoas incorporados aos indicadores, com confirmação de Ernandes Sobreira Oliveira Junior.</p><div class="tw"><table><thead><tr><th>Pessoa no cadastro</th><th>Publicação</th><th>Fonte</th></tr></thead><tbody>' + linhas + '</tbody></table></div>')
     .replace('<li>Seis vínculos entre grafias de autores e nomes acadêmicos aguardam comprovação de identidade.</li>', '');
 };
+
+const atualizacaoAnterior = updatePaneV3;
+updatePaneV3 = function () {
+  const bibliografia = `<section class="panel"><h2>Produção de artigos</h2>
+    <p><b>Auditoria do acervo:</b> 12/11/2026. Foram reconsultadas ${REV.summary.artigos_reconsultados} publicações por metadados bibliográficos e páginas de periódicos.</p>
+    <p><b>Busca piloto:</b> 03/12/2026. O perfil público de Ernandes Sobreira Oliveira Junior no SIGAA exibiu 11 registros. As versões em português e inglês do estudo sobre exposição à fumaça correspondem a uma única publicação. A consulta cobre um perfil docente.</p>
+    <p><b>Publicação localizada fora da base:</b> <a href="https://doi.org/10.30681/rbegdr.v10i3.15510" target="_blank" rel="noopener">Entre lixões e aterros: avanços, contradições e perspectivas da gestão de resíduos em Mato Grosso</a>. DOI e autoria publicados pelo periódico. Entrada pendente de integração ao acervo e aos indicadores.</p>
+    <div class="panel-actions"><a class="pill-btn" href="https://sipac.unemat.br/sigaa/public/docente/producao.jsf?siape=118188003" target="_blank" rel="noopener">Perfil público consultado</a><a class="pill-btn" href="auditoria-artigos.csv" download>Baixar auditoria bibliográfica</a><button class="pill-btn" data-tab="Artigos">Explorar artigos</button></div>
+  </section>`;
+  return atualizacaoAnterior().replace('<section class="panel">', bibliografia + '<section class="panel">');
+};
