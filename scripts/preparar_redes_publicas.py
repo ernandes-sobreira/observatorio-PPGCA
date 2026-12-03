@@ -124,11 +124,17 @@ for name in ("index.html", "observatorio-portatil.html"):
     )
     strategy = (ROOT / "scripts" / "resumo-estrategico.js").read_text(encoding="utf-8")
     marker_start = "// Resumo estratégico incorporado pelo build."
-    if marker_start not in after:
+    marker_end = "// Fim do resumo estratégico incorporado pelo build."
+    generated = marker_start + "\n" + strategy.rstrip() + "\n" + marker_end
+    if marker_start in after and marker_end in after:
+        before_generated, _, tail = after.partition(marker_start)
+        _, _, remainder = tail.partition(marker_end)
+        after = before_generated + generated + remainder
+    else:
         before_render, trigger, remainder = after.rpartition("\nrender();")
         if not trigger:
             raise ValueError(f"Renderização final ausente em {name}")
-        after = before_render + "\n" + marker_start + "\n" + strategy + trigger + remainder
+        after = before_render + "\n" + generated + trigger + remainder
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page.write_text(before + marker + data + ";" + newline + after, encoding="utf-8")
 
