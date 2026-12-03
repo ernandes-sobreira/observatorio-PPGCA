@@ -53,3 +53,9 @@ independente da mera semelhança de nomes.
 Para gerar a edição portátil e as exportações com os registros validados,
 execute `python3 scripts/preparar_redes_publicas.py` em uma cópia da raiz
 do repositório. O GitHub Pages executa essa etapa na publicação.
+
+## Endereço para consulta
+
+[Observatório Científico PPGCA](https://ernandes-sobreira.github.io/observatorio-PPGCA/)
+
+O endereço acima é a referência para divulgação do painel. Os DOI candidatos seguem na [fila de triagem](docs/triagem-dois-2026-12-03.md) para revisão futura, sem impacto nos indicadores já publicados.
