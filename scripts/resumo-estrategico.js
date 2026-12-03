@@ -33,6 +33,20 @@ home = function () {
     .replace(/<section class="panel"><h2>O que a rede indica<\/h2>[\s\S]*?<\/section>$/, '');
 };
 
+function publicacoesComAutores(artigos) {
+  return artigos.map(a => {
+    const docentes = a.faculty_keys.map(key => facMap.get(key)).filter(Boolean);
+    const nomes = docentes.map(f => {
+      const linha = f.lines2026.length ? `Linha ${f.lines2026.join(' e ')}` : 'linha a confirmar';
+      return `${docButton(f.key)} <span class="meta">(${linha})</span>`;
+    }).join(' · ');
+    return `<article class="paper"><b><button class="link" data-art="${a.id}">${esc(a.title)}</button></b>
+      <p>${nomes || 'Nenhum docente associado no cadastro do painel.'}</p>
+      ${a.identidade_alerta ? '<p class="data-note">Registro com alerta de identidade de autoria.</p>' : ''}
+      <details><summary>Todos os autores</summary><p>${esc(a.authors || 'Autoria indisponível na base')}</p></details></article>`;
+  }).join('') || '<p>Nenhuma publicação neste recorte.</p>';
+}
+
 const linhasComEdital = linesPane;
 linesPane = function () {
   const artigos = scoped();
@@ -42,8 +56,13 @@ linesPane = function () {
   const cards = stat(artigos.filter(a => a.lines_recalculadas.join(';') === 'I').length, 'Só Linha I na autoria')
     + stat(artigos.filter(a => a.lines_recalculadas.join(';') === 'II').length, 'Só Linha II na autoria')
     + stat(duas.length, 'I e II representadas na autoria', `${pontes.length} com docentes distintos de linhas exclusivas opostas. ${duas.length - pontes.length} por autoria com oferta nas duas linhas, sem esse par de docentes.`)
-    + stat(semOferta.length, 'Sem correspondência no edital 2026', 'Nenhum autor identificado foi associado a uma linha pelo edital de orientação.');
+    + stat(semOferta.length, 'Linha dos autores a confirmar', 'A base disponível ainda não informa a linha desses autores.');
+  const revisao = `<section class="panel"><h2>Autores das publicações com as duas linhas (${duas.length})</h2>
+    <h3>Docentes de linhas exclusivas opostas (${pontes.length})</h3>${publicacoesComAutores(pontes)}
+    <h3>Autoria com oferta nas duas linhas (${duas.length - pontes.length})</h3>${publicacoesComAutores(duas.filter(a => !a.ponte_estrita))}</section>
+    <section class="panel"><h2>Autores com linha a confirmar (${semOferta.length})</h2>${publicacoesComAutores(semOferta)}</section>`;
   return linhasComEdital()
     .replace(/<div class="grid4">[\s\S]*?<div class="public-alert">/, `<p class="data-note">A contagem cruza a autoria com a oferta de orientação de 2026. Ela descreve as linhas representadas pelos autores, sem classificar o tema de cada publicação.</p><div class="grid4">${cards}</div><div class="public-alert">`)
-    + `<details class="panel"><summary>Conferir publicações sem correspondência no edital (${semOferta.length})</summary>${paperList(semOferta, semOferta.length)}</details>`;
+    .replace('<div class="grid2"><section class="panel"><h2>I ·', revisao + '<div class="grid2"><section class="panel"><h2>I ·')
+    .replace(/<section class="panel"><h2>Pontes entre professores de linhas opostas<\/h2>[\s\S]*?<\/section>/, '');
 };
