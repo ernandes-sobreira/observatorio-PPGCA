@@ -34,12 +34,16 @@ O pacote e seu SHA-256 permitem identificar esta versão. Guarde o arquivo origi
 
 ## Redes corrigidas
 
-As 286 ações conhecidas tiveram a equipe nominal pública conferida. O grafo permite alternar cadastro PPGCA e equipe completa. Pesquisa reúne listagens atuais e 16 equipes documentais com data de emissão própria. Há códigos distintos com títulos iguais, sinalizados para conferência institucional. O grafo é pessoa → projeto, sem pressupor colaboração direta entre todos os pares. Cadastros e vigências são filtros distintos. Consulte CHANGELOG.md e os arquivos auditoria-redes.json e arestas-projetos.csv em .
+As 299 ações do acervo público estão representadas; 290 tiveram a ficha nominal conferida nesta rodada e 9 permanecem como histórico não reobservado. O grafo permite alternar cadastro PPGCA e equipe completa. Pesquisa reúne listagens atuais e equipes documentais com data de emissão própria. Há códigos distintos com títulos iguais, sinalizados para conferência institucional. O grafo é pessoa → projeto, sem pressupor colaboração direta entre todos os pares. Cadastros e vigências são filtros distintos. Consulte CHANGELOG.md e os arquivos auditoria-redes.json e arestas-projetos.csv.
 
 
 ## Consulta pública de 01/12/2026
 
 Método v1.1 preservado. 292 equipes de extensão conferidas, incluindo 6 ações antes ausentes da base. 98 códigos de pesquisa reconsultados em listagens; 16 equipes documentais mantidas com suas datas originais. Cobertura pública parcial. Artigos e matrículas não foram atualizados. Ver revisao-redes-2026-12-01.json e auditoria-redes.json.
+
+## Consulta pública e auditoria bibliográfica de 01/01/2027
+
+Foram conferidas 290 fichas nominais de extensão e reconsultados 98 códigos de pesquisa. Seis ações foram incorporadas e nove ações históricas não reobservadas foram mantidas como histórico. A auditoria bibliográfica cobriu 34 perfis, 313 registros catalogados, Crossref, páginas públicas de produção do SIGAA e evidências OpenAlex anteriores. Falhas de fonte permanecem pendências e não equivalem a produção zero. Consulte `revisao-bibliografica-2027-01-01.json` e `auditoria-bibliografica-2027-01-01.json`.
 
 ## Varredura de 03/12/2026
 

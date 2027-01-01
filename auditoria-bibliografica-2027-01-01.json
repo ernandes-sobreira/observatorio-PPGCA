@@ -1,0 +1,4494 @@
+{
+  "date": "2027-01-01",
+  "scope": {
+    "start": "2025-01-01",
+    "end": "2027-01-01",
+    "method": "auditoria bibliográfica em escala; sem autenticação institucional"
+  },
+  "crossref": {
+    "total": 313,
+    "validado": 159,
+    "falha": 153,
+    "semRegistroCrossref": 1,
+    "tituloDivergente": 4
+  },
+  "crossrefRecords": [
+    {
+      "article_id": 0,
+      "doi": "10.54899/dcs.v23i99.209",
+      "status": "validado",
+      "title_previous": "GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS E A IMPLEMENTAÇÃO DA POLÍTICA NACIONAL DE RESÍDUOS SÓLIDOS: EXPERIÊNCIAS DE CUIABÁ E BELÉM",
+      "title_crossref": "GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS E A IMPLEMENTAÇÃO DA POLÍTICA NACIONAL DE RESÍDUOS SÓLIDOS: EXPERIÊNCIAS DE CUIABÁ E BELÉM",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          30
+        ]
+      ],
+      "indexed": "2026-11-02T19:26:52Z",
+      "title_match": true
+    },
+    {
+      "article_id": 1,
+      "doi": "10.18623/rvd.v23.8725",
+      "status": "falha",
+      "title_previous": "A RECICLAGEM SEM QUEM RECICLA: PEGADA AMBIENTAL, RESÍDUOS SÓLIDOS URBANOS E A AUSÊNCIA DOS CATADORES NA PRODUÇÃO CIENTÍFICA (2002–2026)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 2,
+      "doi": "10.1111/2041-210x.70438",
+      "status": "validado",
+      "title_previous": "An AI ‐based and coding‐free integration for forest Leaf Area Index calculation",
+      "title_crossref": "An\n                    <scp>AI</scp>\n                    ‐based and coding‐free integration for forest Leaf Area Index calculation",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          26
+        ]
+      ],
+      "indexed": "2026-12-02T05:06:30Z",
+      "title_match": false
+    },
+    {
+      "article_id": 3,
+      "doi": "10.52641/cadcajv11i16.053",
+      "status": "validado",
+      "title_previous": "NAVEGANDO SABERES: O BARCO ESCOLA E OS CAMINHOS DAS ÁGUAS COMO CORREDOR BIOCULTURAL NO PANTANAL MATO-GROSSENSE",
+      "title_crossref": "NAVEGANDO SABERES: O BARCO ESCOLA E OS CAMINHOS DAS ÁGUAS COMO CORREDOR BIOCULTURAL NO PANTANAL MATO-GROSSENSE",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          23
+        ]
+      ],
+      "indexed": "2026-10-24T01:42:24Z",
+      "title_match": true
+    },
+    {
+      "article_id": 4,
+      "doi": "10.1007/s10531-026-03496-5",
+      "status": "validado",
+      "title_previous": "The impact of defaunation on nature’s contributions to people in the Pan-Amazon: a scoping synthesis of evidence and research gaps",
+      "title_crossref": "The impact of defaunation on nature’s contributions to people in the Pan-Amazon: a scoping synthesis of evidence and research gaps",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ],
+      "indexed": "2026-11-21T19:15:00Z",
+      "title_match": true
+    },
+    {
+      "article_id": 5,
+      "doi": "10.34188/bjaerv9n4-068",
+      "status": "validado",
+      "title_previous": "Sazonalidade e prevalência de parasitos intestinais em crianças internadas no hospital regional de Cáceres, Mato Grosso, Brasil",
+      "title_crossref": "Sazonalidade e prevalência de parasitos intestinais em crianças internadas no hospital regional de Cáceres, Mato Grosso, Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          15
+        ]
+      ],
+      "indexed": "2026-10-20T01:39:18Z",
+      "title_match": true
+    },
+    {
+      "article_id": 6,
+      "doi": "10.1016/j.foodres.2026.120999",
+      "status": "validado",
+      "title_previous": "Bioactive signatures of native forest honeys from Northeastern Brazil: linking botanical origin, chemical composition, and in vitro biological effects",
+      "title_crossref": "Bioactive signatures of native forest honeys from Northeastern Brazil: linking botanical origin, chemical composition, and in vitro biological effects",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          12
+        ]
+      ],
+      "indexed": "2026-11-28T06:10:54Z",
+      "title_match": true
+    },
+    {
+      "article_id": 7,
+      "doi": "10.1111/btp.70284",
+      "status": "validado",
+      "title_previous": "Thermal Limits and Sensitivity of Brosimum rubescens Taub. (Moraceae): Implications for Monodominance in a Warming Climate",
+      "title_crossref": "Thermal Limits and Sensitivity of\n                    <i>Brosimum rubescens</i>\n                    Taub. (Moraceae): Implications for Monodominance in a Warming Climate",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          13
+        ]
+      ],
+      "indexed": "2026-11-26T06:13:41Z",
+      "title_match": false
+    },
+    {
+      "article_id": 8,
+      "doi": "10.54901/educa.v9-029",
+      "status": "falha",
+      "title_previous": "Organizações híbridas: coordenando tensões estruturais entre racionalidades de mercado e solidariedade",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 9,
+      "doi": "10.54901/educa.v9-887",
+      "status": "falha",
+      "title_previous": "Educação ambiental e gestão integrada de resíduos no pantanal: análise das políticas do Consórcio CCNP",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 10,
+      "doi": "10.54899/dcs.v23i97.7099",
+      "status": "validado",
+      "title_previous": "PROPAGAÇÃO VEGETATIVA POR ESTAQUIA DE Erythrina fusca Lour. COM ÁCIDO INDOLBUTÍRICO: SUBSÍDIOS PARA A RESTAURAÇÃO DE ABOBRAIS NO PANTANAL MATO-GROSSENSE",
+      "title_crossref": "PROPAGAÇÃO VEGETATIVA POR ESTAQUIA DE Erythrina fusca Lour. COM ÁCIDO INDOLBUTÍRICO: SUBSÍDIOS PARA A RESTAURAÇÃO DE ABOBRAIS NO PANTANAL MATO-GROSSENSE",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          3
+        ]
+      ],
+      "indexed": "2026-10-06T00:54:17Z",
+      "title_match": true
+    },
+    {
+      "article_id": 11,
+      "doi": "10.1007/s00436-026-08758-3",
+      "status": "validado",
+      "title_previous": "Modular structure of ectoparasite–mammal interaction networks in a protected area of the Brazilian Cerrado",
+      "title_crossref": "Modular structure of ectoparasite–mammal interaction networks in a protected area of the Brazilian Cerrado",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ],
+      "indexed": "2026-12-22T16:00:56Z",
+      "title_match": true
+    },
+    {
+      "article_id": 12,
+      "doi": "10.17058/4rghcr68",
+      "status": "falha",
+      "title_previous": "Possibilidades e Limites Históricos Para a Inserção Dos Povos Indígenas no Desenvolvimento Regional em Mato Grosso - Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 13,
+      "doi": "10.1111/gcb.71141",
+      "status": "validado",
+      "title_previous": "Carbon Accumulation in Tropical Dry Forests and Savannas Despite Widespread Land‐Cover Change, Revealed by Radar Remote Sensing",
+      "title_crossref": "Carbon Accumulation in Tropical Dry Forests and Savannas Despite Widespread Land‐Cover Change, Revealed by Radar Remote Sensing",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          10
+        ]
+      ],
+      "indexed": "2026-12-16T01:01:53Z",
+      "title_match": true
+    },
+    {
+      "article_id": 14,
+      "doi": "10.56238/revgeov17n9-170",
+      "status": "validado",
+      "title_previous": "EXPANSÃO DO GARIMPO ILEGAL E RISCOS SOCIOAMBIENTAIS ASSOCIADOS AO MERCÚRIO NA TERRA INDÍGENA SARARÉ (MATO GROSSO)",
+      "title_crossref": "EXPANSÃO DO GARIMPO ILEGAL E RISCOS SOCIOAMBIENTAIS ASSOCIADOS AO MERCÚRIO NA TERRA INDÍGENA SARARÉ (MATO GROSSO)",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          24
+        ]
+      ],
+      "indexed": "2026-09-25T03:58:35Z",
+      "title_match": true
+    },
+    {
+      "article_id": 15,
+      "doi": "10.3389/fenvs.2026.1867890",
+      "status": "validado",
+      "title_previous": "Land management to mitigate the risks of future fire in the Mediterranean region: strategies and barriers to their adoption",
+      "title_crossref": "Land management to mitigate the risks of future fire in the Mediterranean region: strategies and barriers to their adoption",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ],
+      "indexed": "2026-09-22T05:01:23Z",
+      "title_match": true
+    },
+    {
+      "article_id": 16,
+      "doi": "10.1016/j.anbehav.2026.123729",
+      "status": "validado",
+      "title_previous": "Kinship-driven interactions and social organization in jaguars: 13 years of direct observations in the Northern Pantanal, Brazil",
+      "title_crossref": "Kinship-driven interactions and social organization in jaguars: 13 years of direct observations in the Northern Pantanal, Brazil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          11
+        ]
+      ],
+      "indexed": "2026-11-27T17:11:49Z",
+      "title_match": true
+    },
+    {
+      "article_id": 17,
+      "doi": "10.1007/s10329-026-01288-7",
+      "status": "validado",
+      "title_previous": "On the validity of Plecturocebus parecis Gusmão et al., 2019, a titi monkey described from southwestern Brazilian Amazonia",
+      "title_crossref": "On the validity of Plecturocebus parecis Gusmão et al., 2019, a titi monkey described from southwestern Brazilian Amazonia",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          18
+        ]
+      ],
+      "indexed": "2026-11-03T07:30:22Z",
+      "title_match": true
+    },
+    {
+      "article_id": 18,
+      "doi": "10.54901/educa.v9-527",
+      "status": "validado",
+      "title_previous": "O fenômeno Reborn como simulacro do cuidado infantil: implicações para a constituição do sujeito, da alteridade e das relações com o outro",
+      "title_crossref": "O fenômeno Reborn como simulacro do cuidado infantil: implicações para a constituição do sujeito, da alteridade e das relações com o outro",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          18
+        ]
+      ],
+      "indexed": "2026-09-20T16:09:04Z",
+      "title_match": true
+    },
+    {
+      "article_id": 19,
+      "doi": "10.54901/educa.v9-680",
+      "status": "falha",
+      "title_previous": "Entre a inclusão e a invisibilidade: a participação de catadoras e catadores na governança dos resíduos sólidos da COP30",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 20,
+      "doi": "10.1017/s0030605326103536",
+      "status": "validado",
+      "title_previous": "A statement on conserving primates and the integrity of nature",
+      "title_crossref": "A statement on conserving primates and the integrity of nature",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ],
+      "indexed": "2026-10-12T03:46:10Z",
+      "title_match": true
+    },
+    {
+      "article_id": 21,
+      "doi": "10.71328/jht.v8i2.67",
+      "status": "validado",
+      "title_previous": "FATORES DE RISCO CARDIOVASCULARES EM PESCADORES EM PESCADORES PROFISSIONAIS EM CÁCERES – MATO GROSSO",
+      "title_crossref": "FATORES DE RISCO CARDIOVASCULARES EM PESCADORES EM PESCADORES PROFISSIONAIS EM CÁCERES – MATO GROSSO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          12
+        ]
+      ],
+      "indexed": "2026-09-12T13:07:52Z",
+      "title_match": true
+    },
+    {
+      "article_id": 22,
+      "doi": "10.1038/s43247-026-03975-1",
+      "status": "falha",
+      "title_previous": "Rapid increase of climate extremes reveals new areas of concern in Amazonia",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 23,
+      "doi": "10.1016/j.catena.2026.110531",
+      "status": "falha",
+      "title_previous": "Portable X-ray fluorescence spectrometry library for Brazilian soils: chemical characterization and prediction of soil particle size fractions across all biomes",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 24,
+      "doi": "10.54899/dcs.v23i94.6453",
+      "status": "falha",
+      "title_previous": "Visita domiciliar: impacto do acolhimento pelos profissionais da enfermagem aos usuários na atenção primária à saúde",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 25,
+      "doi": "10.54899/dcs.v23i94.6732",
+      "status": "falha",
+      "title_previous": "Enteroparasitoses em regiões de fronteira: desigualdades, desafios socioambientais e perspectivas de controle",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 26,
+      "doi": "10.4136/ambi-agua.3171",
+      "status": "validado",
+      "title_previous": "Environmental indicators and land-use change in the Amazon-Cerrado-Pantanal transition zone of Cáceres, Mato Grosso: a Pressure-State-Response assessment",
+      "title_crossref": "Environmental indicators and land-use change in the Amazon-Cerrado-Pantanal transition zone of Cáceres, Mato Grosso: a Pressure-State-Response assessment",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          3
+        ]
+      ],
+      "indexed": "2026-10-06T18:53:04Z",
+      "title_match": true
+    },
+    {
+      "article_id": 27,
+      "doi": "10.1038/s41598-026-61888-7",
+      "status": "validado",
+      "title_previous": "Region-specific forest structure pathways reveal climate effects on old-growth tropical forest biomass",
+      "title_crossref": "Region-specific forest structure pathways reveal climate effects on old-growth tropical forest biomass",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          1
+        ]
+      ],
+      "indexed": "2026-09-01T13:24:08Z",
+      "title_match": true
+    },
+    {
+      "article_id": 28,
+      "doi": "10.1111/gcb.71093",
+      "status": "validado",
+      "title_previous": "Jaguar Range‐Wide Connectivity: Prioritising Core Areas and Corridors Between and Within Protected Areas and Indigenous Lands",
+      "title_crossref": "Jaguar Range‐Wide Connectivity: Prioritising Core Areas and Corridors Between and Within Protected Areas and Indigenous Lands",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9
+        ]
+      ],
+      "indexed": "2026-12-21T16:03:28Z",
+      "title_match": true
+    },
+    {
+      "article_id": 29,
+      "doi": "10.54899/dcs.v23i94.6678",
+      "status": "validado",
+      "title_previous": "Estudo de caso: enquadramento de recursos hídricos no estado de Mato Grosso",
+      "title_crossref": "Estudo de caso: enquadramento de recursos hídricos no estado de Mato Grosso",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          8,
+          31
+        ]
+      ],
+      "indexed": "2026-08-31T19:14:06Z",
+      "title_match": true
+    },
+    {
+      "article_id": 30,
+      "doi": "10.12974/2311-8741.2026.14.05",
+      "status": "validado",
+      "title_previous": "Rising Thermal Extremes and Seasonal Particulate Exposure in Western Mato Grosso, Brazil (2000-2025): An Environmental Exposure Profile and the Case for Health Surveillance",
+      "title_crossref": "Rising Thermal Extremes and Seasonal Particulate Exposure in Western Mato Grosso, Brazil (2000-2025): An Environmental Exposure Profile and the Case for Health Surveillance",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          8,
+          26
+        ]
+      ],
+      "indexed": "2026-11-03T12:38:29Z",
+      "title_match": true
+    },
+    {
+      "article_id": 31,
+      "doi": "10.52641/cadcajv11i11.3904",
+      "status": "validado",
+      "title_previous": "Sítio de Nidificação de Phaetusa simplex, Rynchops niger e Charadrius collaris no Sistema de Baías de Chacororé e Sinhá Mariana, Pantanal de Mato Grosso, Reserva da Biosfera",
+      "title_crossref": "Sítio de Nidificação de Phaetusa simplex, Rynchops niger e Charadrius collaris no Sistema de Baías de Chacororé e Sinhá Mariana, Pantanal de Mato Grosso, Reserva da Biosfera",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          8,
+          25
+        ]
+      ],
+      "indexed": "2026-08-25T23:18:14Z",
+      "title_match": true
+    },
+    {
+      "article_id": 32,
+      "doi": "10.21527/2237-6453.2026.64.17444",
+      "status": "validado",
+      "title_previous": "Saberes tradicionais e planejamento estratégico: A transição agroecológica na agricultura familiar da comunidade Santa Edwiges em Chapada dos Guimarães-MT, Brasil",
+      "title_crossref": "Saberes tradicionais e planejamento estratégico: A transição agroecológica na agricultura familiar da comunidade Santa Edwiges em Chapada dos Guimarães-MT, Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          8,
+          19
+        ]
+      ],
+      "indexed": "2026-08-19T20:23:56Z",
+      "title_match": true
+    },
+    {
+      "article_id": 33,
+      "doi": "10.3390/atmos17080797",
+      "status": "falha",
+      "title_previous": "Air Pollution in the Context of Climate Challenges: Toward an Integrated Research and Policy Agenda in Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 34,
+      "doi": "10.1007/s44415-026-00122-8",
+      "status": "falha",
+      "title_previous": "Fire absence favours tree growth above the flame zone threatening South American Cerrado vegetation",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 35,
+      "doi": "10.5902/2179460x66003",
+      "status": "falha",
+      "title_previous": "Ecologia trófica de três espécies de peixes associadas à bancos de macrófitas aquáticas no sistema de baías Caiçara, Pantanal norte mato-grossense, Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 36,
+      "doi": "10.31413/nat.v14i3.20635",
+      "status": "falha",
+      "title_previous": "APTIDÃO AGROCLIMÁTICA DO TOMATEIRO ASSOCIADO À ESTIMATIVA DE CONSUMO POTENCIAL NOS MUNICÍPIOS MAIS POPULOSOS DE MATO GROSSO",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 37,
+      "doi": "10.54899/dcs.v23i93.6587",
+      "status": "falha",
+      "title_previous": "Compensação ambiental por desmatamento evitado na Amazônia: uma análise de eficiência e sustentabilidade à luz dos limites da regeneração florestal",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 38,
+      "doi": "10.1007/s10745-026-00767-1",
+      "status": "falha",
+      "title_previous": "The Human Dimension of Araucaria Forest: Resource Uses, Landscape Management, and Ethnozoology",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 39,
+      "doi": "10.1007/s10584-026-04268-4",
+      "status": "falha",
+      "title_previous": "Effects of climate change: an overview of perceptions, vulnerabilities and adaptations in the northern Pantanal wetland integrated with long-term climate data",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 40,
+      "doi": "10.1071/pc26037",
+      "status": "falha",
+      "title_previous": "Altered fire regimes and biodiversity in New Caledonia",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 41,
+      "doi": "10.23900/2359-1552v15n7-49-2026",
+      "status": "falha",
+      "title_previous": "DAS AUSÊNCIAS ÀS EMERGÊNCIAS: CONTRIBUIÇÕES DA SOCIOLOGIA CONTEMPORÂNEA PARA A EDUCAÇÃO AMBIENTAL CRÍTICA COM CATADORES DE MATERIAIS RECICLÁVEIS",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 42,
+      "doi": "10.18542/geo.v14i28.19438",
+      "status": "falha",
+      "title_previous": "CUSTOS E BENEFÍCIOS DE EMISSÕES EVITADAS DE CARBONO NOS MUNICÍPIOS PRIORITÁRIOS PARA REDUÇÃO DE DESMATAMENTO NA AMAZÔNIA",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 43,
+      "doi": "10.47820/recima21.v7i7.7423",
+      "status": "falha",
+      "title_previous": "CONHECIMENTO AMBIENTAL DOS ALUNOS DO ENSINO FUNDAMENTAL DA ESCOLA MUNICIPAL EMEB PROGRESSO DO MUNICÍPIO DE CANARANA-MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 44,
+      "doi": "10.1016/j.biocon.2026.111989",
+      "status": "falha",
+      "title_previous": "Anti-environmental political agendas, firearm deregulation and illegal hunting in Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 45,
+      "doi": "10.54899/dcs.v23i92.6183",
+      "status": "falha",
+      "title_previous": "Decolonialidade e biodiversidade: a emancipação dos saberes locais em Moçambique e Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 46,
+      "doi": "10.26848/rbgf.v19.03.p1322-1339",
+      "status": "falha",
+      "title_previous": "Conflitos de uso da terra e passivo ambiental na Bacia Hidrográfica do Córrego da Piraputanga em Cáceres-Mato Grosso, Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 47,
+      "doi": "10.30681/faed.v42i1.15125",
+      "status": "falha",
+      "title_previous": "Epistemologias do sul: interfaces entre autogestão, transconhecimento e transustentabilidade",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 48,
+      "doi": "10.1093/jmammal/gyag059",
+      "status": "validado",
+      "title_previous": "Exploring patterns of taxonomic, functional, and phylogenetic β-diversity variation of neotropical small mammals in a highly fragmented landscape",
+      "title_crossref": "Exploring patterns of taxonomic, functional, and phylogenetic β-diversity variation of neotropical small mammals in a highly fragmented landscape",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          7,
+          10
+        ]
+      ],
+      "indexed": "2026-07-29T08:09:33Z",
+      "title_match": true
+    },
+    {
+      "article_id": 49,
+      "doi": "10.1111/geb.70285",
+      "status": "validado",
+      "title_previous": "Climate Predicts Tree Dispersal Strategies Across Brazil's Ecosystems",
+      "title_crossref": "Climate Predicts Tree Dispersal Strategies Across Brazil's Ecosystems",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          7
+        ]
+      ],
+      "indexed": "2026-12-09T19:13:47Z",
+      "title_match": true
+    },
+    {
+      "article_id": 50,
+      "doi": "10.25074/rantros.v13i25.3057",
+      "status": "validado",
+      "title_previous": "Movimento socioambiental indígena: resistência e proatividade política Apyãwa",
+      "title_crossref": "Movimento socioambiental indígena: resistência e proatividade política Apyãwa",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          6,
+          30
+        ]
+      ],
+      "indexed": "2026-09-28T15:02:15Z",
+      "title_match": true
+    },
+    {
+      "article_id": 51,
+      "doi": "10.51891/rease.v12i6.28324",
+      "status": "falha",
+      "title_previous": "PRÁTICAS EXTENSIONISTAS SOBRE PARASITAS EM ESCOLAS DO MUNICÍPIO DE CÁCERES-MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 52,
+      "doi": "10.5281/zenodo.20875568",
+      "status": "falha",
+      "title_previous": "Rios e baías como laboratório vivo para a educação científica em rede de escolas pantaneiras",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 53,
+      "doi": "10.52641/cadcajv11i8.3400",
+      "status": "falha",
+      "title_previous": "Educar para o bem viver: caminhos para sensibilizar e promover e a sustentabilidade ambiental na escola",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 54,
+      "doi": "10.52641/cadcajv11i8.3401",
+      "status": "falha",
+      "title_previous": "Entre o bem viver e a sustentabilidade: educação ambiental como instrumento de sensibilização e conservação dos recursos naturais",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 55,
+      "doi": "10.54901/educa.v9-343",
+      "status": "falha",
+      "title_previous": "Produção científica e estrutura intelectual da educação profissional e tecnológica no Brasil à luz da bibliometria entre os anos de 2015 a 2024",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 56,
+      "doi": "10.1163/22941932-bja10221",
+      "status": "validado",
+      "title_previous": "Conservative wood anatomy in a monodominant tree species from Southern Amazonia",
+      "title_crossref": "Conservative wood anatomy in a monodominant tree species from Southern Amazonia",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          6,
+          19
+        ]
+      ],
+      "indexed": "2026-10-21T03:43:31Z",
+      "title_match": true
+    },
+    {
+      "article_id": 57,
+      "doi": "10.71328/jht.v8i2.65",
+      "status": "validado",
+      "title_previous": "RASTREAMENTO DE DOENÇA RENAL CRÔNICA EM PESCADORES PROFISSIONAIS E A IMPORTÂNCIA DO ENFERMEIRO NA COMUNIDADE",
+      "title_crossref": "RASTREAMENTO DE DOENÇA RENAL CRÔNICA EM PESCADORES PROFISSIONAIS E A IMPORTÂNCIA DO ENFERMEIRO NA COMUNIDADE",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          9,
+          10
+        ]
+      ],
+      "indexed": "2026-09-11T20:09:49Z",
+      "title_match": true
+    },
+    {
+      "article_id": 58,
+      "doi": "10.34019/1809-8363.2026.v29.43592",
+      "status": "falha",
+      "title_previous": "Ações de saúde mental realizadas por profissionais da Estratégia de Saúde da Família no interior de Mato Grosso",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 59,
+      "doi": "10.70773/revistatopicos/780865010",
+      "status": "validado",
+      "title_previous": "A PRODUÇÃO CIENTÍFICA SOBRE RESÍDUOS, RECICLAGEM E CATADORES: UMA ANÁLISE BIBLIOMÉTRICA (2000-2024)",
+      "title_crossref": "A PRODUÇÃO CIENTÍFICA SOBRE RESÍDUOS, RECICLAGEM E CATADORES: UMA ANÁLISE BIBLIOMÉTRICA (2000-2024)",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          6,
+          8
+        ]
+      ],
+      "indexed": "2026-06-08T08:59:18Z",
+      "title_match": true
+    },
+    {
+      "article_id": 60,
+      "doi": "10.1093/aob/mcag149",
+      "status": "falha",
+      "title_previous": "Contrasting responses of pollen and fruit to whole-tree heating in two tropical savannah species",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 61,
+      "doi": "10.46551/rc24482692202613",
+      "status": "falha",
+      "title_previous": "Resiliência socioecológica a partir de indicadores ambientais do município de Cáceres, Mato Grosso",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 62,
+      "doi": "10.1371/journal.pntd.0014298",
+      "status": "falha",
+      "title_previous": "Climate change and Plasmodium vivax Malaria Risk in Brazil: Developing adaptive tool for Brazilian Municipalities",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 63,
+      "doi": "10.1038/s43247-026-03633-6",
+      "status": "falha",
+      "title_previous": "Human ignitions dominate the fire regimes of the Brazilian Cerrado",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 64,
+      "doi": "10.54899/dcs.v23i90.5365",
+      "status": "falha",
+      "title_previous": "Trabalho associado e autogestão: o protagonismo dos catadores de materiais recicláveis em Cáceres-MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 65,
+      "doi": "10.1016/j.pecon.2026.04.005",
+      "status": "validado",
+      "title_previous": "Mammal defaunation negatively affects the regeneration of the critically endangered Araucaria angustifolia",
+      "title_crossref": "Mammal defaunation negatively affects the regeneration of the critically endangered Araucaria angustifolia",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          7
+        ]
+      ],
+      "indexed": "2026-07-11T20:14:52Z",
+      "title_match": true
+    },
+    {
+      "article_id": 66,
+      "doi": "10.1007/s13157-026-02071-6",
+      "status": "falha",
+      "title_previous": "Short-Term Effects of Wildfire on Bird Assemblages in a Core Area of the Pantanal Biosphere Reserve",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 67,
+      "doi": "10.1016/j.ram.2026.100724",
+      "status": "falha",
+      "title_previous": "Antibacterial activity and effect on the outer membrane permeability of Apis mellifera honey from Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 68,
+      "doi": "10.1016/j.biocon.2026.111900",
+      "status": "validado",
+      "title_previous": "Disturbance and incomplete recovery in the Cerrado-Amazon transition: Implications for conservation of a critical tropical ecotone",
+      "title_crossref": "Disturbance and incomplete recovery in the Cerrado-Amazon transition: Implications for conservation of a critical tropical ecotone",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          7
+        ]
+      ],
+      "indexed": "2026-09-03T14:14:51Z",
+      "title_match": true
+    },
+    {
+      "article_id": 69,
+      "doi": "10.52641/cadcajv11i6.2744",
+      "status": "falha",
+      "title_previous": "Quantitative temporal analysis of the multiple uses of Hymenaea courbaril L. and Hymenaea stigonocarpa Mart. ex Hayne",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 70,
+      "doi": "10.56238/revgeov17n5-064",
+      "status": "validado",
+      "title_previous": "ASSOCIAÇÃO DOS PESCADORES PROFISSIONAIS DE CÁCERES, MATO GROSSO, BRASIL: COMO MANTER VIVA A TRADIÇÃO DA PESCA ARTESANAL?",
+      "title_crossref": "ASSOCIAÇÃO DOS PESCADORES PROFISSIONAIS DE CÁCERES, MATO GROSSO, BRASIL: COMO MANTER VIVA A TRADIÇÃO DA PESCA ARTESANAL?",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          5,
+          14
+        ]
+      ],
+      "indexed": "2026-05-15T18:13:51Z",
+      "title_match": true
+    },
+    {
+      "article_id": 71,
+      "doi": "10.18623/rvd.v23.6473",
+      "status": "validado",
+      "title_previous": "GESTÃO DE RESÍDUOS SÓLIDOS URBANOS: A RELAÇÃO DA POLÍTICA NACIONAL COM OS MODELOS DE GERENCIAMENTO",
+      "title_crossref": "GESTÃO DE RESÍDUOS SÓLIDOS URBANOS: A RELAÇÃO DA POLÍTICA NACIONAL COM OS MODELOS DE GERENCIAMENTO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          5,
+          11
+        ]
+      ],
+      "indexed": "2026-05-12T00:14:26Z",
+      "title_match": true
+    },
+    {
+      "article_id": 72,
+      "doi": "10.1007/s10764-026-00560-3",
+      "status": "validado",
+      "title_previous": "Mitochondrial Diversity and Historical Demography of Ateles marginatus in Urban Forest Fragments in the Southern Amazon Deforestation Arc",
+      "title_crossref": "Mitochondrial Diversity and Historical Demography of Ateles marginatus in Urban Forest Fragments in the Southern Amazon Deforestation Arc",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          5,
+          8
+        ]
+      ],
+      "indexed": "2026-07-01T12:45:49Z",
+      "title_match": true
+    },
+    {
+      "article_id": 73,
+      "doi": "10.53660/prw-5184-2878",
+      "status": "falha",
+      "title_previous": "Caracterização de um corredor biocultural na Reserva da Biosfera do Pantanal: da Chapada dos Guimarães a Serra das Araras",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 74,
+      "doi": "10.12957/ric.2026.96205",
+      "status": "falha",
+      "title_previous": "QUANTIFICAÇÃO DOS SERVIÇOS ECOSSISTÊMICOS DA ESTAÇÃO ECOLÓGICA DE TAIAMÃ: SUBSÍDIOS À CONSERVAÇÃO NO PANTANAL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 75,
+      "doi": "10.18623/rvd.v23.6044",
+      "status": "validado",
+      "title_previous": "GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS E OS OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL NO BRASIL: UMA ANÁLISE BIBLIOMÉTRICA",
+      "title_crossref": "GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS E OS OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL NO BRASIL:  UMA ANÁLISE BIBLIOMÉTRICA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          5,
+          4
+        ]
+      ],
+      "indexed": "2026-05-06T15:16:22Z",
+      "title_match": true
+    },
+    {
+      "article_id": 76,
+      "doi": "10.22271/micro.2026.v7.i5a.338",
+      "status": "validado",
+      "title_previous": "Epidemiological and geographical overview of Mpox (Orthopoxvirus) cases in the first year of its emergence in the state of Mato Grosso, Brazil",
+      "title_crossref": "Epidemiological and geographical overview of Mpox (Orthopoxvirus) cases in the first year of its emergence in the state of Mato Grosso, Brazil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          5,
+          1
+        ]
+      ],
+      "indexed": "2026-05-23T12:09:37Z",
+      "title_match": true
+    },
+    {
+      "article_id": 77,
+      "doi": "10.1007/s10531-026-03357-1",
+      "status": "falha",
+      "title_previous": "Diel activity guild drives different mammal responses to fragmentation and degradation in the Amazon deforestation arc",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 78,
+      "doi": "10.1111/1365-2745.70318",
+      "status": "falha",
+      "title_previous": "Wide variation in hydraulic safety margins across and within southern Amazon forests",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 79,
+      "doi": "10.5281/zenodo.21420782",
+      "status": "falha",
+      "title_previous": "Transição do cuidado nas perspectivas teóricas de Afaf Meleis, Mary Naylor, Eric Coleman e Eric Cassell",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 80,
+      "doi": "10.1093/aob/mcag115",
+      "status": "falha",
+      "title_previous": "Bark protection and light-adapted photosynthesis influence woody productivity of Cerrado trees in changing fire regimes",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 81,
+      "doi": "10.25184/anfamed2026v13n1a10",
+      "status": "falha",
+      "title_previous": "Factors associated with anxiety and depression in university professors during the COVID-19 Pandemic",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 82,
+      "doi": "10.70773/revistatopicos/776350875",
+      "status": "falha",
+      "title_previous": "INTERDEPENDÊNCIA SOCIOTERRITORIAL ENTRE QUILOMBO E ESCOLA DO CAMPO: POLÍTICAS PÚBLICAS DE ALIMENTAÇÃO ESCOLAR EM POCONÉ/MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 83,
+      "doi": "10.1016/j.pyro.2026.100009",
+      "status": "validado",
+      "title_previous": "The discontinuity of natural fires alters the assembly of medium-to large-bodied mammals of the Cerrado savannah",
+      "title_crossref": "The discontinuity of natural fires alters the assembly of medium-to large-bodied mammals of the Cerrado savannah",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          6
+        ]
+      ],
+      "indexed": "2026-06-11T16:03:42Z",
+      "title_match": true
+    },
+    {
+      "article_id": 84,
+      "doi": "10.1007/s10980-026-02343-w",
+      "status": "validado",
+      "title_previous": "Three decades of habitat fragmentation dynamics and landscape transformation in the Cerrado–Amazon transition",
+      "title_crossref": "Three decades of habitat fragmentation dynamics and landscape transformation in the Cerrado–Amazon transition",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          4,
+          6
+        ]
+      ],
+      "indexed": "2026-12-24T14:56:53Z",
+      "title_match": true
+    },
+    {
+      "article_id": 85,
+      "doi": "10.1111/1365-2745.70305",
+      "status": "validado",
+      "title_previous": "Unravelling the drivers of island species richness in tropical savannas",
+      "title_crossref": "Unravelling the drivers of island species richness in tropical savannas",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          4
+        ]
+      ],
+      "indexed": "2026-10-22T01:51:34Z",
+      "title_match": true
+    },
+    {
+      "article_id": 86,
+      "doi": "10.1016/j.pecon.2026.02.014",
+      "status": "falha",
+      "title_previous": "Roadway seizures reveal widespread illegal wild meat use and faunal downsizing in Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 87,
+      "doi": "10.1002/ecs2.70619",
+      "status": "validado",
+      "title_previous": "Vertebrate community composition and activity at giant otter latrines in the northern Pantanal",
+      "title_crossref": "Vertebrate community composition and activity at giant otter latrines in the northern Pantanal",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          4
+        ]
+      ],
+      "indexed": "2026-04-28T00:32:52Z",
+      "title_match": true
+    },
+    {
+      "article_id": 88,
+      "doi": "10.1111/gcb.70859",
+      "status": "falha",
+      "title_previous": "Hyperdominant Trees Reveal Savanna Vulnerability Under Climate Change",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 89,
+      "doi": "10.20435/tellus.v26i55.1070",
+      "status": "falha",
+      "title_previous": "“Vamos pacificar, vamos integrar os índios e disponibilizar o território para colonização. Essa era a lógica do governo até a Constituição de 1988”: Entrevista com o antropólogo Aloir Pacini",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 90,
+      "doi": "10.20873/jbb.uft.cemaf.v14n1.20782",
+      "status": "validado",
+      "title_previous": "Biocosméticos: soluções e desafios na transição para práticas sustentáveis",
+      "title_crossref": "Biocosméticos: soluções e desafios na transição para práticas sustentáveis",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          30
+        ]
+      ],
+      "indexed": "2026-06-05T22:05:53Z",
+      "title_match": true
+    },
+    {
+      "article_id": 91,
+      "doi": "10.55905/rdelosv19.n78-110",
+      "status": "validado",
+      "title_previous": "Ocorrência de enteroparasitas em crianças de 0 a 6 anos em creches e pré-escolas brasileiras",
+      "title_crossref": "Ocorrência de enteroparasitas em crianças de 0 a 6 anos em creches e pré-escolas brasileiras",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          30
+        ]
+      ],
+      "indexed": "2026-04-02T13:49:44Z",
+      "title_match": true
+    },
+    {
+      "article_id": 92,
+      "doi": "10.1016/j.biocon.2026.111817",
+      "status": "falha",
+      "title_previous": "Bird defaunation threatens key ecosystem services in the Atlantic Forest",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 93,
+      "doi": "10.70773/revistatopicos/774242445",
+      "status": "validado",
+      "title_previous": "A IMPORTÂNCIA DAS BAÍAS DE CHACORORÉ E SINHÁ MARIANA PARA A DIVERSIDADE DE AVES DO PANTANAL: UMA REVISÃO BIBLIOGRÁFICA",
+      "title_crossref": "A IMPORTÂNCIA DAS BAÍAS DE CHACORORÉ E SINHÁ MARIANA PARA A DIVERSIDADE DE AVES DO PANTANAL: UMA REVISÃO BIBLIOGRÁFICA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          23
+        ]
+      ],
+      "indexed": "2026-03-23T06:15:10Z",
+      "title_match": true
+    },
+    {
+      "article_id": 94,
+      "doi": "10.1016/j.ecoser.2026.101837",
+      "status": "validado",
+      "title_previous": "Farm-scale ecosystem accounting in Brazil’s Amazonia",
+      "title_crossref": "Farm-scale ecosystem accounting in Brazil’s Amazonia",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          6
+        ]
+      ],
+      "indexed": "2026-12-19T22:37:56Z",
+      "title_match": true
+    },
+    {
+      "article_id": 95,
+      "doi": "10.1093/aob/mcag063",
+      "status": "validado",
+      "title_previous": "Physical rather than chemical soil properties influence tree community structure and functional composition in forests and savannas",
+      "title_crossref": "Physical rather than chemical soil properties influence tree community structure and functional composition in forests and savannas",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          31
+        ]
+      ],
+      "indexed": "2026-12-12T13:01:04Z",
+      "title_match": true
+    },
+    {
+      "article_id": 96,
+      "doi": "10.1093/aob/mcag058",
+      "status": "validado",
+      "title_previous": "The phylogenetic diversity of plant communities in response to anthropogenic disturbances in a Neotropical savanna",
+      "title_crossref": "The phylogenetic diversity of plant communities in response to anthropogenic disturbances in a Neotropical savanna",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ],
+      "indexed": "2026-12-12T13:01:38Z",
+      "title_match": true
+    },
+    {
+      "article_id": 97,
+      "doi": "10.51891/rease.v12i3.24767",
+      "status": "falha",
+      "title_previous": "AVALIAÇÃO DE AÇÕES EDUCATIVAS SOBRE AEDES AEGYPTI E ARBOVIROSES NO FESTIVAL INTERNACIONAL DE PESCA (FIPE) NO MUNICÍPIO DE CÁCERES-MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 98,
+      "doi": "10.18623/rvd.v23.5357",
+      "status": "validado",
+      "title_previous": "POR UMA EDUCAÇÃO AMBIENTAL DIALÓGICA E CRÍTICA: PROPOSIÇÃO DE PRINCÍPIOS PARA O TRABALHO COM CATADORES DE MATERIAIS RECICLÁVEIS",
+      "title_crossref": "POR UMA EDUCAÇÃO AMBIENTAL DIALÓGICA E CRÍTICA: PROPOSIÇÃO DE PRINCÍPIOS PARA O TRABALHO COM CATADORES DE MATERIAIS RECICLÁVEIS",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ],
+      "indexed": "2026-05-18T09:19:11Z",
+      "title_match": true
+    },
+    {
+      "article_id": 99,
+      "doi": "10.5194/isprs-annals-x-3-w4-2025-173-2026",
+      "status": "validado",
+      "title_previous": "Spatiotemporal Analysis of Wetland Conversion and Water Body Decline in the Brazilian Pantanal",
+      "title_crossref": "Spatiotemporal Analysis of Wetland Conversion and Water Body Decline in the Brazilian Pantanal",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ],
+      "indexed": "2026-03-13T20:21:19Z",
+      "title_match": true
+    },
+    {
+      "article_id": 100,
+      "doi": "10.56238/revgeov17n3-098",
+      "status": "validado",
+      "title_previous": "DINÂMICA SOCIOTERRITORIAL E FORMAÇÃO DE JUARA NA AMAZÔNIA MATO-GROSSENSE: COLONIZAÇÃO, EXPANSÃO DA FRONTEIRA AGRÍCOLA E PROBLEMAS AMBIENTAIS",
+      "title_crossref": "DINÂMICA SOCIOTERRITORIAL E FORMAÇÃO DE JUARA NA AMAZÔNIA MATO-GROSSENSE: COLONIZAÇÃO, EXPANSÃO DA FRONTEIRA AGRÍCOLA E PROBLEMAS AMBIENTAIS",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ],
+      "indexed": "2026-03-13T18:11:05Z",
+      "title_match": true
+    },
+    {
+      "article_id": 101,
+      "doi": "10.18848/2325-1115/cgp/a254",
+      "status": "validado",
+      "title_previous": "State Capacities and Payment for Environmental Services in Brazilian Municipalities",
+      "title_crossref": "State Capacities and Payment for Environmental Services in Brazilian Municipalities",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3,
+          6
+        ]
+      ],
+      "indexed": "2026-12-14T15:06:40Z",
+      "title_match": true
+    },
+    {
+      "article_id": 102,
+      "doi": "10.1029/2025gb008801",
+      "status": "falha",
+      "title_previous": "Net CO 2 Emissions From Dry Inland Waters Persist in the Presence of Vegetation",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 103,
+      "doi": "10.1111/btp.70180",
+      "status": "validado",
+      "title_previous": "Patch and Landscape Predictors of Mammal Diversity and Their Trait‐Relationships in the Largest Atlantic Forest Island in Brazil",
+      "title_crossref": "Patch and Landscape Predictors of Mammal Diversity and Their Trait‐Relationships in the Largest Atlantic Forest Island in Brazil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3
+        ]
+      ],
+      "indexed": "2026-08-04T22:44:50Z",
+      "title_match": true
+    },
+    {
+      "article_id": 104,
+      "doi": "10.1038/s41467-026-69892-1",
+      "status": "falha",
+      "title_previous": "Family imprint reveals basin-wide patterns of Amazon forest embolism resistance",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 105,
+      "doi": "10.52641/cadcajv11i2.1929",
+      "status": "validado",
+      "title_previous": "O processo de ocupação e urbanização de Sinop/MT: da fronteira agrícola à consolidação como polo urbano regional na Amazônia Legal",
+      "title_crossref": "O processo de ocupação e urbanização de Sinop/MT: da fronteira agrícola à consolidação como polo urbano regional na Amazônia Legal",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          2,
+          13
+        ]
+      ],
+      "indexed": "2026-02-19T00:11:05Z",
+      "title_match": true
+    },
+    {
+      "article_id": 106,
+      "doi": "10.14808/sci.plena.2026.019906",
+      "status": "falha",
+      "title_previous": "Cartografando o silêncio do solo: a dinâmica do carbono orgânico no solo de 1987 a 2023 em Mato Grosso",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 107,
+      "doi": "10.1097/ee9.0000000000000465",
+      "status": "falha",
+      "title_previous": "Wildfire brigade members and wildland firefighters on the frontline of climate change: An essential, strategic, and vulnerable role workforce in the era of intensifying wildfires",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 108,
+      "doi": "10.56238/revgeov17n2-001",
+      "status": "validado",
+      "title_previous": "EDUCAÇÃO AMBIENTAL: PRINCÍPIOS E ABORDAGENS PARA UMA CONSCIÊNCIA CRÍTICA",
+      "title_crossref": "EDUCAÇÃO AMBIENTAL: PRINCÍPIOS E ABORDAGENS PARA UMA CONSCIÊNCIA CRÍTICA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          2,
+          5
+        ]
+      ],
+      "indexed": "2026-02-23T15:08:10Z",
+      "title_match": true
+    },
+    {
+      "article_id": 109,
+      "doi": "10.1111/gcb.70727",
+      "status": "falha",
+      "title_previous": "Detected Shifts Towards Drought‐Adaptive Strategies in the Amazon Forest Over the Last Four Decades",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 110,
+      "doi": "10.1007/s10764-025-00537-8",
+      "status": "falha",
+      "title_previous": "Diet of White-Cheeked Spider Monkeys (Ateles marginatus) in Continuous Forests at the Cristalino Private Reserve (Mato Grosso – Brazil)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 111,
+      "doi": "10.1016/j.jclepro.2026.147711",
+      "status": "falha",
+      "title_previous": "A combined in situ–ex situ assessment of fish feed fate and associated carbon emissions",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 112,
+      "doi": "10.1016/j.gecco.2026.e04084",
+      "status": "validado",
+      "title_previous": "The loss of prey base may drive the jaguar (Panthera onca) toward extinction in the Atlantic Forest of South America",
+      "title_crossref": "The loss of prey base may drive the jaguar (Panthera onca) toward extinction in the Atlantic Forest of South America",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          4
+        ]
+      ],
+      "indexed": "2026-10-23T07:14:06Z",
+      "title_match": true
+    },
+    {
+      "article_id": 113,
+      "doi": "10.52641/cadcajv11i1.1856",
+      "status": "validado",
+      "title_previous": "From the banks of the Cuiabá river to the Skies of the Pantanal: oral tradition and knowledge of birds",
+      "title_crossref": "From the banks of the Cuiabá river to the Skies of the Pantanal: oral tradition and knowledge of birds",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1,
+          30
+        ]
+      ],
+      "indexed": "2026-01-31T13:44:14Z",
+      "title_match": true
+    },
+    {
+      "article_id": 114,
+      "doi": "10.25248/reas.e22248.2026",
+      "status": "validado",
+      "title_previous": "Desafios e potencialidades na implementação da quimioprofilaxia de contatos de hanseníase: Projeto Pep-Hans Brasil",
+      "title_crossref": "Desafios e potencialidades na implementação da quimioprofilaxia de contatos de hanseníase: Projeto Pep-Hans Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1,
+          30
+        ]
+      ],
+      "indexed": "2026-01-31T18:02:10Z",
+      "title_match": true
+    },
+    {
+      "article_id": 115,
+      "doi": "10.1038/s41559-025-02955-6",
+      "status": "falha",
+      "title_previous": "The global extent of the grassland biome and implications for the terrestrial carbon sink",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 116,
+      "doi": "10.1111/aab.70098",
+      "status": "validado",
+      "title_previous": "The value of regeneration for insect fauna associated with leaf litter in the Brazilian savanna: A comparative study of biomass and trophic structure",
+      "title_crossref": "The value of regeneration for insect fauna associated with leaf litter in the Brazilian savanna: A comparative study of biomass and trophic structure",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1,
+          25
+        ]
+      ],
+      "indexed": "2026-09-29T20:22:54Z",
+      "title_match": true
+    },
+    {
+      "article_id": 117,
+      "doi": "10.1038/s41559-025-02956-5",
+      "status": "validado",
+      "title_previous": "Tree diversity is changing across tropical Andean and Amazonian forests in response to global change",
+      "title_crossref": "Tree diversity is changing across tropical Andean and Amazonian forests in response to global change",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1,
+          23
+        ]
+      ],
+      "indexed": "2026-12-24T10:33:40Z",
+      "title_match": true
+    },
+    {
+      "article_id": 118,
+      "doi": "10.3390/covid6010018",
+      "status": "falha",
+      "title_previous": "Health Conditions of Immigrant, Refugee, and Asylum-Seeking Men During the COVID-19 Pandemic",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 119,
+      "doi": "10.1088/1748-9326/ae3786",
+      "status": "falha",
+      "title_previous": "Are there lightning fires in the Brazilian Amazon?",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 120,
+      "doi": "10.1016/j.rse.2025.115213",
+      "status": "validado",
+      "title_previous": "Determinants of L-band backscatter in dry tropical ecosystems: Implications for biomass mapping",
+      "title_crossref": "Determinants of L-band backscatter in dry tropical ecosystems: Implications for biomass mapping",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          3
+        ]
+      ],
+      "indexed": "2026-12-09T00:41:22Z",
+      "title_match": true
+    },
+    {
+      "article_id": 121,
+      "doi": "10.24857/rgsa.v20n1-016",
+      "status": "falha",
+      "title_previous": "The Unsung Value of a Ramsar Site. Emergy-Based Quantification of Ecosystem Services Provided by the Taiamã Ecological Station in the Brazilian Pantanal",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 122,
+      "doi": "10.1016/j.jenvman.2025.128285",
+      "status": "validado",
+      "title_previous": "Protected areas influence fire regimes globally",
+      "title_crossref": "Protected areas influence fire regimes globally",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1
+        ]
+      ],
+      "indexed": "2026-12-29T18:55:02Z",
+      "title_match": true
+    },
+    {
+      "article_id": 123,
+      "doi": "10.1111/1365-2664.70274",
+      "status": "falha",
+      "title_previous": "Crop‐raiding by a forest ungulate in Earth's largest tropical agricultural frontier potentially costs local farmers ~ US $700 m and disproportionately penalizes smallholders",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 124,
+      "doi": "10.1590/s1984-29612026002",
+      "status": "falha",
+      "title_previous": "Cross-species transmission of gastrointestinal parasites between wild and domestic canids",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 125,
+      "doi": "10.1590/1519-6984.301068",
+      "status": "validado",
+      "title_previous": "Evaluating trap nest attractiveness: seasonal and spatial patterns of stingless bee (Apidae: Meliponini) foraging in artificial nests in Brazilian savanna",
+      "title_crossref": "Evaluating trap nest attractiveness: seasonal and spatial patterns of stingless bee (Apidae: Meliponini) foraging in artificial nests in Brazilian savanna",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026
+        ]
+      ],
+      "indexed": "2026-03-16T12:10:06Z",
+      "title_match": true
+    },
+    {
+      "article_id": 126,
+      "doi": "10.5935/1679-4427.v18n33.0013",
+      "status": "validado",
+      "title_previous": "Risco de adoecimento por estresse térmico em agricultores do cerrado mato-grossense",
+      "title_crossref": "Risco de adoecimento por estresse térmico em agricultores do cerrado mato-grossense",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026
+        ]
+      ],
+      "indexed": "2026-05-20T14:09:30Z",
+      "title_match": true
+    },
+    {
+      "article_id": 127,
+      "doi": "10.1590/2358-28982026e210885p",
+      "status": "falha",
+      "title_previous": "Trajetória do desenvolvimento econômico no Cerrado: implicações para o meio ambiente e a saúde",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 128,
+      "doi": "10.1590/2358-28982026e210705i",
+      "status": "falha",
+      "title_previous": "Cardiorespiratory hospitalization costs due to air pollution from biomass burning and wildfires in the Legal Amazon and Northern Cerrado regions (2010-2021)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 129,
+      "doi": "10.1590/s1984-4689.v43.e25020",
+      "status": "falha",
+      "title_previous": "Circadian rhythm overlap between felids (Carnivora: Felidae) and their prey in a Subtropical Atlantic Forest protected area",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 130,
+      "doi": "10.1590/2317-6369/12024pt2026v51e12",
+      "status": "falha",
+      "title_previous": "Avaliação da exposição de base a poluentes atmosféricos associados à fumaça em bombeiros e brigadistas durante o treinamento no bioma Pantanal",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 131,
+      "doi": "10.1590/1519-6984.307662",
+      "status": "validado",
+      "title_previous": "First record of polymelia in Dermatonotus muelleri (Anura: Microhylidae) in the Brazilian Midwest",
+      "title_crossref": "First record of polymelia in Dermatonotus muelleri (Anura: Microhylidae) in the Brazilian Midwest",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026
+        ]
+      ],
+      "indexed": "2026-08-17T11:25:51Z",
+      "title_match": true
+    },
+    {
+      "article_id": 132,
+      "doi": "10.1590/1980-220x-reeusp-2026-0074es",
+      "status": "falha",
+      "title_previous": "Satisfacción con la experiencia académica de los estudiantes de enfermería admitidos mediante acciones afirmativas",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 133,
+      "doi": "10.31413/nat.v13i4.19661",
+      "status": "validado",
+      "title_previous": "CONTRASTES DO DESCONFORTO TÉRMICO EM MATO GROSSO: UMA ANÁLISE COMPARATIVA DAS REGIÕES DE TANGARÁ DA SERRA E DE ALTA FLORESTA",
+      "title_crossref": "CONTRASTES DO DESCONFORTO TÉRMICO EM MATO GROSSO: UMA ANÁLISE COMPARATIVA DAS REGIÕES DE TANGARÁ DA SERRA E DE ALTA FLORESTA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          29
+        ]
+      ],
+      "indexed": "2025-12-29T18:46:58Z",
+      "title_match": true
+    },
+    {
+      "article_id": 134,
+      "doi": "10.1038/s41598-025-30512-5",
+      "status": "validado",
+      "title_previous": "Range-wide assessment of habitat suitability for jaguars using multiscale species distribution modelling",
+      "title_crossref": "Range-wide assessment of habitat suitability for jaguars using multiscale species distribution modelling",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ],
+      "indexed": "2026-12-18T23:46:11Z",
+      "title_match": true
+    },
+    {
+      "article_id": 135,
+      "doi": "10.18817/26755122.29.4.2025.4373",
+      "status": "validado",
+      "title_previous": "Características morfométricas no médio curso do rio Itapecuru sobre o município de Caxias - MA",
+      "title_crossref": "Características morfométricas no médio curso do rio Itapecuru sobre o município de Caxias - MA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ],
+      "indexed": "2025-12-24T15:19:41Z",
+      "title_match": true
+    },
+    {
+      "article_id": 136,
+      "doi": "10.7867/2317-5443.2024v12n3p127-148",
+      "status": "validado",
+      "title_previous": "Crescimento urbano e impactos ambientais na Amazônia Legal brasileira: o caso de Sinop/MT",
+      "title_crossref": "Crescimento urbano e impactos ambientais na Amazônia Legal brasileira: o caso de Sinop/MT",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          19
+        ]
+      ],
+      "indexed": "2025-12-22T21:42:37Z",
+      "title_match": true
+    },
+    {
+      "article_id": 137,
+      "doi": "10.3390/epidemiologia6040093",
+      "status": "validado",
+      "title_previous": "Physical and Mental Health of Nurses During COVID-19: A Pilot Study on the Role of Work Engagement and Musculoskeletal Symptoms",
+      "title_crossref": "Physical and Mental Health of Nurses During COVID-19: A Pilot Study on the Role of Work Engagement and Musculoskeletal Symptoms",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          18
+        ]
+      ],
+      "indexed": "2026-12-14T08:38:58Z",
+      "title_match": true
+    },
+    {
+      "article_id": 138,
+      "doi": "10.36704/cipraxis.v21i36.9482",
+      "status": "falha",
+      "title_previous": "TUBERCULOSE E CONSUMO DE ÁLCOOL: prevalência e perfil dos casos durante a pandemia COVID-19",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 139,
+      "doi": "10.5281/zenodo.17902860",
+      "status": "falha",
+      "title_previous": "O USO DE APLICAÇÕES DE IA NA PROPOSIÇÃO DE ROTEIROS TURÍSTICOS VOLTADOS A EDUCAÇÃO AMBIENTAL EM CÁCERES, MATO GROSSO, BRASIL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 140,
+      "doi": "10.1007/s40725-025-00257-5",
+      "status": "validado",
+      "title_previous": "Carbon Emissions from Forest Disturbances Under Global Change",
+      "title_crossref": "Carbon Emissions from Forest Disturbances Under Global Change",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "indexed": "2026-12-04T01:49:44Z",
+      "title_match": true
+    },
+    {
+      "article_id": 141,
+      "doi": "10.1016/j.foreco.2025.123387",
+      "status": "validado",
+      "title_previous": "Active and passive forest management: Effects on ecosystem services across protected and unprotected areas in a Southern European regional context",
+      "title_crossref": "Active and passive forest management: Effects on ecosystem services across protected and unprotected areas in a Southern European regional context",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          2
+        ]
+      ],
+      "indexed": "2026-12-26T23:51:15Z",
+      "title_match": true
+    },
+    {
+      "article_id": 142,
+      "doi": "10.4136/ambi-agua.3119",
+      "status": "falha",
+      "title_previous": "Mapping total mercury in rivers of Mato Grosso: baselines and contamination hotspots by biome",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 143,
+      "doi": "10.34024/revbea.2025.v20.19947",
+      "status": "validado",
+      "title_previous": "Estado da arte: uma revisão das produções que problematizam a Educação Ambiental no Brasil",
+      "title_crossref": "Estado da arte: uma revisão das produções que problematizam a Educação Ambiental no Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12,
+          2
+        ]
+      ],
+      "indexed": "2025-12-02T11:54:00Z",
+      "title_match": true
+    },
+    {
+      "article_id": 144,
+      "doi": "10.38116/radar80art3",
+      "status": "validado",
+      "title_previous": "Subsídios para a implementação da política nacional de pagamento por serviços ambientais",
+      "title_crossref": "Subsídios para a implementação da política nacional de pagamento por serviços ambientais",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          12
+        ]
+      ],
+      "indexed": "2025-12-26T19:36:34Z",
+      "title_match": true
+    },
+    {
+      "article_id": 145,
+      "doi": "10.38116/radar80art2",
+      "status": "falha",
+      "title_previous": "IBS Ecológico: potencialidades e caminhos para resultados ambientais efetivos",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 146,
+      "doi": "10.54899/dcs.v22i84.3909",
+      "status": "validado",
+      "title_previous": "ENTEROPARASITOSES EM COMUNIDADES INDÍGENAS NO BRASIL: UMA REVISÃO SISTEMÁTICA SOBRE DESAFIOS NA VIGILÂNCIA EM SAÚDE",
+      "title_crossref": "ENTEROPARASITOSES EM COMUNIDADES INDÍGENAS NO BRASIL: UMA REVISÃO SISTEMÁTICA SOBRE DESAFIOS NA VIGILÂNCIA EM SAÚDE",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          11,
+          28
+        ]
+      ],
+      "indexed": "2025-11-29T04:25:55Z",
+      "title_match": true
+    },
+    {
+      "article_id": 147,
+      "doi": "10.1371/journal.pntd.0013743",
+      "status": "falha",
+      "title_previous": "Eco-epidemiology of arbovirus infections among non-human primates in Southeastern Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 148,
+      "doi": "10.1073/pnas.2514040122",
+      "status": "falha",
+      "title_previous": "Centuries of compounding human influence on Amazonian forests",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 149,
+      "doi": "10.1007/s10661-025-14812-x",
+      "status": "validado",
+      "title_previous": "Mercury in seston increases downstream along cascade hydroelectric reservoirs in the Amazon",
+      "title_crossref": "Mercury in seston increases downstream along cascade hydroelectric reservoirs in the Amazon",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          11,
+          13
+        ]
+      ],
+      "indexed": "2026-01-13T09:33:54Z",
+      "title_match": true
+    },
+    {
+      "article_id": 150,
+      "doi": "10.34024/prometeica.2025.32.20365",
+      "status": "falha",
+      "title_previous": "Transcendence as a fundamental human need?",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 151,
+      "doi": "10.1136/bmj.r1925",
+      "status": "validado",
+      "title_previous": "Health systems in the Amazon need to be reimagined for a more sustainable future",
+      "title_crossref": "Health systems in the Amazon need to be reimagined for a more sustainable future",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          11,
+          6
+        ]
+      ],
+      "indexed": "2026-04-09T05:44:40Z",
+      "title_match": true
+    },
+    {
+      "article_id": 152,
+      "doi": "10.38116/ppp71art1",
+      "status": "falha",
+      "title_previous": "Transferências ambientais e coordenação federativa: do ICMS ecológico ao IBS ecológico",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 153,
+      "doi": "10.38116/ppp71art10",
+      "status": "falha",
+      "title_previous": "Indicadores e capacidades institucionais na interseção saúde-ambiente: o índice de saúde ambiental infantojuvenil como dispositivo de ação pública intersetorial",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 154,
+      "doi": "10.1111/jzo.70074",
+      "status": "validado",
+      "title_previous": "Testing the size‐grain hypothesis in a generalist predator: The case of an ant species in the Brazilian savannah",
+      "title_crossref": "Testing the size‐grain hypothesis in a generalist predator: The case of an ant species in the Brazilian savannah",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          11,
+          2
+        ]
+      ],
+      "indexed": "2026-03-31T07:20:58Z",
+      "title_match": true
+    },
+    {
+      "article_id": 155,
+      "doi": "10.55761/abclima.v37i21.18818",
+      "status": "falha",
+      "title_previous": "Dinâmica espacial e temporal dos focos de calor na Estação Ecológica de Taiamã e entorno",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 156,
+      "doi": "10.1038/s41586-025-09660-1",
+      "status": "validado",
+      "title_previous": "Energy flows reveal declining ecosystem functions by animals across Africa",
+      "title_crossref": "Energy flows reveal declining ecosystem functions by animals across Africa",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          29
+        ]
+      ],
+      "indexed": "2026-12-23T12:59:35Z",
+      "title_match": true
+    },
+    {
+      "article_id": 157,
+      "doi": "10.26848/rbgf.v18.6.p4322-4329",
+      "status": "falha",
+      "title_previous": "Uso da geotecnologia na aplicação da síntese de avaliação de impacto nos serviços ecossistêmicos de suporte na vegetação da Amazônia Legal",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 158,
+      "doi": "10.1007/s10784-025-09700-1",
+      "status": "validado",
+      "title_previous": "Brazil’s climate leadership paradox: hosting COP30 amid domestic environmental rollbacks",
+      "title_crossref": "Brazil’s climate leadership paradox: hosting COP30 amid domestic environmental rollbacks",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          28
+        ]
+      ],
+      "indexed": "2026-02-18T05:39:21Z",
+      "title_match": true
+    },
+    {
+      "article_id": 159,
+      "doi": "10.56238/revgeov16n5-058",
+      "status": "falha",
+      "title_previous": "POLÍTICAS PÚBLICAS VOLTADAS AO CAMPESINATO: EFEITOS SIGNIFICATIVOS NO ASSENTAMENTO SANTO ANTÔNIO DO BELEZA, VILA RICA - MT",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 160,
+      "doi": "10.54899/dcs.v22i83.3645",
+      "status": "falha",
+      "title_previous": "ANALYZING DEVELOPMENT PROCESSES IN FUNCTIONAL AGRIBUSINESS REGIONS: A METHODOLOGICAL PROPOSAL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 161,
+      "doi": "10.54033/cadpedv22n12-273",
+      "status": "validado",
+      "title_previous": "A estruturação de uma rede de escolas pantaneiras para diálogos educadores sobre ações antrópicas locais e mudanças climáticas",
+      "title_crossref": "A estruturação de uma rede de escolas pantaneiras para diálogos educadores sobre ações antrópicas locais e mudanças climáticas",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          24
+        ]
+      ],
+      "indexed": "2025-10-25T00:08:42Z",
+      "title_match": true
+    },
+    {
+      "article_id": 162,
+      "doi": "10.23900/2359-1552v14n8-17-2025",
+      "status": "falha",
+      "title_previous": "GOVERNANCE STRATEGIES FOR A SUSTAINABILITY AGENDA FOR THE CHACORORÉ-SINHÁ MARIANA LAKE SYSTEM IN THE PANTANAL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 164,
+      "doi": "10.55905/oelv23n10-006",
+      "status": "validado",
+      "title_previous": "Conciliando papéis: a experiência de uma mulher, mãe na pós-graduação",
+      "title_crossref": "Conciliando papéis: a experiência de uma mulher, mãe na  pós-graduação",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          2
+        ]
+      ],
+      "indexed": "2025-10-02T23:40:29Z",
+      "title_match": true
+    },
+    {
+      "article_id": 165,
+      "doi": "10.25248/reas.e21603.2025",
+      "status": "validado",
+      "title_previous": "Métodos de monitoramento e avaliação de programas de hanseníase no Brasil: uma revisão de escopo",
+      "title_crossref": "Métodos de monitoramento e avaliação de programas de hanseníase no Brasil: uma revisão de escopo",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          2
+        ]
+      ],
+      "indexed": "2025-10-07T01:06:31Z",
+      "title_match": true
+    },
+    {
+      "article_id": 166,
+      "doi": "10.7867/1983-1501.2024v26n2p62-76",
+      "status": "falha",
+      "title_previous": "PORQUE O PARQUE ESTADUAL SERRA DE RICARDO FRANCO AINDA NÃO FOI EFETIVAMENTE CONSOLIDADO? UMA ANÁLISE DOS CONFLITOS EXISTENTES",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 167,
+      "doi": "10.56238/arev7n10-013",
+      "status": "validado",
+      "title_previous": "REGULATORY CHALLENGES OF THE CARBON CREDIT MARKET IN BRAZIL",
+      "title_crossref": "REGULATORY CHALLENGES OF THE CARBON CREDIT MARKET IN BRAZIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          1
+        ]
+      ],
+      "indexed": "2026-11-27T04:13:19Z",
+      "title_match": true
+    },
+    {
+      "article_id": 168,
+      "doi": "10.1002/ajb2.70120",
+      "status": "falha",
+      "title_previous": "Understanding novel fire regimes using plant trait‐based approaches: An introduction",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 169,
+      "doi": "10.3895/rbpd.v14n2.19680",
+      "status": "falha",
+      "title_previous": "Análise dos impactos socioeconômicos da proibição da exportação de bovinos vivos no Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 170,
+      "doi": "10.1038/s41477-025-02097-4",
+      "status": "validado",
+      "title_previous": "Increasing tree size across Amazonia",
+      "title_crossref": "Increasing tree size across Amazonia",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          9,
+          25
+        ]
+      ],
+      "indexed": "2026-12-14T16:17:03Z",
+      "title_match": true
+    },
+    {
+      "article_id": 171,
+      "doi": "10.15446/ma.v16n2.116365",
+      "status": "validado",
+      "title_previous": "Mapeamento de estudantes do primeiro curso de enfermagem intercultural indígena no Brasil",
+      "title_crossref": "Mapeamento de estudantes do primeiro curso de enfermagem intercultural indígena no Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          9,
+          25
+        ]
+      ],
+      "indexed": "2025-11-05T19:35:43Z",
+      "title_match": true
+    },
+    {
+      "article_id": 172,
+      "doi": "10.5380/dma.v66i.95152",
+      "status": "falha",
+      "title_previous": "Modelo preditivo de transição da paisagem",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 173,
+      "doi": "10.56238/revgeov16n4-059",
+      "status": "falha",
+      "title_previous": "BEM VIVER, CONHECIMENTO TRADICIONAL E CONHECIMENTO ECOLÓGICO LOCAL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 174,
+      "doi": "10.54899/dcs.v22i81.3265",
+      "status": "falha",
+      "title_previous": "PARASITAS INTESTINAIS E TRICHOMONAS VAGINALIS EM MULHERES ENCARCERADAS: UMA ANÁLISE NA CADEIA PÚBLICA FEMININA DE CÁCERES, MATO GROSSO, BRASIL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 175,
+      "doi": "",
+      "status": "sem registro Crossref esperado",
+      "title_previous": "Cultura justa em saúde: em busca de uma fundamentação sólida para a justiça",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 176,
+      "doi": "10.56238/arev7n9-032",
+      "status": "validado",
+      "title_previous": "O ECOFEMINISMO E OS DESAFIOS SOCIOAMBIENTAIS NO BRASIL",
+      "title_crossref": "O ECOFEMINISMO E OS DESAFIOS SOCIOAMBIENTAIS NO BRASIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          9,
+          3
+        ]
+      ],
+      "indexed": "2026-11-27T04:12:39Z",
+      "title_match": true
+    },
+    {
+      "article_id": 177,
+      "doi": "10.1111/jvs.70076",
+      "status": "falha",
+      "title_previous": "Functional Biogeography and Ecological Strategies of Trees Across the Amazon–Cerrado Transition",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 178,
+      "doi": "10.56238/revgeov16n4-034",
+      "status": "falha",
+      "title_previous": "CLIMATE EMERGENCY: A PROPOSAL FOR A SOCIO-PARTICIPATORY CONSERVATION UNIT FOR WATER RESTORATION IN THE PANTANAL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 179,
+      "doi": "10.51861/ded.2mv5.2.ma.m1.n1a",
+      "status": "validado",
+      "title_previous": "COOPAVAM: Práticas de sustentabilidade no contexto do Bem Viver",
+      "title_crossref": "COOPAVAM: Práticas de sustentabilidade no contexto do Bem Viver",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          29
+        ]
+      ],
+      "indexed": "2025-09-03T00:11:13Z",
+      "title_match": true
+    },
+    {
+      "article_id": 182,
+      "doi": "10.5380/raega.v63i2.99705",
+      "status": "validado",
+      "title_previous": "DROUGHT EVENTS, SPATIAL AND TEMPORAL VARIABILITY OF RAINFALL IN THE BRAZILIAN PANTANAL",
+      "title_crossref": "DROUGHT EVENTS, SPATIAL AND TEMPORAL VARIABILITY OF RAINFALL IN THE BRAZILIAN PANTANAL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          20
+        ]
+      ],
+      "indexed": "2025-09-27T00:12:25Z",
+      "title_match": true
+    },
+    {
+      "article_id": 183,
+      "doi": "10.5380/raega.v63i2.100032",
+      "status": "validado",
+      "title_previous": "ANALYSIS OF PUBLIC TOURISM POLICIES IN THE BORDER ZONE OF MATO GROSSO, BRAZIL",
+      "title_crossref": "ANALYSIS OF PUBLIC TOURISM POLICIES IN THE BORDER ZONE OF MATO GROSSO, BRAZIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          20
+        ]
+      ],
+      "indexed": "2025-09-27T00:13:20Z",
+      "title_match": true
+    },
+    {
+      "article_id": 184,
+      "doi": "10.5380/raega.v63i2.99547",
+      "status": "falha",
+      "title_previous": "CLASSIFICAÇÃO DE ÁREAS ÚMIDAS USANDO MODELOS DE APRENDIZADO DE MÁQUINA NO PANTANAL BRASILEIRO",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 185,
+      "doi": "10.54033/cadpedv22n10-163",
+      "status": "falha",
+      "title_previous": "Paralelo do marco legal de organizações de catadores de materiais recicláveis: Brasil e Moçambique",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 186,
+      "doi": "10.6008/cbpc2179-6858.2025.001.0007",
+      "status": "validado",
+      "title_previous": "Avaliação de risco para a saúde humana: concentração de mercúrio no cabelo associada à ingestão de pescado em Mato Grosso, Brasil",
+      "title_crossref": "Avaliação de risco para a saúde humana: concentração de mercúrio no cabelo associada à ingestão de pescado em Mato Grosso, Brasil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          15
+        ]
+      ],
+      "indexed": "2025-12-03T23:57:11Z",
+      "title_match": true
+    },
+    {
+      "article_id": 187,
+      "doi": "10.5194/bg-22-3949-2025",
+      "status": "falha",
+      "title_previous": "Sensitivity of tropical woodland savannas to El Niño droughts",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 188,
+      "doi": "10.56579/rei.v7i4.1902",
+      "status": "falha",
+      "title_previous": "ALÉM DA COLETA",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 189,
+      "doi": "10.56238/arev7n8-103",
+      "status": "falha",
+      "title_previous": "PANORAMA DA COLETA SELETIVA NA PERSPECTIVA DA ASSOCIAÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS DE CÁCERES-MT – ASCARC",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 190,
+      "doi": "10.55905/rdelosv18.n70-039",
+      "status": "validado",
+      "title_previous": "Aspectos epidemiológicos das enteroparasitoses nas etnias Bororo e Guató no Pantanal Mato Grossense",
+      "title_crossref": "Aspectos epidemiológicos das enteroparasitoses nas etnias Bororo e Guató no Pantanal Mato Grossense",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          7
+        ]
+      ],
+      "indexed": "2025-08-21T17:54:00Z",
+      "title_match": true
+    },
+    {
+      "article_id": 191,
+      "doi": "10.1146/annurev-environ-111522-112804",
+      "status": "validado",
+      "title_previous": "Tipping Points of Amazonian Forests: Beyond Myths and Toward Solutions",
+      "title_crossref": "Tipping Points of Amazonian Forests: Beyond Myths and Toward Solutions",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          10,
+          6
+        ]
+      ],
+      "indexed": "2026-12-24T10:33:39Z",
+      "title_match": true
+    },
+    {
+      "article_id": 192,
+      "doi": "10.37002/biodiversidadebrasileira.v15i2.2523",
+      "status": "validado",
+      "title_previous": "Non-volant mammals of Jaru Biological Reserve, Rondônia, Amazon, Brazil",
+      "title_crossref": "Non-volant mammals of Jaru Biological Reserve, Rondônia, Amazon, Brazil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8,
+          4
+        ]
+      ],
+      "indexed": "2026-05-11T18:09:07Z",
+      "title_match": true
+    },
+    {
+      "article_id": 193,
+      "doi": "10.3390/covid5080124",
+      "status": "falha",
+      "title_previous": "Work Engagement and Compassion Fatigue Among Nursing Professionals During the COVID-19 Pandemic: A Cross-Sectional and Single-Center Study Using the ProQOL-BR and UWES-9 Scales",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 194,
+      "doi": "10.1111/ele.70191",
+      "status": "falha",
+      "title_previous": "Forest Age Rivals Climate to Explain Reproductive Allocation Patterns in Forest Ecosystems Globally",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 195,
+      "doi": "10.21675/2357-707x.2025.v16.e-202502supl1",
+      "status": "falha",
+      "title_previous": "SAZONALIDADE DE AGRAVOS NEGLIGENCIADOS EM SAÚDE E ATENDIMENTOS À INDÍGENAS DE MATO GROSSO DO SUL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 196,
+      "doi": "10.21675/2357-707x.2025.v16.e-202505supl1",
+      "status": "falha",
+      "title_previous": "HOSPITALIZAÇÕES DE CRIANÇAS INDÍGENAS POR CAUSAS SENSÍVEIS À ATENÇÃO PRIMÁRIA NOS DISTRITOS SANITÁRIOS ESPECIAIS INDÍGENAS",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 197,
+      "doi": "10.21675/2357-707x.2025.v16.e-202520supl1",
+      "status": "validado",
+      "title_previous": "REDUÇÃO DAS DESIGUALDADES E PROMOÇÃO DE QUALIDADE E SEGURANÇA EM SAÚDE PARA MINORIAS SEXUAIS E DE GÊNERO",
+      "title_crossref": "REDUÇÃO DAS DESIGUALDADES E PROMOÇÃO DE QUALIDADE E SEGURANÇA EM SAÚDE PARA MINORIAS SEXUAIS E DE GÊNERO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          8
+        ]
+      ],
+      "indexed": "2025-09-11T18:42:07Z",
+      "title_match": true
+    },
+    {
+      "article_id": 198,
+      "doi": "10.1016/j.chemosphere.2025.144582",
+      "status": "validado",
+      "title_previous": "Goldmining and ecosystem disruption in the Amazon: Impacts on vulnerable communities and environmental restoration",
+      "title_crossref": "Goldmining and ecosystem disruption in the Amazon: Impacts on vulnerable communities and environmental restoration",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          9
+        ]
+      ],
+      "indexed": "2026-12-11T22:03:44Z",
+      "title_match": true
+    },
+    {
+      "article_id": 199,
+      "doi": "10.3390/f16081236",
+      "status": "falha",
+      "title_previous": "The Initial Impact of a Hydroelectric Reservoir on the Floristics, Structure, and Dynamics of Adjacent Forests in the Southern Amazon",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 200,
+      "doi": "10.3390/f16081218",
+      "status": "validado",
+      "title_previous": "Fire-Induced Floristic and Structural Degradation Across a Vegetation Gradient in the Southern Amazon",
+      "title_crossref": "Fire-Induced Floristic and Structural Degradation Across a Vegetation Gradient in the Southern Amazon",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          24
+        ]
+      ],
+      "indexed": "2026-11-12T19:57:20Z",
+      "title_match": true
+    },
+    {
+      "article_id": 201,
+      "doi": "10.1111/1365-2745.70100",
+      "status": "validado",
+      "title_previous": "Wood density variation across an Andes‐to‐Amazon elevational gradient",
+      "title_crossref": "Wood density variation across an Andes‐to‐Amazon elevational gradient",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          16
+        ]
+      ],
+      "indexed": "2026-10-27T14:08:52Z",
+      "title_match": true
+    },
+    {
+      "article_id": 202,
+      "doi": "10.1038/s42003-025-08420-1",
+      "status": "validado",
+      "title_previous": "A test of ecophysiological theories on tropical forest functional traits along a VPD gradient",
+      "title_crossref": "A test of ecophysiological theories on tropical forest functional traits along a VPD gradient",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          9
+        ]
+      ],
+      "indexed": "2026-02-26T20:07:23Z",
+      "title_match": true
+    },
+    {
+      "article_id": 203,
+      "doi": "10.18554/reas.v15i1.7286",
+      "status": "validado",
+      "title_previous": "Percepção de Enfermeiros sobre a assistência prestada às pessoas com lesão por pressão",
+      "title_crossref": "Percepção de Enfermeiros sobre a assistência prestada às pessoas com lesão por pressão",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          8
+        ]
+      ],
+      "indexed": "2026-09-09T13:07:56Z",
+      "title_match": true
+    },
+    {
+      "article_id": 204,
+      "doi": "10.17161/bi.v19i.23622",
+      "status": "falha",
+      "title_previous": "Welcome to the machine: A Pan-Continental overview machine learning applications in ecology and conservation",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 205,
+      "doi": "10.20435/pssa.v1i1.2992",
+      "status": "validado",
+      "title_previous": "Fatores Associados ao Alto Nível de Estresse em Professores Universitários durante a Pandemia da Covid-19",
+      "title_crossref": "Fatores Associados ao Alto Nível de Estresse em Professores Universitários durante a Pandemia da Covid-19",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          8
+        ]
+      ],
+      "indexed": "2025-07-09T22:10:05Z",
+      "title_match": true
+    },
+    {
+      "article_id": 206,
+      "doi": "10.66205/rbsr.v6i2.208",
+      "status": "falha",
+      "title_previous": "Unidades de Conservação no Pantanal Mato-grossense: Impactos na Preservação Ambiental e no Desenvolvimento Socioeconômico",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 207,
+      "doi": "10.1002/ajb2.70066",
+      "status": "validado",
+      "title_previous": "Deciphering fire tolerance of trees at the Amazonia–Cerrado transition by trait‐based approach: Implications from species to communities",
+      "title_crossref": "Deciphering fire tolerance of trees at the Amazonia–Cerrado transition by trait‐based approach: Implications from species to communities",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7,
+          3
+        ]
+      ],
+      "indexed": "2026-06-08T15:09:37Z",
+      "title_match": true
+    },
+    {
+      "article_id": 208,
+      "doi": "10.1111/gcb.70344",
+      "status": "validado",
+      "title_previous": "Wildfire and Drought Alter the Ecology of Jaguars and Co‐Occurring Mammals in the World's Largest Wetland",
+      "title_crossref": "Wildfire and Drought Alter the Ecology of Jaguars and Co‐Occurring Mammals in the World's Largest Wetland",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7
+        ]
+      ],
+      "indexed": "2026-12-10T09:56:01Z",
+      "title_match": true
+    },
+    {
+      "article_id": 209,
+      "doi": "10.1111/btp.70062",
+      "status": "validado",
+      "title_previous": "Unraveling the Taxonomic, Functional, and Phylogenetic Diversity of Lizard Assemblages in Riparian Forest Areas in the Amazon–Pantanal Ecotone",
+      "title_crossref": "Unraveling the Taxonomic, Functional, and Phylogenetic Diversity of Lizard Assemblages in Riparian Forest Areas in the Amazon–Pantanal Ecotone",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7
+        ]
+      ],
+      "indexed": "2026-09-03T08:16:25Z",
+      "title_match": true
+    },
+    {
+      "article_id": 210,
+      "doi": "10.21527/2237-6453.2025.62.16807",
+      "status": "validado",
+      "title_previous": "ICMS ecológico e o impacto no saneamento básico dos municípios fluminenses",
+      "title_crossref": "ICMS ecológico e o impacto no saneamento básico dos municípios fluminenses",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          30
+        ]
+      ],
+      "indexed": "2025-07-01T04:08:09Z",
+      "title_match": true
+    },
+    {
+      "article_id": 211,
+      "doi": "10.24927/rce2025.018",
+      "status": "validado",
+      "title_previous": "Pantanal Brasileiro",
+      "title_crossref": "Pantanal Brasileiro",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          30
+        ]
+      ],
+      "indexed": "2025-08-02T14:53:59Z",
+      "title_match": true
+    },
+    {
+      "article_id": 212,
+      "doi": "10.54899/dcs.v22i80.3015",
+      "status": "validado",
+      "title_previous": "SILENCED VOICES: ANALYSIS OF PUBLIC HEARINGS ON THE ZRO FISH TRANPORTATION LAW IN THE PANTANAL OF MATO GROSSO",
+      "title_crossref": "SILENCED VOICES: ANALYSIS OF PUBLIC HEARINGS ON THE ZRO FISH TRANPORTATION LAW IN THE PANTANAL OF MATO GROSSO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          24
+        ]
+      ],
+      "indexed": "2025-06-25T04:10:47Z",
+      "title_match": true
+    },
+    {
+      "article_id": 213,
+      "doi": "10.3390/rs17132138",
+      "status": "falha",
+      "title_previous": "Mapping the Cerrado–Amazon Transition Using PlanetScope–Sentinel Data Fusion and a U-Net Deep Learning Framework",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 214,
+      "doi": "10.1016/j.pecon.2025.06.003",
+      "status": "validado",
+      "title_previous": "Wildfires and their toll on Brazil: Who's counting the cost?",
+      "title_crossref": "Wildfires and their toll on Brazil: Who's counting the cost?",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7
+        ]
+      ],
+      "indexed": "2026-12-18T03:42:04Z",
+      "title_match": true
+    },
+    {
+      "article_id": 215,
+      "doi": "10.1016/j.jenvman.2025.126190",
+      "status": "falha",
+      "title_previous": "Brazil on fire: Igniting awareness of the 2024 wildfire crisis",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 216,
+      "doi": "10.55761/abclima.v36i21.18693",
+      "status": "falha",
+      "title_previous": "Análise da qualidade do ar em 15 municípios de Mato Grosso: impactos potenciais na saúde humana",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 217,
+      "doi": "10.32749/nucleodoconhecimento.com.br/biologia/plantas-toxicas",
+      "status": "validado",
+      "title_previous": "Plantas tóxicas, do cuidado ao conhecimento: uma estratégia de identificação para crianças",
+      "title_crossref": "Plantas tóxicas, do cuidado ao conhecimento: uma estratégia de identificação para crianças",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          12
+        ]
+      ],
+      "indexed": "2025-11-10T12:29:39Z",
+      "title_match": true
+    },
+    {
+      "article_id": 218,
+      "doi": "10.1016/j.pecon.2025.05.003",
+      "status": "falha",
+      "title_previous": "The long-term absence of natural fires restructures the small-bodied mammal assemblages across a Protected Area of Brazilian Cerrado",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 219,
+      "doi": "10.55905/rdelosv18.n68-055",
+      "status": "validado",
+      "title_previous": "Técnicas de monitoramento não letais para parâmetros reprodutivos de peixes - uma revisão narrativa de literatura",
+      "title_crossref": "Técnicas de monitoramento não letais para parâmetros reprodutivos de peixes - uma revisão narrativa de literatura",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          11
+        ]
+      ],
+      "indexed": "2025-06-13T04:06:20Z",
+      "title_match": true
+    },
+    {
+      "article_id": 220,
+      "doi": "10.55761/abclima.v36i21.18861",
+      "status": "validado",
+      "title_previous": "Desconforto térmico e sua relação com internações e óbitos por doenças cardiovasculares na população adulta de municípios agrícolas do Mato Grosso",
+      "title_crossref": "Desconforto térmico e sua relação com internações e óbitos por doenças cardiovasculares na população adulta de municípios agrícolas do Mato Grosso",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6,
+          11
+        ]
+      ],
+      "indexed": "2025-07-07T21:40:08Z",
+      "title_match": true
+    },
+    {
+      "article_id": 221,
+      "doi": "10.1021/acs.jafc.4c12513",
+      "status": "falha",
+      "title_previous": "Micronutrients and Toxic Elements in Soil, Grass, and Nutritional Supplements and in Blood and Meat Products from Beef Cattle Raised in the Southern Amazon, Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 222,
+      "doi": "10.1016/j.scitotenv.2025.179626",
+      "status": "validado",
+      "title_previous": "The effect of fire on the carbon fluxes and productivity of Brazilian woodland savannas",
+      "title_crossref": "The effect of fire on the carbon fluxes and productivity of Brazilian woodland savannas",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          7
+        ]
+      ],
+      "indexed": "2026-10-17T20:18:31Z",
+      "title_match": true
+    },
+    {
+      "article_id": 223,
+      "doi": "10.1002/ecy.70126",
+      "status": "validado",
+      "title_previous": "Bird–window collisions: A comprehensive dataset for the Neotropical region",
+      "title_crossref": "Bird–window collisions: A comprehensive dataset for the Neotropical region",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          6
+        ]
+      ],
+      "indexed": "2026-11-26T17:11:32Z",
+      "title_match": true
+    },
+    {
+      "article_id": 224,
+      "doi": "10.1016/j.chemosphere.2025.144497",
+      "status": "falha",
+      "title_previous": "Impact of agricultural activities on trace element levels in soils of Mato Grosso, Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 225,
+      "doi": "10.55905/revconv.18n.5-390",
+      "status": "validado",
+      "title_previous": "Inclusão socioeconomica produtiva de catadores/as de materiais recicláveis em Cáceres-MT",
+      "title_crossref": "Inclusão socioeconomica produtiva de catadores/as de materiais recicláveis em Cáceres-MT",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          28
+        ]
+      ],
+      "indexed": "2026-05-18T09:19:15Z",
+      "title_match": true
+    },
+    {
+      "article_id": 226,
+      "doi": "10.1017/s0376892925000086",
+      "status": "falha",
+      "title_previous": "The impact of Amazon deforestation is magnified by changing the configuration of forest cover",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 227,
+      "doi": "10.1038/s41467-025-59754-7",
+      "status": "validado",
+      "title_previous": "Effect of climate on traits of dominant and rare tree species in the world’s forests",
+      "title_crossref": "Effect of climate on traits of dominant and rare tree species in the world’s forests",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          22
+        ]
+      ],
+      "indexed": "2026-12-31T01:07:54Z",
+      "title_match": true
+    },
+    {
+      "article_id": 228,
+      "doi": "10.1002/ajb2.70040",
+      "status": "validado",
+      "title_previous": "From plant traits to fire behavior: Scaling issues in flammability studies",
+      "title_crossref": "From plant traits to fire behavior: Scaling issues in flammability studies",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          16
+        ]
+      ],
+      "indexed": "2026-12-31T22:19:27Z",
+      "title_match": true
+    },
+    {
+      "article_id": 229,
+      "doi": "10.61411/rsc202596818",
+      "status": "falha",
+      "title_previous": "Saúde e Sustentabilidade Cultural Na Aldeia Córrego Grande: Desafios e Perspectivas na Terra Indígena Teresa Cristina da Etnia Boe-Bororo",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 230,
+      "doi": "10.4136/ambi-agua.3042",
+      "status": "validado",
+      "title_previous": "From urban areas to conservation unities: assessing microplastic pollution across the Pantanal",
+      "title_crossref": "From urban areas to conservation unities: assessing microplastic pollution across the Pantanal",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          13
+        ]
+      ],
+      "indexed": "2025-08-02T17:07:34Z",
+      "title_match": true
+    },
+    {
+      "article_id": 231,
+      "doi": "10.1186/s40249-025-01301-z",
+      "status": "falha",
+      "title_previous": "Wildlife hunting and the increased risk of leprosy transmission in the tropical Americas: a pathogeographical study",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 232,
+      "doi": "10.1016/j.jenvman.2025.125637",
+      "status": "falha",
+      "title_previous": "Devegetation is a widespread driver of fire in the Brazilian Cerrado",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 233,
+      "doi": "10.1007/s10329-025-01193-5",
+      "status": "falha",
+      "title_previous": "Saguinus martinsi: predicted loss of habitat suitability following global warming and insights for the conservation of the species",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 234,
+      "doi": "10.1038/s42003-025-07623-w",
+      "status": "validado",
+      "title_previous": "Tree species hyperdominance and rarity in the South American Cerrado",
+      "title_crossref": "Tree species hyperdominance and rarity in the South American Cerrado",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          3
+        ]
+      ],
+      "indexed": "2026-12-01T02:50:04Z",
+      "title_match": true
+    },
+    {
+      "article_id": 235,
+      "doi": "10.1111/geb.70003",
+      "status": "validado",
+      "title_previous": "BioTIME 2.0: Expanding and Improving a Database of Biodiversity Time Series",
+      "title_crossref": "BioTIME 2.0: Expanding and Improving a Database of Biodiversity Time Series",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5
+        ]
+      ],
+      "indexed": "2026-12-31T07:46:39Z",
+      "title_match": true
+    },
+    {
+      "article_id": 236,
+      "doi": "10.1071/wf24168",
+      "status": "validado",
+      "title_previous": "Non-additive effects on plant mixtures flammability in a tropical mountain ecosystem",
+      "title_crossref": "Non-additive effects on plant mixtures flammability in a tropical mountain ecosystem",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5,
+          1
+        ]
+      ],
+      "indexed": "2026-12-03T22:22:09Z",
+      "title_match": true
+    },
+    {
+      "article_id": 237,
+      "doi": "10.5902/2179460x86813",
+      "status": "falha",
+      "title_previous": "Emergence of Mouriri guianensis Aubl as a function of different pre-germination treatments",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 238,
+      "doi": "10.18601/01207555.n36.03",
+      "status": "validado",
+      "title_previous": "Turismo em pousadas no Pantanal e possíveis transitoriedades",
+      "title_crossref": "Turismo em pousadas no Pantanal e possíveis transitoriedades",
+      "type": "journal-article",
+      "issued": [
+        [
+          2024,
+          12,
+          6
+        ]
+      ],
+      "indexed": "2025-02-21T22:17:01Z",
+      "title_match": true
+    },
+    {
+      "article_id": 239,
+      "doi": "10.48180/ambientale.v17i1.622",
+      "status": "validado",
+      "title_previous": "Pós-graduação da área interdisciplinar e educação ambiental:",
+      "title_crossref": "Pós-graduação da área interdisciplinar e educação ambiental:",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          4,
+          21
+        ]
+      ],
+      "indexed": "2025-04-21T19:10:10Z",
+      "title_match": true
+    },
+    {
+      "article_id": 240,
+      "doi": "10.21713/rbpg.v20i41.2190",
+      "status": "validado",
+      "title_previous": "Avaliação de programas de pós-graduação:",
+      "title_crossref": "Avaliação de programas de pós-graduação:",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          4,
+          9
+        ]
+      ],
+      "indexed": "2026-07-03T11:05:56Z",
+      "title_match": true
+    },
+    {
+      "article_id": 241,
+      "doi": "10.56238/arev7n4-104",
+      "status": "falha",
+      "title_previous": "FRONTEIRAS E SAÚDE: A RELAÇÃO ENTRE PARASITAS INTESTINAIS, CONDIÇÕES SOCIAIS E ESTRATÉGIAS DE MITIGAÇÃO",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 242,
+      "doi": "10.11606/issn.1806-6976.smad.2025.222360",
+      "status": "validado",
+      "title_previous": "A formação de enfermeiros da Atenção Primária à Saúde que atendem usuários de substâncias psicoativas",
+      "title_crossref": "A formação de enfermeiros da Atenção Primária à Saúde que atendem usuários de substâncias psicoativas",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          4,
+          4
+        ]
+      ],
+      "indexed": "2026-07-21T00:05:57Z",
+      "title_match": true
+    },
+    {
+      "article_id": 243,
+      "doi": "10.11606/issn.1806-6976.smad.2025.220364",
+      "status": "falha",
+      "title_previous": "State of humor of postgraduate students from Mato Grosso during the COVID-19 pandemic",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 244,
+      "doi": "10.26848/rbgf.v18.3.p2121-2140",
+      "status": "falha",
+      "title_previous": "Feições deposicionais no médio curso do rio Jauru, Pantanal Mato-grossense",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 245,
+      "doi": "10.1098/rstb.2023.0449",
+      "status": "validado",
+      "title_previous": "The use of fire to preserve biodiversity under novel fire regimes",
+      "title_crossref": "The use of fire to preserve biodiversity under novel fire regimes",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          4
+        ]
+      ],
+      "indexed": "2026-11-27T22:23:34Z",
+      "title_match": true
+    },
+    {
+      "article_id": 246,
+      "doi": "10.1098/rstb.2023.0460",
+      "status": "validado",
+      "title_previous": "The fire regimes of the Cerrado and their changes through time",
+      "title_crossref": "The fire regimes of the Cerrado and their changes through time",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          4
+        ]
+      ],
+      "indexed": "2026-12-20T11:46:47Z",
+      "title_match": true
+    },
+    {
+      "article_id": 247,
+      "doi": "10.4025/arqmudi.v29i1.76051",
+      "status": "falha",
+      "title_previous": "Experiência na condução da disciplina de metodologia da pesquisa científica de forma remota em 2025",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 248,
+      "doi": "10.1371/journal.pntd.0012925",
+      "status": "validado",
+      "title_previous": "Using iDNA to determine impacts of Amazonian deforestation on Leishmania hosts, vectors, and their interactions",
+      "title_crossref": "Using iDNA to determine impacts of Amazonian deforestation on Leishmania hosts, vectors, and their interactions",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          27
+        ]
+      ],
+      "indexed": "2026-11-04T02:45:21Z",
+      "title_match": true
+    },
+    {
+      "article_id": 249,
+      "doi": "10.55905/rdelosv18.n65-091",
+      "status": "falha",
+      "title_previous": "Educação em saúde sobre enteroparasitas e ectoparasitas: uma experiência extensionista",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 250,
+      "doi": "10.56238/arev7n3-217",
+      "status": "validado",
+      "title_previous": "PERFIL SOCIOECONOMICO DOS CATADORES/AS: ASSOCIAÇÃO AMBIENTAL DE CATADORES RECICLAR (AACR), MATO GROSSO, BRASIL",
+      "title_crossref": "PERFIL SOCIOECONOMICO DOS CATADORES/AS: ASSOCIAÇÃO AMBIENTAL DE CATADORES RECICLAR (AACR), MATO GROSSO, BRASIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          21
+        ]
+      ],
+      "indexed": "2026-11-27T03:13:05Z",
+      "title_match": true
+    },
+    {
+      "article_id": 251,
+      "doi": "10.1515/mammalia-2024-0082",
+      "status": "falha",
+      "title_previous": "Environmental and landscape changes drive medium- to large-bodied mammal species composition across an Amazon-Cerrado ecotone amid the deforestation expansion",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 252,
+      "doi": "10.1038/s43247-025-02165-9",
+      "status": "validado",
+      "title_previous": "Integrated fire management as an adaptation and mitigation strategy to altered fire regimes",
+      "title_crossref": "Integrated fire management as an adaptation and mitigation strategy to altered fire regimes",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          15
+        ]
+      ],
+      "indexed": "2026-12-31T05:15:40Z",
+      "title_match": true
+    },
+    {
+      "article_id": 253,
+      "doi": "10.1111/mam.70002",
+      "status": "falha",
+      "title_previous": "Exploring the Drivers of Ocelot Population Density: A Systematic Review and Meta‐Analysis of Methodological and Ecological Influences",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 254,
+      "doi": "10.1038/s41467-025-56175-4",
+      "status": "validado",
+      "title_previous": "Variation in wood density across South American tropical forests",
+      "title_crossref": "Variation in wood density across South American tropical forests",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          10
+        ]
+      ],
+      "indexed": "2026-10-23T12:19:25Z",
+      "title_match": true
+    },
+    {
+      "article_id": 255,
+      "doi": "10.1126/science.adl5414",
+      "status": "validado",
+      "title_previous": "Tropical forests in the Americas are changing too slowly to track climate change",
+      "title_crossref": "Tropical forests in the Americas are changing too slowly to track climate change",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          7
+        ]
+      ],
+      "indexed": "2026-12-22T21:35:46Z",
+      "title_match": true
+    },
+    {
+      "article_id": 256,
+      "doi": "10.1038/s41586-025-08663-2",
+      "status": "validado",
+      "title_previous": "Canopy functional trait variation across Earth’s tropical forests",
+      "title_crossref": "Canopy functional trait variation across Earth’s tropical forests",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3,
+          5
+        ]
+      ],
+      "indexed": "2026-12-30T12:43:29Z",
+      "title_match": true
+    },
+    {
+      "article_id": 257,
+      "doi": "10.1038/s42003-025-07768-8",
+      "status": "falha",
+      "title_previous": "Functional composition of the Amazonian tree flora and forests",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 258,
+      "doi": "10.1017/s0030605325000171",
+      "status": "falha",
+      "title_previous": "Building bridges for threatened primates in the Arc of Deforestation",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 259,
+      "doi": "10.4257/oeco.2025.2901.03",
+      "status": "validado",
+      "title_previous": "INVENTORIES OF BIRDS AND MEDIUM TO LARGE-BODIED MAMMALS IN FIVE ATLANTIC FOREST REMNANTS IN SOUTHERN BRAZIL",
+      "title_crossref": "INVENTORIES OF BIRDS AND MEDIUM TO LARGE-BODIED MAMMALS IN FIVE ATLANTIC FOREST REMNANTS IN SOUTHERN BRAZIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3
+        ]
+      ],
+      "indexed": "2025-03-15T04:26:30Z",
+      "title_match": true
+    },
+    {
+      "article_id": 260,
+      "doi": "10.11606/s1518-8787.2025059006403",
+      "status": "validado",
+      "title_previous": "Munduruku Indigenous children: health situation in an area with high mercury exposure",
+      "title_crossref": "Munduruku Indigenous children: health situation in an area with high mercury exposure",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          2,
+          28
+        ]
+      ],
+      "indexed": "2026-09-03T04:48:31Z",
+      "title_match": true
+    },
+    {
+      "article_id": 261,
+      "doi": "10.1016/j.ijid.2024.107677",
+      "status": "validado",
+      "title_previous": "Occurrence of leprosy among patients with cutaneous leishmaniasis in a hyperendemic area for both diseases",
+      "title_crossref": "Occurrence of leprosy among patients with cutaneous leishmaniasis in a hyperendemic area for both diseases",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3
+        ]
+      ],
+      "indexed": "2025-04-12T04:19:27Z",
+      "title_match": true
+    },
+    {
+      "article_id": 262,
+      "doi": "10.1016/j.resconrec.2025.108201",
+      "status": "validado",
+      "title_previous": "Low carbon footprint of Nile tilapia farming with recirculation aquaculture",
+      "title_crossref": "Low carbon footprint of Nile tilapia farming with recirculation aquaculture",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          5
+        ]
+      ],
+      "indexed": "2026-12-24T03:59:21Z",
+      "title_match": true
+    },
+    {
+      "article_id": 263,
+      "doi": "10.1080/03949370.2025.2453906",
+      "status": "falha",
+      "title_previous": "Are size-dependent aposematic patterns shaped by evolutionary pressures in “indestructible” velvet ants (Hymenoptera Mutillidae)? A case study of neotropical species",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 264,
+      "doi": "10.1038/s41598-024-84367-3",
+      "status": "validado",
+      "title_previous": "Large range sizes link fast life histories with high species richness across wet tropical tree floras",
+      "title_crossref": "Large range sizes link fast life histories with high species richness across wet tropical tree floras",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          2,
+          8
+        ]
+      ],
+      "indexed": "2026-03-20T13:43:11Z",
+      "title_match": true
+    },
+    {
+      "article_id": 265,
+      "doi": "10.24302/drd.v15.5599",
+      "status": "falha",
+      "title_previous": "Perfil socioeconômico ambiental dos catadores/as de materiais recicláveis",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 266,
+      "doi": "10.1111/ecog.07520",
+      "status": "falha",
+      "title_previous": "Use and misuse of trait imputation in ecology: the problem of using out‐of‐context imputed values",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 267,
+      "doi": "10.1111/csp2.13274",
+      "status": "falha",
+      "title_previous": "Ten relevant questions for applying biodiversity offsetting in the Pantanal wetland",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 268,
+      "doi": "10.12957/tamoios.2025.78377",
+      "status": "validado",
+      "title_previous": "TRAJETÓRIAS DO DESMATAMENTO DO MUNICÍPIO DE SAPEZAL (MT), BRASIL",
+      "title_crossref": "TRAJETÓRIAS DO DESMATAMENTO DO MUNICÍPIO DE SAPEZAL (MT), BRASIL",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          2,
+          2
+        ]
+      ],
+      "indexed": "2026-04-16T08:46:57Z",
+      "title_match": true
+    },
+    {
+      "article_id": 269,
+      "doi": "10.1007/s10457-024-01126-z",
+      "status": "falha",
+      "title_previous": "Mapping the extent and exploring the drivers of cocoa agroforestry in Nigeria, insights into trends for climate change adaptation",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 270,
+      "doi": "10.1002/ajpa.70002",
+      "status": "falha",
+      "title_previous": "Characterization of Stone Tool Use in Wild Groups of Critically Endangered Yellow‐Breasted Capuchin Monkeys (Sapajus xanthosternos)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 271,
+      "doi": "10.1111/geb.70015",
+      "status": "validado",
+      "title_previous": "LandFrag : A Dataset to Investigate the Effects of Forest Loss and Fragmentation on Biodiversity",
+      "title_crossref": "<scp>LandFrag</scp>: A Dataset to Investigate the Effects of Forest Loss and Fragmentation on Biodiversity",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          2
+        ]
+      ],
+      "indexed": "2026-11-23T13:31:57Z",
+      "title_match": false
+    },
+    {
+      "article_id": 272,
+      "doi": "10.1016/j.jnc.2025.126842",
+      "status": "validado",
+      "title_previous": "Multi-faceted decline of vertebrate diversity in an endemism zone of the Brazilian Amazon",
+      "title_crossref": "Multi-faceted decline of vertebrate diversity in an endemism zone of the Brazilian Amazon",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          3
+        ]
+      ],
+      "indexed": "2026-05-08T13:59:43Z",
+      "title_match": true
+    },
+    {
+      "article_id": 273,
+      "doi": "10.1002/pan3.10787",
+      "status": "falha",
+      "title_previous": "‘Sowing and harvesting water’: Revisiting forest restoration in the Peruvian Andes through a multi‐stakeholder analysis",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 274,
+      "doi": "10.17349/jmcv11n27-008",
+      "status": "validado",
+      "title_previous": "RELATÓRIOS DE SUSTENTABILIDADE EM CONSTRUTORAS NO ESTADO DE MATO GROSSO: UM OLHAR PARA A MATERIALIDADE",
+      "title_crossref": "RELATÓRIOS DE SUSTENTABILIDADE EM CONSTRUTORAS NO ESTADO DE MATO GROSSO: UM OLHAR PARA A MATERIALIDADE",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          29
+        ]
+      ],
+      "indexed": "2025-01-31T05:08:37Z",
+      "title_match": true
+    },
+    {
+      "article_id": 275,
+      "doi": "10.34140/bjbv7n1-021",
+      "status": "validado",
+      "title_previous": "Educação popular e autogestão em organizações de catadores/as de materiais recicláveis",
+      "title_crossref": "Educação popular e autogestão em organizações de catadores/as de materiais recicláveis",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          24
+        ]
+      ],
+      "indexed": "2025-10-11T05:09:35Z",
+      "title_match": true
+    },
+    {
+      "article_id": 276,
+      "doi": "10.21615/cesp.7574",
+      "status": "falha",
+      "title_previous": "Fatiga por compasión entre trabajadores de enfermería en unidades hospitalarias de cuidados críticos",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 277,
+      "doi": "10.55905/oelv23n1-172",
+      "status": "validado",
+      "title_previous": "Abordagem empírica/representações sociais: percepção sobre o corpo no trabalho entre mulheres cooperadas da Rede CATAMATO",
+      "title_crossref": "Abordagem empírica/representações sociais: percepção sobre o corpo no trabalho entre mulheres cooperadas da Rede CATAMATO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          23
+        ]
+      ],
+      "indexed": "2025-01-25T05:27:18Z",
+      "title_match": true
+    },
+    {
+      "article_id": 278,
+      "doi": "10.56238/arev7n1-182",
+      "status": "falha",
+      "title_previous": "POVOS ORIGINÁRIOS E COMUNIDADES TRADICIONAIS E AS POLÍTICAS PÚBLICAS NO BRASIL",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 279,
+      "doi": "10.23900/2359-1552v14n1-21-2025",
+      "status": "validado",
+      "title_previous": "DESAFIOS E OPORTUNIDADES: A INTERSECÇÃO ENTRE POLÍTICAS DE SAÚDE, PARASITOLOGIA E SAÚDE AMBIENTAL EM COMUNIDADES INDÍGENAS BRASILEIRAS",
+      "title_crossref": "DESAFIOS E OPORTUNIDADES: A INTERSECÇÃO ENTRE POLÍTICAS DE SAÚDE, PARASITOLOGIA E SAÚDE AMBIENTAL EM COMUNIDADES INDÍGENAS BRASILEIRAS",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          16
+        ]
+      ],
+      "indexed": "2025-11-24T12:49:50Z",
+      "title_match": true
+    },
+    {
+      "article_id": 280,
+      "doi": "10.1002/ppp3.10635",
+      "status": "falha",
+      "title_previous": "Open letter: There are more than just trees and forests to be conserved and restored",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 281,
+      "doi": "10.34024/rbecotur.2025.v18.19005",
+      "status": "falha",
+      "title_previous": "Valor econômico da observação de baleias: um estudo na Praia do Forte (BA)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 282,
+      "doi": "10.1007/s11356-025-35892-9",
+      "status": "falha",
+      "title_previous": "Wildfire ashes: evaluating threats on the Pantanal wetland reserve (Mato Grosso, Brazil) using ecotoxicological tests",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 283,
+      "doi": "10.24857/rgsa.v19n1-035",
+      "status": "falha",
+      "title_previous": "Application of Foliar Fertilizer and Different Substrates on the Growth of Mouriri Guianensis aubl. Seedlings for use in the Ecological Restoration of the Mato Grosso Pantanal",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 284,
+      "doi": "10.1073/pnas.2414416122",
+      "status": "falha",
+      "title_previous": "Floodplain forests drive fruit-eating fish diversity at the Amazon Basin-scale",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 285,
+      "doi": "10.69849/revistaft/ni10202501132135",
+      "status": "validado",
+      "title_previous": "POLÍTICAS PÚBLICAS E INCLUSÃO SOCIOPRODUTIVA DE CATADORES/AS DE MATERIAIS RECICLÁVEIS",
+      "title_crossref": "POLÍTICAS PÚBLICAS E INCLUSÃO SOCIOPRODUTIVA DE CATADORES/AS DE MATERIAIS RECICLÁVEIS",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          13
+        ]
+      ],
+      "indexed": "2026-05-18T09:19:14Z",
+      "title_match": true
+    },
+    {
+      "article_id": 286,
+      "doi": "10.55905/revconv.18n.1-109",
+      "status": "validado",
+      "title_previous": "Endoparasitoses em crianças hospitalizadas no Brasil: uma abordagem descritiva",
+      "title_crossref": "Endoparasitoses em crianças hospitalizadas no Brasil: uma abordagem descritiva",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          13
+        ]
+      ],
+      "indexed": "2025-01-29T05:42:02Z",
+      "title_match": true
+    },
+    {
+      "article_id": 287,
+      "doi": "10.55905/oelv23n1-080",
+      "status": "validado",
+      "title_previous": "Nutrient stock in the water hyacinth Eichhornia crassipes (Mart) Solms, in the Chacororé-Sinhá Mariana Lake System, Pantanal Biosphere Reserve, Mato Grosso, Brazil",
+      "title_crossref": "Nutrient stock in the water hyacinth Eichhornia crassipes (Mart) Solms, in the Chacororé-Sinhá Mariana Lake System, Pantanal Biosphere Reserve, Mato Grosso, Brazil",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          13
+        ]
+      ],
+      "indexed": "2026-07-01T11:51:08Z",
+      "title_match": true
+    },
+    {
+      "article_id": 288,
+      "doi": "10.1007/s10646-024-02847-8",
+      "status": "falha",
+      "title_previous": "Cascade reservoirs affect mercury concentrations in fish from Teles Pires river, Brazilian Amazon",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 289,
+      "doi": "10.56238/arev7n1-084",
+      "status": "validado",
+      "title_previous": "SAÚDE AMBIENTAL, DETERMINANTES SOCIAIS E VIGILÂNCIA À EXPOSIÇÃO DE CONTAMINANTES QUÍMICOS NO BRASIL: REVISÃO INTEGRATIVA DE LITERATURA",
+      "title_crossref": "SAÚDE AMBIENTAL, DETERMINANTES SOCIAIS E VIGILÂNCIA À EXPOSIÇÃO DE CONTAMINANTES QUÍMICOS NO BRASIL: REVISÃO INTEGRATIVA DE LITERATURA",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          8
+        ]
+      ],
+      "indexed": "2026-11-27T03:12:06Z",
+      "title_match": true
+    },
+    {
+      "article_id": 290,
+      "doi": "10.55905/cuadv17n1-010",
+      "status": "falha",
+      "title_previous": "Diversidade florística de espécies arbóreas em mata ripária do rio Sepotuba, Cáceres - Mato Grosso, Brasil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 291,
+      "doi": "10.55905/oelv23n1-031",
+      "status": "falha",
+      "title_previous": "Panorama global das pesquisas sobre crédito de carbono: da semente de Quioto aos ventos da COP28",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 292,
+      "doi": "10.21527/2237-6453.2025.62.16036",
+      "status": "validado",
+      "title_previous": "Agricultura camponesa e soberania alimentar: Viés de sustentabilidade",
+      "title_crossref": "Agricultura camponesa e soberania alimentar: Viés de sustentabilidade",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1,
+          2
+        ]
+      ],
+      "indexed": "2025-01-03T05:17:44Z",
+      "title_match": true
+    },
+    {
+      "article_id": 293,
+      "doi": "10.1016/j.pecon.2025.03.001",
+      "status": "falha",
+      "title_previous": "The conservation potential of road verges in the savannas of Brazil: Challenges and opportunities",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 294,
+      "doi": "10.1590/0034-7167-2024-0555",
+      "status": "falha",
+      "title_previous": "Interactions between occupational stress, compassion fatigue, and work engagement among nurses",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 295,
+      "doi": "10.1016/j.pecon.2025.02.002",
+      "status": "validado",
+      "title_previous": "What is the role of fire in rewilding? Synthesising peer-reviewed literature into four thematic discourses",
+      "title_crossref": "What is the role of fire in rewilding? Synthesising peer-reviewed literature into four thematic discourses",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1
+        ]
+      ],
+      "indexed": "2026-06-04T11:52:00Z",
+      "title_match": true
+    },
+    {
+      "article_id": 296,
+      "doi": "10.1590/1676-0611-bn-2025-1829",
+      "status": "validado",
+      "title_previous": "The imminent environmental setback in Brazil driven by the Devastation Bill",
+      "title_crossref": "The imminent environmental setback in Brazil driven by the Devastation Bill",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "indexed": "2026-08-18T03:17:58Z",
+      "title_match": true
+    },
+    {
+      "article_id": 297,
+      "doi": "10.1007/s13364-024-00778-7",
+      "status": "falha",
+      "title_previous": "A new arboreal suspension technique to strengthen the understanding of canopy ecological interactions and dynamics",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 298,
+      "doi": "10.1590/1413-81232025301.03722023",
+      "status": "validado",
+      "title_previous": "Health in the Legal Amazon: an analysis of morbidity and mortality indicators between 2010 e 2021",
+      "title_crossref": "Health in the Legal Amazon: an analysis of morbidity and mortality indicators between 2010 e 2021",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025,
+          1
+        ]
+      ],
+      "indexed": "2026-02-11T02:20:43Z",
+      "title_match": true
+    },
+    {
+      "article_id": 299,
+      "doi": "10.37689/acta-ape/2025spe09i",
+      "status": "validado",
+      "title_previous": "Traditional indigenous medicine in the training of nurses and subsidies for advanced practices",
+      "title_crossref": "Traditional indigenous medicine in the training of nurses and subsidies for advanced practices",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "indexed": "2026-10-21T13:51:38Z",
+      "title_match": true
+    },
+    {
+      "article_id": 300,
+      "doi": "10.4236/jbm.2025.131026",
+      "status": "validado",
+      "title_previous": "Combined Effect of Honey from Central West Brazil on Bacterial Membrane Permeability",
+      "title_crossref": "Combined Effect of Honey from Central West Brazil on Bacterial Membrane Permeability",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "indexed": "2026-03-26T09:26:05Z",
+      "title_match": true
+    },
+    {
+      "article_id": 301,
+      "doi": "10.15649/cuidarte.5072",
+      "status": "falha",
+      "title_previous": "Second victim phenomenon: impact on healthcare professionals, organizational responsibility and support strategies",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 302,
+      "doi": "10.1590/0034-7167.202578supl101",
+      "status": "falha",
+      "title_previous": "Ethical dilemmas in nursing professionals’ work",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 303,
+      "doi": "10.1590/1519-6984.297955",
+      "status": "validado",
+      "title_previous": "Ontogenetic dietary variation and niche partitioning in Bothrops moojeni across a Cerrado–Amazon ecotone",
+      "title_crossref": "Ontogenetic dietary variation and niche partitioning in Bothrops moojeni across a Cerrado–Amazon ecotone",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "indexed": "2026-12-24T14:56:55Z",
+      "title_match": true
+    },
+    {
+      "article_id": 304,
+      "doi": "10.1590/s2179-975x7024",
+      "status": "falha",
+      "title_previous": "Predictive capacity of phytoplankton functional groups in a tropical wetland (Pantanal, Brazil)",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 305,
+      "doi": "10.1590/0001-3765202520241101",
+      "status": "falha",
+      "title_previous": "Variation in wings shape of the common Neotropical stingless bee Tetragonisca angustula (Hymenoptera: Meliponini) across an urbanization gradient",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 306,
+      "doi": "10.1590/1809-4392202400921",
+      "status": "validado",
+      "title_previous": "Conservation status and spatiotemporal distribution of fish with socioeconomic importance in the Amazonia-Cerrado transition zone",
+      "title_crossref": "Conservation status and spatiotemporal distribution of fish with socioeconomic importance in the Amazonia-Cerrado transition zone",
+      "type": "journal-article",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "indexed": "2026-01-28T04:32:32Z",
+      "title_match": true
+    },
+    {
+      "article_id": 307,
+      "doi": "10.1590/s1984-4689.v42.e25021",
+      "status": "falha",
+      "title_previous": "Silent predator: Dietary patterns of Tyto furcata (Strigiformes: Tytonidae) at the Taiamã Ecological Station, Pantanal, Brazil",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 308,
+      "doi": "10.1590/0034-7167-2025-0082",
+      "status": "falha",
+      "title_previous": "Reiki as a tool to enhance care from the perspective of complexity: a qualitative study",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 309,
+      "doi": "10.1111/geb.13936",
+      "status": "validado",
+      "title_previous": "Site‐Specific Nutrient Data Reveal the Importance of Soils in Driving the Mycorrhizal Make‐Up of Woody Vegetat",
+      "title_crossref": "Site‐Specific Nutrient Data Reveal the Importance of Soils in Driving the Mycorrhizal Make‐Up of Woody Vegetation Worldwide",
+      "type": "journal-article",
+      "issued": [
+        [
+          2024,
+          12,
+          13
+        ]
+      ],
+      "indexed": "2026-07-17T06:20:15Z",
+      "title_match": false
+    },
+    {
+      "article_id": 310,
+      "doi": "10.1038/s41597-024-04207-x",
+      "status": "falha",
+      "title_previous": "Global Roadkill Data: a dataset on terrestrial vertebrate mortality caused by collision with vehicles",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 311,
+      "doi": "10.23900/ra.v24i116.1486",
+      "status": "falha",
+      "title_previous": "Publicações sobre câncer de pele no Brasil, regiões brasileiras e estados: com foco em Mato Grosso",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 313,
+      "doi": "10.18817/26755122.29.2.2025.4229",
+      "status": "falha",
+      "title_previous": "Utilização de modelo digital de elevação para avaliação de inundações",
+      "title_crossref": null,
+      "type": null,
+      "issued": null,
+      "indexed": null,
+      "title_match": null
+    },
+    {
+      "article_id": 314,
+      "doi": "10.1515/opag-2025-0541",
+      "status": "validado",
+      "title_previous": "Utilizing fishpond sediment for crop cultivation: a sustainable alternative to traditional fertilization for arugula",
+      "title_crossref": "Utilizing fishpond sediment for crop cultivation: a sustainable alternative to traditional fertilization for arugula",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          1,
+          1
+        ]
+      ],
+      "indexed": "2026-11-10T13:27:22Z",
+      "title_match": true
+    },
+    {
+      "article_id": 315,
+      "doi": "10.1111/btp.70299",
+      "status": "validado",
+      "title_previous": "Flood Regime Structures Small Mammal Assemblages in Riparian Forests Along the Upper Paraguay River",
+      "title_crossref": "Flood Regime Structures Small Mammal Assemblages in Riparian Forests Along the Upper Paraguay River",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          11
+        ]
+      ],
+      "indexed": "2026-11-26T06:13:37Z",
+      "title_match": true
+    },
+    {
+      "article_id": 316,
+      "doi": "10.30681/rbegdr.v10i3.15510",
+      "status": "validado",
+      "title_previous": "Entre lixões e aterros: avanços, contradições e perspectivas da gestão de resíduos em Mato Grosso",
+      "title_crossref": "ENTRE LIXÕES E ATERROS: AVANÇOS, CONTRADIÇÕES E PERSPECTIVAS DA GESTÃO DE RESÍDUOS EM MATO GROSSO",
+      "type": "journal-article",
+      "issued": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ],
+      "indexed": "2026-11-23T22:12:56Z",
+      "title_match": true
+    }
+  ],
+  "sigaaProduction": {
+    "profiles": 22,
+    "ok": 20,
+    "failures": [
+      {
+        "person": "BEATRIZ SCHWANTES MARIMON",
+        "status": "produção pública não localizada"
+      },
+      {
+        "person": "ELIANE IGNOTTI",
+        "status": "produção pública não localizada"
+      }
+    ],
+    "articleCounts": [
+      {
+        "person": "ANTONIO FRANCISCO MALHEIROS",
+        "count": 5,
+        "status": "ok"
+      },
+      {
+        "person": "AUMERI CARLOS BAMPI",
+        "count": 116,
+        "status": "ok"
+      },
+      {
+        "person": "AUREA REGINA ALVES IGNACIO",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "BEATRIZ SCHWANTES MARIMON",
+        "count": 0,
+        "status": "produção pública não localizada"
+      },
+      {
+        "person": "BRENO DIAS VITORINO",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "CARLA GALBIATI",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "CLAUMIR CESAR MUNIZ",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "DIONEI JOSE DA SILVA",
+        "count": 69,
+        "status": "ok"
+      },
+      {
+        "person": "ELIANE IGNOTTI",
+        "count": 0,
+        "status": "produção pública não localizada"
+      },
+      {
+        "person": "ERNANDES SOBREIRA OLIVEIRA JUNIOR",
+        "count": 11,
+        "status": "ok"
+      },
+      {
+        "person": "JOSUE RIBEIRO DA SILVA NUNES",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "JULIANO ANDRE BOGONI",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "MAIRA LUIZA SPANHOLI",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "MANOEL DOS S. FILHO",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "MARIA ANTONIA CARNIELLO",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "MARIA APARECIDA PEREIRA PIERANGELLI",
+        "count": 39,
+        "status": "ok"
+      },
+      {
+        "person": "RICARDO KEICHI UMETSU",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "SANDRA MARA ALVES SILVA NEVES",
+        "count": 209,
+        "status": "ok"
+      },
+      {
+        "person": "SANDRO BENEDITO SGUAREZI",
+        "count": 86,
+        "status": "ok"
+      },
+      {
+        "person": "SOLANGE KIMIE IKEDA CASTRILLON",
+        "count": 0,
+        "status": "ok"
+      },
+      {
+        "person": "VAGNER FERREIRA DO NASCIMENTO",
+        "count": 244,
+        "status": "ok"
+      },
+      {
+        "person": "WILKINSON LOPES LAZARO",
+        "count": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  "limitations": [
+    "OpenAlex: identificadores e resultados da auditoria anterior foram preservados; nova consulta direta sofreu HTTP 429.",
+    "Crossref: 159 de 313 DOI foram revalidados nesta rodada; 153 falharam por limite/timeout, sem converter falha em ausência de publicação.",
+    "SIGAA: 20 de 22 páginas públicas de produção foram acessadas; duas permaneceram pendentes."
+  ]
+}
